@@ -131,7 +131,9 @@ def page(title, desc, body, sections, active, depth=0):
 <title>{e(title)} — Hyaku Asura</title>
 <meta name="description" content="{e(desc)}">
 <link rel="icon" href="{up}icon.png"><meta name="theme-color" content="#0B0C10">
+<link rel="canonical" href="{base}{'docs/' + active + '.html' if depth else ''}">
 <meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:url" content="{base}{'docs/' + active + '.html' if depth else ''}">
 <meta property="og:title" content="{e(title)} — Hyaku Asura">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="{base}embed.jpg">
