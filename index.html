@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyaku Asura — Patch 001 · The Long Road</title>
+<meta name="description" content="Hyaku Asura patch notes. Stat decay rework, muscle caps, grade rescale, and 9 fixes.">
+<meta property="og:title" content="Hyaku Asura — Patch 001">
+<meta property="og:description" content="100,000 was a week. Now it's six months.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:ital,wght@0,300;0,400;0,600;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* ground */
+  --ink:#0B0C10; --ink2:#12141B; --ink3:#171A22;
+  --rule:#242833; --rule2:#2E3341;
+  --bone:#E9E7E2; --dim:#818794; --dimmer:#5A606C;
+  /* grade ladder — the game's own StatGradeCalc hex values */
+  --gF:#8C8C8C; --gE:#B4B4B4; --gD:#D5D5D5; --gC:#FFFFFF;
+  --gB:#34C2FF; --gA:#1AFF00; --gS:#4800FF; --gSS:#FFEE00; --gSSS:#FF8800; --gNull:#fe0000;
+  --accent:var(--gSSS);
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --disp:"Big Shoulders Display","Arial Narrow",sans-serif;
+  --body:"Chivo",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ink);color:var(--bone);
+  font-family:var(--body);font-weight:300;line-height:1.6;
+  font-size:16px;
+  background-image:
+    radial-gradient(120% 80% at 50% -10%, #1B1E27 0%, transparent 60%),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,.012) 3px 4px);
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* ---------- measurement spine: the height gauge, ticked like a tape ---------- */
+.spine{position:fixed;left:0;top:0;bottom:0;width:26px;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(255,136,0,.05),transparent);
+  border-right:1px solid var(--rule);
+  background-image:repeating-linear-gradient(180deg,var(--rule) 0 1px,transparent 1px 28px);
+}
+@media(max-width:820px){.spine{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:96px 0 56px;border-bottom:1px solid var(--rule);position:relative}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--dim);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.eyebrow b{color:var(--accent);font-weight:700}
+h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;
+  font-size:clamp(56px,13vw,164px);line-height:.82;letter-spacing:-.015em;
+  margin:22px 0 0;color:var(--bone)}
+h1 .thin{display:block;font-weight:400;color:var(--dim);letter-spacing:.02em}
+.thesis{margin:30px 0 0;max-width:52ch;font-size:clamp(17px,2.1vw,21px);color:#C7C9CF;line-height:1.5}
+.thesis strong{color:var(--bone);font-weight:600}
+.thesis em{color:var(--accent);font-style:normal;font-weight:600}
+
+/* grade ladder strip — real colors, real thresholds */
+.ladder{margin:44px 0 0;border:1px solid var(--rule);background:var(--ink2)}
+.ladder-h{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;
+  border-bottom:1px solid var(--rule);font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--dimmer);flex-wrap:wrap}
+.ladder-b{display:flex;overflow-x:auto;scrollbar-width:thin}
+.gr{flex:1 0 auto;min-width:54px;padding:14px 8px 12px;text-align:center;
+  border-right:1px solid var(--rule);position:relative}
+.gr:last-child{border-right:0}
+.gr b{display:block;font-family:var(--disp);font-weight:800;font-size:22px;line-height:1}
+.gr span{display:block;font-family:var(--mono);font-size:9.5px;color:var(--dimmer);margin-top:7px;letter-spacing:.04em}
+.gr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;opacity:.85}
+
+/* ---------- sections ---------- */
+section{padding:76px 0 8px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-family:var(--disp);font-weight:800;text-transform:uppercase;
+  font-size:clamp(30px,5.2vw,52px);line-height:.9;margin:0;letter-spacing:-.005em}
+.sec-head .count{font-family:var(--mono);font-size:11px;color:var(--dimmer);letter-spacing:.2em}
+.sec-head .note{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em;margin-left:auto}
+
+/* ---------- entry ---------- */
+.entry{border-top:1px solid var(--rule);padding:26px 0}
+.entry:first-of-type{border-top:1px solid var(--rule2)}
+.entry-top{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.entry h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;
+  font-size:clamp(21px,3vw,29px);line-height:1;margin:0;letter-spacing:.005em}
+.tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+  padding:4px 9px;border:1px solid var(--rule2);color:var(--dim);white-space:nowrap}
+.tag.nerf{color:var(--gNull);border-color:rgba(254,0,0,.34)}
+.tag.buff{color:var(--gA);border-color:rgba(26,255,0,.3)}
+.tag.fix{color:var(--gB);border-color:rgba(52,194,255,.32)}
+.tag.new{color:var(--gSS);border-color:rgba(255,238,0,.3)}
+.entry p{margin:12px 0 0;max-width:74ch;color:#B9BCC4;font-size:15.5px}
+.entry p strong{color:var(--bone);font-weight:600}
+.entry code{font-family:var(--mono);font-size:.9em;color:var(--bone);
+  background:var(--ink3);border:1px solid var(--rule);padding:1px 6px}
+
+/* ---------- the signature: diff ledger ---------- */
+.ledger{margin:22px 0 0;border:1px solid var(--rule);background:var(--ink2)}
+.ledger-h,.row{display:grid;grid-template-columns:88px 92px 92px 1fr 62px;gap:0;align-items:center}
+.ledger-h{padding:9px 14px;border-bottom:1px solid var(--rule);
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dimmer)}
+.row{padding:11px 14px;border-bottom:1px solid rgba(36,40,51,.6);font-family:var(--mono);font-size:13px}
+.row:last-child{border-bottom:0}
+.row .at{color:var(--dim)}
+.row .old{color:var(--dimmer);text-decoration:line-through;text-decoration-thickness:1px}
+.row .new{color:var(--bone);font-weight:700}
+.bar{height:7px;background:var(--ink3);border:1px solid var(--rule);position:relative;margin-right:14px}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--gNull);opacity:.62;display:block}
+.row .pct{text-align:right;color:var(--gNull);font-size:11.5px}
+.ledger-foot{padding:10px 14px;border-top:1px solid var(--rule);font-family:var(--mono);
+  font-size:10.5px;color:var(--dimmer);letter-spacing:.03em}
+@media(max-width:700px){
+  .ledger-h{display:none}
+  .row{grid-template-columns:1fr 1fr;gap:4px 10px;padding:12px 14px}
+  .row .bar{grid-column:1/-1;margin:6px 0 0}
+  .row .pct{text-align:left}
+}
+
+/* simple two-col table for non-diff data */
+.mini{margin:20px 0 0;border:1px solid var(--rule);background:var(--ink2);font-family:var(--mono);font-size:13px}
+.mini div{display:grid;grid-template-columns:1fr auto auto;gap:14px;padding:10px 14px;
+  border-bottom:1px solid rgba(36,40,51,.6);align-items:center}
+.mini div:last-child{border-bottom:0}
+.mini .k{color:var(--dim)}
+.mini .a{color:var(--dimmer);text-decoration:line-through}
+.mini .b{color:var(--gA);font-weight:700}
+
+.foot{padding:64px 0 90px;color:var(--dimmer);font-family:var(--mono);font-size:11.5px;letter-spacing:.06em}
+.foot a{color:var(--dim)}
+
+/* motion */
+.rise{opacity:0;transform:translateY(14px)}
+.rise.in{opacity:1;transform:none;transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.3,1)}
+@media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}}
+a:focus-visible,.gr:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="spine" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span>Hyaku Asura</span><span>·</span><b>Patch 001</b><span>·</span><span>21 Aug 2026</span></div>
+    <h1>The Long<span class="thin">Road</span></h1>
+    <p class="thesis">Stat gain used to <strong>accelerate</strong> the stronger you got — the last 20,000 came faster than the first. Reaching 100,000 took <strong>under two months</strong>. It now takes <em>six</em>, and the grade ladder finally spans the whole climb instead of topping out in week two.</p>
+
+    <div class="ladder">
+      <div class="ladder-h"><span>Grade ladder · rescaled</span><span>SSS was 10,000 → now 95,500</span></div>
+      <div class="ladder-b">
+        <div class="gr" style="color:var(--gF)"><b>F</b><span>0</span></div>
+        <div class="gr" style="color:var(--gE)"><b>E</b><span>500</span></div>
+        <div class="gr" style="color:var(--gD)"><b>D</b><span>1.7k</span></div>
+        <div class="gr" style="color:var(--gC)"><b>C</b><span>8.2k</span></div>
+        <div class="gr" style="color:var(--gB)"><b>B</b><span>32k</span></div>
+        <div class="gr" style="color:var(--gA)"><b>A</b><span>56k</span></div>
+        <div class="gr" style="color:var(--gS)"><b>S</b><span>75.5k</span></div>
+        <div class="gr" style="color:var(--gSS)"><b>SS</b><span>88.5k</span></div>
+        <div class="gr" style="color:var(--gSSS)"><b>SSS</b><span>95.5k</span></div>
+        <div class="gr" style="color:var(--gNull)"><b>∅</b><span>cap</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Balance</h2><span class="count">5 changes</span><span class="note">nothing at or below 6,000 moved</span></div>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Stat gain decay, retuned</h3><span class="tag nerf">Nerf</span></div>
+      <p>The old tail barely decayed while <code>GetStatTrainingGrant</code> kept raising the base grant, so effective gain per rep <strong>rose</strong> from 0.18 to 0.28 as you got stronger. Above 6,000 the multiplier is now proportional to <code>1/Stat</code>, which cancels that growth: gain peaks near 10,000 and falls away after. Applies to Strength, Durability, Stamina and Agility.</p>
+      <div class="ledger">
+        <div class="ledger-h"><span>At stat</span><span>Was</span><span>Now</span><span>Magnitude</span><span>Δ</span></div>
+        <div class="row"><span class="at">8,000</span><span class="old">.11</span><span class="new">.090</span><span class="bar"><i style="width:18%"></i></span><span class="pct">−18%</span></div>
+        <div class="row"><span class="at">10,000</span><span class="old">.10</span><span class="new">.072</span><span class="bar"><i style="width:28%"></i></span><span class="pct">−28%</span></div>
+        <div class="row"><span class="at">20,000</span><span class="old">.09</span><span class="new">.036</span><span class="bar"><i style="width:60%"></i></span><span class="pct">−60%</span></div>
+        <div class="row"><span class="at">50,000</span><span class="old">.08</span><span class="new">.014</span><span class="bar"><i style="width:82%"></i></span><span class="pct">−82%</span></div>
+        <div class="row"><span class="at">80,000</span><span class="old">.07</span><span class="new">.0090</span><span class="bar"><i style="width:87%"></i></span><span class="pct">−87%</span></div>
+        <div class="ledger-foot">0 → 100,000 · was ~53 days · now ~6.1 months at 8h/day of training</div>
+      </div>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Muscle caps at 50,000</h3><span class="tag new">New rule</span></div>
+      <p>Upper and Lower Muscle each cap at <strong>50,000</strong> — 100,000 combined, because the balance formulas read them as one number. Upper trains slightly ahead of Lower and reaches its cap around <strong>6.0 months</strong> against Lower's <strong>7.0</strong>.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Combined-muscle brake, rescaled</h3><span class="tag buff">Buff</span></div>
+      <p>The old brake bottomed out at ×0.05 by 50,000 total muscle. Under the new cap that is only the <strong>halfway point</strong>, so the entire top half of progression was running at one twentieth speed — 50,000 per stat took 20 months. Retiered across the real range.</p>
+      <div class="mini">
+        <div><span class="k">Total muscle 25,000</span><span class="a">×0.14</span><span class="b">×0.70</span></div>
+        <div><span class="k">Total muscle 50,000</span><span class="a">×0.05</span><span class="b">×0.50</span></div>
+        <div><span class="k">Total muscle 75,000</span><span class="a">—</span><span class="b">×0.35</span></div>
+        <div><span class="k">Total muscle 90,000</span><span class="a">—</span><span class="b">×0.25</span></div>
+      </div>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Grades span the whole climb</h3><span class="tag nerf">Nerf</span></div>
+      <p>SSS sat at 10,000 — roughly two weeks in — and then nothing moved for the remaining five months. Thresholds are now placed by <strong>time to reach</strong> rather than round numbers, and ∅ sits exactly at the cap as the maxed badge. Muscle gets its own 0–50,000 scale so it can still reach SSS at its own ceiling.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Height talents now measure in metres</h3><span class="tag nerf">Nerf</span></div>
+      <p>Height modifiers were rig-scale nudges being read as real height, which is how a talent named <em>Extra Inch</em> ended up granting nearly four. Both now express what they say.</p>
+      <div class="mini">
+        <div><span class="k">Extra Inch</span><span class="a">+3.9 in</span><span class="b">+1.0 in</span></div>
+        <div><span class="k">Tall</span><span class="a">+19.7 in</span><span class="b">+3.9 in</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Systems</h2><span class="count">4 additions</span></div>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Height Reroll Tokens in the shop</h3><span class="tag new">New</span></div>
+      <p>Available as a <strong>single</strong> or a <strong>five pack</strong>, both giftable. Tokens land straight in the reroll counter.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Cardboard Loot Box, rebuilt</h3><span class="tag buff">Buff</span></div>
+      <p>It used to be one pull of either currency or 2–5 Metal Scraps. It now carries the <strong>Tower's full material pool</strong> across four tiers and rolls <strong>two to three times</strong> per box. Materials appear in 97% of opens, up from 20%.</p>
+      <div class="mini">
+        <div><span class="k">Rare — Circuit Board, Titanium, Argentum…</span><span class="a">—</span><span class="b">22%</span></div>
+        <div><span class="k">Epic — Gold Dust, Golden Gear, Ferro</span><span class="a">—</span><span class="b">7%</span></div>
+        <div><span class="k">Legendary — Empty Core, Uranium, Caligo</span><span class="a">—</span><span class="b">2%</span></div>
+      </div>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Character portrait on the HP bar</h3><span class="tag new">New</span></div>
+      <p>A framed bust of your character sits beside your name, rebuilt whenever your appearance changes.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Stat check reads true</h3><span class="tag fix">Fix</span></div>
+      <p>Height now shows your real figure with the modifiers folded in, plus the base you rolled and any whole-body scaling — <code>Height: 6'11" (base 5'9", +20% build)</code>. The page also no longer renders through an offscreen buffer, so it stays sharp on low graphics.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Fixes</h2><span class="count">6 issues</span></div>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Token purchases could be duplicated</h3><span class="tag fix">Critical</span></div>
+      <p>Clan and Trait Reroll Token products granted their tokens but never acknowledged the receipt, so Roblox re-delivered the purchase on the next buy, on rejoin, and periodically — <strong>granting the tokens again every time</strong>. One purchase became unlimited tokens. All ten products now close the receipt properly.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Macro would not stop walking</h3><span class="tag fix">Fix</span></div>
+      <p>The walk-to-bag loop gated its exit behind a danger check, so with any threat nearby it kept re-issuing move orders after the macro had already been stopped. Stopping now always wins.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Macro re-armed itself on rejoin</h3><span class="tag fix">Fix</span></div>
+      <p>If you stopped the macro but still had a tool equipped, the game saved you as "training" anyway and switched it back on when you rejoined — walking you off to the bag unprompted. It now resumes only if the macro was genuinely running when you left.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Divil Jone was regenerating</h3><span class="tag fix">Fix</span></div>
+      <p>The boss runs a copy of the player character script, so it inherited the out-of-combat recovery heartbeat — healing roughly <strong>260 HP a tick</strong> on its 20,000 pool. Recovery is now off for the fight.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Bars squashed instead of cropping</h3><span class="tag fix">Fix</span></div>
+      <p>Health, stamina and mode bars compressed the whole bar image as they drained, dragging the end cap along with the fill instead of cutting it off. The Mode bar was also sampling a region more than twice its art's real size.</p>
+    </article>
+
+    <article class="entry rise">
+      <div class="entry-top"><h3>Attack Speed could never pass A+</h3><span class="tag fix">Fix</span></div>
+      <p>Attack Speed caps at 6,000 but shared a grade scale that only reached S− at 6,500, so a maxed stat still showed A+. It has its own scale now and reaches SSS at its own ceiling.</p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    Hyaku Asura · Patch 001 · 21 August 2026<br>
+    Training times assume roughly 3 seconds per rep and 8 hours a day of active training with no boosts.
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rise');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});return;
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  els.forEach(function(e,i){e.style.transitionDelay=(Math.min(i,4)*45)+'ms';io.observe(e)});
+})();
+</script>
+</body>
+</html>
