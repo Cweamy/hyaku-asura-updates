@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>World &amp; Systems — Hyaku Asura</title>
+<meta name="description" content="World &amp; Systems — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="World &amp; Systems — Hyaku Asura">
+<meta property="og:description" content="World &amp; Systems — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem on" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">🌆 Revamp</p><h1 class="ph">World &amp; Systems</h1><h3 id="karma">KARMA<span class="badge rework">REWORKED</span></h3>
+<p>Your actions now feed into a larger alignment system with visible rank bands on both sides of Karma.</p>
+<p>Positive Karma:</p>
+<p>Negative Karma:</p>
+<ul><li>Civilian — 0+</li><li>Helper — 100+</li><li>Enforcer — 500+</li><li>Saint — 1,000+; displayed with a gold rank color.</li><li>Thug — 0-</li><li>Outlaw — 100-</li><li>Gangster — 500-</li><li>Tyrant — 1,000-; displayed with a purple rank color.</li><li>Neutral Karma remains white at exactly 0.</li></ul>
+<h3 id="bounty-hunting">BOUNTY HUNTING<span class="badge new">★ NEW</span></h3>
+<ul><li>Bounty is now its own job progression with Level and EXP.</li><li>A Bounty leaderboard has been added for tracking high-value targets.</li><li>Bounty value scales from the absolute size of a player's Karma.</li><li>Bounty Price = |Karma| × 250 Yen.</li><li>Minimum bounty value: 5,000 Yen.</li><li>Maximum bounty value: 10,000,000 Yen.</li></ul>
+<h3 id="police-jail-bail">POLICE, JAIL &amp; BAIL<span class="badge new">★ NEW</span></h3>
+<ul><li>Police status is now tracked directly on player data and connects into Bounty and Jail systems.</li><li>Jail Time scales with the absolute size of a player's Karma.</li><li>Jail sentences have a minimum of 10 minutes and can scale up to roughly 24 hours.</li><li>A dedicated Jail timer / Bail interface has been added.</li><li>Bail scales from remaining Jail Time at 20 Yen per second.</li><li>Minimum Bail: 5,000 Yen.</li><li>Maximum Bail: 30,000,000 Yen.</li></ul>
+<h3 id="lively-npcs">LIVELY NPCS<span class="badge new">★ NEW</span></h3>
+<p>The world now supports ambient civilian NPCs designed to feel less static.</p>
+<ul><li>Civilians can be generated with male, female, or unisex Japanese names.</li><li>NPCs can have different personalities, outfits, stat sets, fighting styles, and movement behavior.</li><li>Civilians can wander around the world rather than remaining fixed in one spot.</li><li>NPCs can chat and use different message pools.</li><li>NPCs can fight and retaliate when attacked.</li><li>NPC appearance and combat behavior are separated so the system can support more variety over time.</li></ul>
+<h3 id="apartments-housing">APARTMENTS / HOUSING<span class="badge new">★ NEW</span></h3>
+<ul><li>Rent an unoccupied apartment room for 10,000 Yen from the room-door prompt.</li><li>A player can own only one room at a time.</li><li>The door displays either “Rent for 10,000 Yen” or the current owner's name, and only the owner can open the rented room.</li><li>Ownership is session-based rather than permanent: your room is released when you leave the server and can then be rented by another player.</li><li>The confirmed apartment system currently handles rent, ownership, and door access. Additional bed/storage/interior effects are not defined by the rental system itself.</li></ul>
+<h3 id="daily-reward-news-stand">DAILY REWARD NEWS STAND<span class="badge new">★ NEW</span></h3>
+<ul><li>Interact with the News Stand's “Claim Daily Rewards” prompt; the prompt uses roughly a 0.5-second hold.</li><li>You can claim once per day and build a Daily Login Combo up to day 30.</li><li>Yen scales from 1,000 on day 1 to 30,000 on day 30.</li><li>Eevee Coin starts on day 5 at 50 EC and scales up to 250 EC by day 30.</li><li>Random stat-point rewards scale from 1 point to 3 points. Eligible stats include Strength, Attack Speed, Stamina, Durability, Agility, and Upper/Lower Muscle when those Muscle stats are above 300.</li><li>Claiming again inside 24 hours is blocked.</li><li>Missing one day clears the claimed state without immediately wiping the combo; missing two or more days resets the streak combo to 0.</li></ul>
+<h3 id="gang-boosts">GANG BOOSTS<span class="badge new">★ NEW</span></h3>
+<ul><li>Gang Base machines can be boosted with Yen for 30 minutes at a time.</li><li>Bench Machine Boost — 500,000 Yen — +5% bench-machine training output — 30 min.</li><li>Squat Machine Boost — 500,000 Yen — +5% squat-machine training output — 30 min.</li><li>Pull-Up Bar Boost — 500,000 Yen — +5% pull-up-bar training output — 30 min.</li><li>Treadmill Boost — 250,000 Yen — +5% treadmill training output — 30 min.</li><li>Bike Boost — 250,000 Yen — +5% bike training output — 30 min.</li><li>Bed Boost — 200,000 Yen — +25% bed effectiveness — 30 min.</li><li>This gives Gang Bases a direct shared progression use instead of being only a social location.</li></ul>
+<h3 id="first-time-tutorial">FIRST-TIME TUTORIAL<span class="badge new">★ NEW</span></h3>
+<p>The revamp now has a guided first-time progression path instead of dropping new players directly into the full game.</p>
+<p>Tutorial flow:</p>
+<ul><li>Reserve a Punching Bag.</li><li>Complete Bag Pattern Points.</li><li>Use Pull-Ups.</li><li>Learn how to open the Shop with M.</li><li>Complete a Job.</li><li>Finishing the tutorial rewards 5,000 Yen.</li><li>Tutorial Step and Tutorial Count are saved so the game can track progression through the onboarding flow.</li></ul><div class="pager"><a href="traits-talents.html">← Traits &amp; Talents</a><a class="nx" href="economy-loot.html">Economy &amp; Loot →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traits &amp; Talents — Hyaku Asura</title>
+<meta name="description" content="Traits &amp; Talents — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Traits &amp; Talents — Hyaku Asura">
+<meta property="og:description" content="Traits &amp; Talents — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem on" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">🎭 Revamp</p><h1 class="ph">Traits &amp; Talents</h1><h3 id="traits-v2">TRAITS V2<span class="badge rework">FULL REWORK</span></h3>
+<p>All previous traits have been replaced with a Zodiac-based roster built around Rhythm, timing, defense, mobility, and progression.</p>
+<p>Taurus</p>
+<p>Leo</p>
+<p>Gemini</p>
+<p>Aries</p>
+<p>Crabser</p>
+<p>Virgo</p>
+<p>Libra</p>
+<p>Scorpio</p>
+<p>Sagittarius</p>
+<p>Capricorn</p>
+<p>Aquarius</p>
+<p>Pisces</p>
+<ul><li>Taking hits steals part of the opponent's Rhythm gain.</li><li>A Block Counter fully drains their Rhythm and slows them for 2.5s. 30s cooldown.</li><li>At max Rhythm, Rhythm drain pauses for 4s and you gain 15% Attack Speed. 35s cooldown.</li><li>Below 50% Rhythm: slightly slower movement and +10% Stamina regeneration.</li><li>Above 50% Rhythm: +7% run speed but 10% higher Stamina usage.</li><li>Attacks grant bonus Rhythm below 40% Rhythm.</li><li>Rhythm charges slower above 65%.</li><li>Below 67% Rhythm: +10% faster Rhythm charge but -5% Durability.</li><li>Above 67% Rhythm: slower Rhythm charge but +8% Durability.</li><li>Rhythm remains at 100% for 4s. 35s cooldown.</li><li>Precision Matrix grants +7% Critical Chance and +5% Attack Speed.</li><li>Max-Rhythm damage bonus is reduced from 15% to 12%.</li><li>Light attacks empower your next heavy attack by 1.5% each, up to 12%.</li><li>A fully stacked heavy applies a 2.5s slow.</li><li>At max Rhythm, Rhythm drain pauses for 2.5s.</li><li>The first skill used during this window drains 10% of the opponent's Mode bar. 40s cooldown.</li><li>Every M1 has a 10% chance to trigger a phantom hit for 50% M1 damage with no hitstun.</li><li>15s cooldown after triggering.</li><li>Passive Rhythm drain cannot reduce Rhythm below 50%.</li><li>Skill and Style EXP gain is increased by 25%.</li><li>Perfect Block and Counter windows are extended by 0.10s.</li><li>Missing a Counter increases its cooldown from 10s to 18s.</li></ul>
+<h3 id="talent-card-system">TALENT CARD SYSTEM<span class="badge rework">REWORKED</span></h3>
+<p>Talent Cards create build modifiers across Money, Grind, Fighting, and General categories. Rarities range from Common to Mythical.</p>
+<h3 id="money-talents">MONEY TALENTS</h3>
+<ul><li>Greedy — Legendary: Gain 25% more Yen from all sources.</li><li>Fueled By Yen — Epic: Completing a delivery restores all Stamina and grants +20% move speed for 30s.</li><li>Positive Attitude — Common: Gain 1 extra experience every 2 completed jobs.</li><li>Materialistic — Common: Lose 20% less Yen when robbed.</li></ul>
+<h3 id="grind-talents">GRIND TALENTS</h3>
+<ul><li>Fasting — Epic: Hunger drains 40% slower.</li><li>Absorbent — Rare: Brute Juice and Whey Protein effects last twice as long.</li><li>Prodigy — Epic: Gain 2% more stats from stat progression.</li></ul>
+<h3 id="fighting-talents">FIGHTING TALENTS</h3>
+<ul><li>Sudden Attack — Legendary: Punishing an enemy immediately after they miss a parry puts their parry on a longer cooldown.</li><li>Prince Of Black Sparks — Mythical: Knockback skills can trigger Black Flash based on Rhythm, with proc chance and damage scaling with Rhythm.</li><li>Divine Constraint — Legendary: Lose Mode access but permanently gain +7.5% damage, +10% swing speed, +10% dash distance, and +10% defense.</li><li>True Focus — Legendary: +50% Rhythm gain. At 100% Rhythm, enter a mini Flow state with +10% swing speed and +10% damage for 10s. 45s cooldown.</li><li>Knockout — Legendary: Knockback skills Knock opponents below 15% HP.</li><li>Iron Recovery — Legendary: Gain 25% more HP and Stamina recovery after knocking someone down.</li><li>Ground &amp; Pound — Epic: Deal 15% more damage to ragdolled or knocked players.</li><li>Lung-Shot — Epic: Hitting an enemy reduces their Stamina regeneration by 20% for 5s.</li><li>Punisher — Rare: M1s reset after a successful Guard Break or Perfect Block.</li><li>Counter State — Rare: Landing F+M2 increases the damage of your next skill by 20%. 30s cooldown.</li><li>Perfectionist — Rare: Deal 10% more damage above 50% HP, but 10% less below 50% HP.</li><li>Second Wind — Rare: A successful Perfect Dodge or Parry instantly restores 10% of missing Stamina.</li><li>Healing Serum — Common: Passive health regeneration while in combat is 15% faster.</li></ul>
+<h3 id="general-talents">GENERAL TALENTS</h3>
+<ul><li>Born From Giants — Mythical: +20% size, +10% damage, +10% defense, and 25% less run-speed penalty from Muscle and Fat.</li><li>Underdog — Legendary: Deal 10% more damage to players with higher Total Power.</li><li>Imaginative — Legendary: Gain 1 random Skill EXP every 10 bag hits, 5 NPC hits, or 2 player hits.</li><li>Pain Tolerance — Legendary: Each attack taken reduces incoming damage by 2%, stacking to 20%. Resets after 6s without taking damage.</li><li>Faster Fists — Epic: M1s are 10% faster but deal 7.5% less damage.</li><li>Fat Chud — Epic: +200 maximum Fat capacity and 25% faster Fat gain.</li><li>Refreshing Embrace — Epic: Grabs reset one random skill currently on cooldown. 30s cooldown.</li><li>Conditioned Legs — Rare: Dash distance is increased by 20%.</li><li>Kindness — Common: Deal 25% less damage to gang members.</li><li>Hyperventilator — Common: Stamina regenerates 15% faster.</li></ul>
+<h3 id="additional-talents">ADDITIONAL TALENTS</h3>
+<ul><li>Extra Inch — Uncommon.</li><li>Golden Signature — Mythical.</li></ul><div class="pager"><a href="progression-builds.html">← Progression &amp; Builds</a><a class="nx" href="world-systems.html">World &amp; Systems →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

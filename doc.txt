@@ -1,0 +1,2252 @@
+﻿📌 Overview
+HYAKU ASURA REVAMP
+WHAT TO EXPECT
+• More ways to progress through fighting, training, jobs, bosses, contracts, raids, and world activities.
+• New long-term systems including Talent Cards, Traits V2, Mechanical Implants, Height, Karma, Bounty, and player housing.
+• Major combat and stat-scaling changes aimed at making more builds viable.
+• More quality-of-life features including custom keybinds, storage, phone features, macro settings, vehicles, and improved prompts.
+• More social and world content through gangs, gang boosts, announcements, jobs, banking, and expanded interactions.
+NAVIGATION
+Start with the headline pages, then open the nested sections for exact numbers and deep dives.
+
+
+🆕 New Content
+New systems, Jujutsu, new moves, shops, tutorial, housing and headline additions.
+
+
+🥋 Combat & Balance
+Core combat rules: dash, stamina, combo decay, injury and rested.
+  ↳ 🥊 Style Balance — full 19-style OLD → NEW breakdown.
+  ↳ ✨ Skill Changes — exact Power / Cooldown changes for every style.
+  ↳ 📊 Stat Changes — Effective Stat curves and softcaps.
+
+
+📈 Progression & Builds
+Training, manuals, height, Total Power, active progression.
+  ↳ 🎭 Traits & Talents — Traits V2 and Talent Cards.
+
+
+🌆 World & Systems
+Karma, Bounty, Police, Jail, NPCs, Apartments, Daily Rewards.
+  ↳ 💰 Economy & Loot — Lottery, loot boxes, merchants, storage, cooking, fishing, crafting.
+  ↳ 👥 Social & QoL — keybinds, macro settings, gangs, bike skins, prompts, and social feedback.
+
+
+  ↳ 🎨 UI & Visuals — interfaces, tooltips, damage numbers, prompts, and visual systems.
+  ↳ 🧍 Character & Customization — face rework, accessories, barber, outfits, rerolls, body/appearance systems.
+  ↳ 📱 Phone & Apps — banking, transfers, food delivery, Fishing, Snake, and Minesweeper.
+  ↳ 💼 Jobs & World — paid jobs, training macro, beds/recovery, trainers, stations, and map destinations.
+
+
+
+
+STATUS LEGEND
+★ NEW   ◆ REWORKED   ▲ BUFFED   ▼ NERFED   ● RETURNING   ✦ IN DEVELOPMENT
+Live changes stay in the main sections. In-development or runtime-unverified entries remain red.
+
+
+🆕 New Content
+🆕 NEW CONTENT
+← Back to Overview
+
+
+NEW-PLAYER TUTORIAL  ★ NEW
+• New players now get a guided introduction to Punching Bags, Pull-Ups, the Shop, and Jobs.
+• Completing the tutorial rewards 5,000 Yen.
+
+
+DAILY REWARDS  ★ NEW
+• Claim once per day from an in-world News Stand.
+• The login streak scales from day 1 to day 30: Yen rises from 1,000 → 30,000; Eevee Coin starts at day 5 and scales from 50 → 250; random stat points scale from 1 → 3.
+• Reclaiming inside 24 hours is blocked. Missing two or more days resets the streak combo.
+
+
+HOURLY MERCHANT  ★ NEW
+• The Hourly Merchant appears at the Gang Base with 3 stock slots that refresh every hour. Purchase limits reset for each player on the next rotation.
+• Clan Reroll Token — 10,000 Yen — limit 3.
+• Trait Reroll Token — 7,500 Yen — limit 3.
+• Cardboard Loot Box — 5,000 Yen — limit 10.
+• Metal Scraps x5 — 1,000 Yen — limit 3.
+• Wire Bundle x5 — 1,000 Yen — limit 3.
+• This creates a Yen-based source for rerolls, loot boxes, and early crafting materials.
+
+
+ROTATION SHOP ◆ REWORKED · VHS STORE ★ NEW
+• The Rotation Shop refreshes every 60 minutes on a shared server-wide schedule. Every player sees the same stock for that rotation.
+• NEW expands the old Accessory + Emote shop into 16 total slots: 4 Accessory, 4 Emote, 4 Fish, and 4 VHS.
+• Per-slot rarity weights: Common 50, Uncommon 30, Rare 15, Epic 5, Legendary 1, Mythic 0.1.
+• At 6AM GMT+7, slot 1 of each section is guaranteed Legendary, with a 1-in-10 chance to become Mythic instead.
+• VHS now uses a rarity-based manual pool instead of the old five-Common setup. Common and Uncommon manuals cost 3,500 Eevee Coin, Rare manuals cost 6,000 Eevee Coin, and the Mythic The Middle Style Manual costs 15,000 Eevee Coin.
+
+
+• See Economy & Loot for the full accessory, clothing, emote, fish, and VHS stock lists.
+
+
+PERSONAL STORAGE  ★ NEW
+• Added personal storage for materials and items with search and rarity sorting.
+CRAFTING
+• Crafting is now a separate material-based progression system.
+• Fission Core is currently the only confirmed implemented recipe: 1 Empty Core + 1 Uranium → 1 Fission Core.
+• The material registry includes Common through Mythical components such as Metal Scraps, Wire Bundle, Biolexin, Circuit Board, Titanium Alloy, Gold Dust, Empty Core, Uranium, and Fission Core.
+• Most crafting materials have a stack limit of 200.
+
+
+LOOT BOXES  ★ NEW
+• Four confirmed loot-box types now exist: Cardboard Loot Box, Daily Gift Box, Ricardo's Loot Box, and Infinite Supply Crate.
+• Cardboard: 80% Common → 2,500–5,000 Yen + 10–30 Eevee Coin; 20% Rare → 2–5 Metal Scraps.
+• Daily Gift: Common and Rare Yen/EC rewards, with an Epic reward tier already defined in data.
+• Ricardo's Loot Box: 95% currency reward; 5% Legendary cosmetic/tattoo reward from a five-item pool.
+• Infinite Supply Crate gives 10 reward rolls and can drop crafting materials from Common through Mythical, including Fission Cores at the top tier.
+
+
+COOKING ★ NEW
+• Cooking uses a Pan at a Stove. Mix up to 3 distinct ingredients, with up to 5 of each ingredient, and cook up to 5 batches at once.
+• Six confirmed recipes: Sashimi, Grilled Chicken, Fried Chicken Tray, Stir-Fried Shellfish, Delicious Boiled Crab, and Fried Corn Dog. Near-miss recipes create Burnt versions; bad mixes waste the ingredients.
+• Buyable fish: Trout, Yellowfin Tuna, Perch, Cod (199 Yen), Catfish (299 Yen), and Rainbow Trout (599 Yen). Fish can be sold at the Fish Market and some are cooking ingredients.
+
+
+LIVELY NPCS  ★ NEW
+• Civilians now have generated names, personalities, outfits, and fighting styles.
+• NPCs can wander, chat, fight, and react when attacked.
+
+
+APARTMENTS  ★ NEW
+• Rent an available apartment room for 10,000 Yen directly from its door prompt.
+• You can own only one room at a time, and only the owner can open that room's door.
+• Apartment ownership is session-based: your room is released when you leave the server.
+• The rent system handles room ownership and access; additional room-interior effects are not yet confirmed.
+
+
+MECHANICAL IMPLANTS  ★ NEW
+• Mechanical Implants now drop as long-term rewards from the Infinite Tower, with a confirmed pool of 26 implant entries.
+• You can store up to 20 implants. Implants equip to body parts and can display a visible model on your character.
+• Standard upgrade examples cost 100,000 Yen + 1,000 Eevee Coin per level plus crafting materials.
+• Upgrade success: Level 1 → 2 = 50%; Level 2 → 3 = 15%. Failed upgrades destroy the implant unless insurance saves it.
+• Insurance survival chances: Ferro 50%, Argentum 75%, Caligo 90%.
+• Several upgrade descriptions are still placeholder text, so the unfinished upgrade-description layer remains in development.
+
+
+LOTTERY / SCRATCHCARDS  REWORKED
+• Added a daily Scratchcard activity.
+• Requirement: 200 Total Power.
+• Ticket Price: 999 Yen.
+• Daily Limit: 5 tickets.
+• Maximum Prize: 10,000,000 Yen.
+• Winnings are deposited directly into your bank account.
+
+
+JUJUTSU  ★ NEW STYLE · EXPANDED
+• The fighting-style roster expands from 18 styles to 19 with Jujutsu.
+• Current base values after the 2026-08-14 balance pass: Base M1 Damage 14.8, Base Stun 0.475, M1/M2 Speed 1.00/1.00, M1/M2 Stamina 32/42, Strength Scaling 0.68, Upper Muscle 2.40, Lower Muscle 2.40.
+• Sit Through — 17 Power / 42s cooldown | Grab Skill | I-Frame | Range 5 | Speed 1 | Clash Priority 1.
+• Russian Tie — 18 Power / 42s cooldown | Grab Skill | I-Frame | Range 5 | Speed 1 | Clash Priority 1.
+• Anaconda Choke — 19 Power / 45s cooldown | Counter Skill | I-Frame | Range 5 | Speed 1 | Clash Priority 1.
+• Scissor Sweep — 18 Power / 45s cooldown | Grab Skill | I-Frame | Range 5 | Speed 1 | Clash Priority 1.
+• All four skills use StaminaCost -1, are not Pure-style locked, and have Hyper Armour disabled.
+
+
+NEW STYLE SKILLS  ★ NEW
+Muay Thai received three new attacks:
+• Flying Knee — 12 Power / 30s cooldown.
+• Garuda Fang — 12 Power / 30s cooldown.
+• Raging Elbow — 12 Power / 30s cooldown.
+
+
+Taekwondo received four new attacks:
+• Rushing Kick — 15 Power / 30s cooldown.
+• Flying Side Kick — 15 Power / 30s cooldown.
+• Rising Heel — 15 Power / 30s cooldown.
+• Double Kick — 15 Power / 30s cooldown.
+
+
+🥋 Combat & Balance
+🥋 COMBAT & BALANCE
+← Back to Overview
+
+
+DASH  REWORKED
+• Dashes are now directional and consume Stamina.
+• Standard dashes grant 0.15 seconds of i-frames.
+• Lightning Dash is a faster variant with 0.075 seconds of base i-frames.
+
+
+COMBO DAMAGE DECAY  ADJUSTED
+• Combo decay now starts after 14 hits instead of 9.
+• Damage reduction per decay tier was lowered from 8% to 5%.
+• The minimum combo damage multiplier was raised from 0.50 to 0.65.
+• Longer combos are punished later and less aggressively than before.
+
+
+ATTACK STAMINA  REWORKED
+• M1 and M2 stamina costs now use a unified calculation instead of the old percentage-based drain system.
+• Style stamina costs now scale with Effective Muscle, Strength, Fat, and Attack Speed.
+• Strength contribution to attack stamina is capped at 60 by default unless a style overrides it.
+
+
+BLOCK STAMINA  ADJUSTED
+• Muscle now matters more when attacking or defending a block.
+• Attacker Muscle above 240 against Defender Muscle at or below 240 increases block drain by 10%.
+• Defender Muscle above 240 against an attacker at or below 240 reduces block drain to 85%.
+
+
+ATTACK SPEED & LEAN BUILDS  ADJUSTED
+• Attack Speed keeps its square-root progression against the 6,500 raw stat cap.
+• Lean builds with Muscle + Fat at or below 500 use a 0.80 Lean Speed multiplier.
+
+
+PUNCHING BAG MINIGAME  ★ NEW
+• Punching Bags now use pattern-based inputs instead of only passive hitting.
+• Following the pattern rewards Bag Pattern Points and is used during the new-player tutorial.
+
+
+DAMAGE FEEDBACK  ★ NEW
+• Added damage-number feedback to make hits easier to read during combat.
+
+
+FORETELL  REMOVED
+• Foretell has been removed as part of the Traits V2 replacement.
+
+
+INJURY SYSTEM  ★ NEW
+• Injury is now a real character stat that can reduce combat effectiveness.
+• At maximum Injury, effective stats can be reduced by up to 90%.
+• At maximum Injury, defense can be reduced by up to 30%.
+• Injury scales continuously from 0 to 100 instead of only acting as an on/off debuff.
+
+
+RESTED / FATIGUE  REWORKED
+• Rested is now stored as its own character stat.
+• Rested can provide up to a 12.5% boost at maximum value.
+• The new Rested value works alongside the older Body Fatigue system rather than replacing it completely.
+
+
+PLAYER INTERACTIONS
+These actions all interact with Hyaku's downed-player state. The archaeology pass compared the actual OLD and NEW implementations so returning actions are separated from real revamp changes.
+
+
+Action
+	OLD
+	NEW
+	Key
+	Main change
+	Force Feed
+	No
+	Yes
+	X
+	New; Burnt food → downed target, +5 Hunger, Dizzy 4s
+	Steal / Mug
+	Yes
+	Yes
+	C
+	20–60% → 20–25%; anti-grab check
+	Execute / Grip
+	Yes
+	Yes
+	B
+	Police arrest + Karma execution rules
+	Burst
+	Yes
+	Yes
+	G
+	Unchanged
+	Carry
+	Yes
+	Yes
+	V
+	Unchanged
+	Stance
+	Yes
+	Yes
+	E
+	Technical priority change only
+	
+
+FORCE FEED  ★ NEW
+• Default key: X.
+• Force Feed did not exist in OLD Hyaku.
+• It only targets downed players. A target already being gripped is excluded, and the attacker must not be PvP-excluded.
+• The target scan uses a 5 × 8 × 5 server-validated area around the feeder.
+• Only food with Behaviour = Burnt can be used. Normal cooked food, raw fish, protein, drinks, and standard food do not satisfy the requirement.
+• The feed takes 2 seconds. Pressing Force Feed again can cancel it early.
+• On a completed feed, one Burnt food is consumed, the victim gains 5 Hunger, and the victim receives Dizzy for 4 seconds.
+• Force Feed has a 2-second skill cooldown and no Stamina cost.
+• Burnt food is therefore not only a failed Cooking result—it now has a direct PvP/downstate use.
+
+
+STEAL / MUG  ◆ REWORKED · ▼ NERFED
+• Default key: C.
+• Steal still requires a downed victim and uses a 3-second grip interaction.
+• The same victim can only be mugged once every 600 seconds.
+• Mugging still costs the thief 10 Karma.
+• OLD: the victim could lose 20–60% of their Yen.
+• NEW: the loss range is reduced to 20–25%.
+• NEW also blocks stealing a target who is already being DeRagdoll-grabbed / dragged by another interaction.
+
+
+EXECUTE / GRIP  ◆ REWORKED
+• Default key: B. The key maps to Hyaku's existing Grip action.
+• Non-arrest executions still use a 3-second grip on a downed target before the down-finisher.
+• NEW adds a Police arrest branch: if the attacker is Police and the victim has Karma ≤ 0, Grip becomes an arrest instead of a normal execution.
+• Arrest sets Jail Time from the victim's Karma, reloads the victim's character into the jail flow, and returns abs(Karma × 0.75) Karma to both the officer and the arrested player.
+• Normal executions now interact with alignment too: executing a positive-Karma player costs the attacker Karma, while executing a negative-Karma player grants Karma.
+• Positive victim formula: attacker Karma change = clamp(-|victim Karma| × 0.15, -1000, -25).
+• Negative/zero victim formula: attacker gains |victim Karma| × 0.15.
+
+
+RETURNING ACTION REFERENCE
+BURST  ⚪ UNCHANGED
+• Default key: G. Burst is byte-for-byte unchanged OLD → NEW and should not be advertised as a new mechanic.
+• Requires full Adrenaline (100+), consumes all Adrenaline, and mutes Adrenaline gain for 5 seconds.
+• Grants 1.7 seconds of i-frames, cleanses a large set of crowd-control/status effects, and creates a 35-stud knockback burst.
+• Nearby targets take 1.25 seconds of Stun plus heavy knockback; the burst ignores normal block/parry/i-frame protection.
+
+
+• Carry (V) remains a returning 20-second downed-player carry with no Stamina cost and a 1-second cooldown.
+
+
+
+
+
+
+🥊 Style Balance
+🥊 STYLE BALANCE
+← Back to Overview
+
+
+GLOBAL STYLE CHANGES
+The revamp changes the baseline rules every fighting style plays under before individual style buffs and nerfs are applied.
+
+
+• Attack stamina now uses a flat base + stat-point formula instead of the old percentage-style drain. Raw M1/M2 costs moved from roughly 4 / 6.5 to roughly 30 / 40 for most styles, but Effective Muscle, Strength, Fat, and Attack Speed reduce the real cost.
+• Strength contribution to attack stamina is capped at 60 by default.
+• Base M1/M2 stun was reduced across most of the roster from roughly 0.70 to around 0.40–0.50.
+• Block stamina now reacts to Muscle matchups: attacking a much lighter defender increases block drain by 10%, while defending against a much lighter attacker reduces drain to 85%.
+• Attack Speed now follows the new square-root progression, with a 0.80 lean multiplier when Muscle + Fat is at or below 500.
+• Combo decay starts later at 14 hits, drops by 5% per tier, and cannot fall below a 0.65 damage multiplier.
+
+
+AIKIDO  SIDEGRADE
+Base damage, speed, and scaling are unchanged.
+• M1 Damage: 15 → 15
+• M2 Damage: 16 → 16
+• Base Stun: 0.70 → 0.45
+• M1 / M2 Speed: 1.00 / 1.00 → 1.00 / 1.00
+• M1 / M2 Stamina: 4 / 6.5 → 30 / 40 under the new stamina formula.
+• Strength Scaling: 0.70 → 0.70
+• Upper / Lower Muscle Scaling: 2.40 / 2.40 → 2.40 / 2.40
+Result: hit-for-hit identity is almost unchanged, with the global stun trim being the main difference.
+
+
+JUJUTSU  ★ NEW STYLE
+Jujutsu expands the playable style roster from 18 to 19.
+• M1 Damage: 15
+• M2 Damage: 16
+• Base Stun: 0.45
+• M1 / M2 Speed: 1.00 / 1.00
+• M1 / M2 Stamina: 30 / 40
+• Strength Scaling: 0.70
+• Upper / Lower Muscle Scaling: 2.40 / 2.40
+• Fat Scaling: 0.02
+• Live skills: Sit Through and Russian Tie.
+Result: a new Muscle-heavy grappling style joins the roster.
+
+
+THE MIDDLE  NERFED
+The Middle keeps its heavy identity but loses speed and Muscle scaling.
+• M1 Damage: 16 → 16
+• M2 Damage: 17 → 17
+• Base Stun: 0.70 → 0.50
+• M1 / M2 Speed: 1.00 / 1.00 → 0.91 / 0.91
+• Upper / Lower Muscle Scaling: 3.00 / 2.70 → 2.49 / 2.24
+• Payback Power: 13.5 → 10.8
+• Write 'em All Down no longer has Hyper Armour.
+Result: slower pressure, lower Muscle payoff, and weaker utility on two key skills.
+
+
+KURE  NERFED
+Kure keeps the same base damage and speed, but its skill damage is significantly lower.
+• Base Stun: 0.70 → 0.50
+• M1 Damage: 15 → 15
+• M2 Damage: 20.16 → 20.16
+• Avidya: 13.5 → 9.45
+• Elbow Cut: 13 → 8.71
+• Mountain Breaker: 17 → 8.40
+Result: base combat remains recognizable, but burst from the style's skill kit is much lower.
+
+
+RAISHIN  NERFED
+Raishin remains one of the fastest styles but gives up a large amount of damage and stun pressure.
+• M1 Damage: 14 → 14
+• M2 Damage: 18 → 18
+• Base Stun: 0.70 → 0.425
+• Strength Scaling: 0.80 → 0.70
+• Lightning Flash: 14 → 9.87
+• Cascade: 9.5 → 6.18
+• Thunderclap: 17.2 → 11.18
+Result: speed identity remains, but damage output is substantially lower.
+
+
+SUMO  FULL REWORK — FAT BUILD
+Sumo has been rebuilt around Fat instead of Muscle.
+• M1 Damage: 22.5 → 22.5
+• M2 Damage: 23.5 → 23.5
+• Base Stun: 0.73 → 0.70
+• Upper / Lower Muscle Scaling: 2.10 / 2.10 → 0.50 / 0.50
+• Fat Scaling: 0.90 → 3.20
+• Palm Barrage: 23 → 29.9
+• Bulldoze: 22 → 28.6
+• Body Drop: 25 → 32.5
+• Crushing Throw: 24 → 31.2
+Result: Sumo now rewards dedicated Fat builds and its full skill kit hits significantly harder when built correctly.
+
+
+TAEKWONDO  MIXED
+Taekwondo loses some base M1 pressure but gains new skill variety.
+• M1 Damage: 14 → 12.9
+• M2 Damage: 15 → 15
+• Base Stun: 0.70 → 0.425
+• Head Slam: 14 → 17.64
+• Cleaving Fang: 16 / 40s → 14.96 / 54s
+• New skills: Rushing Kick, Flying Side Kick, Rising Heel, Double Kick.
+Result: weaker basic pressure, one major counter buff, one major grab nerf, and four new attacks.
+
+
+KICKBOXING  MIXED
+Kickboxing's base combat is mostly unchanged outside the global stun trim.
+• M1 Damage: 16.2 → 16.2
+• M2 Damage: 17.55 → 17.55
+• Base Stun: 0.70 → 0.45
+• Rolling: 16 → 19.2
+• Oblique Kick Cooldown: 50s → 44s
+• Swift Kick: 16 / 45s → 14.4 / 36s
+• Spinning Backfist: 18 → 12.24
+Result: stronger Rolling and faster access to some tools, balanced by lower power on Swift Kick and Spinning Backfist.
+
+
+BOXING  REWORKED
+Boxing shifts power away from raw skill numbers and toward character stats.
+• M1 Damage: 13.5 → 13.5
+• M2 Damage: 15 → 15
+• Base Stun: 0.70 → 0.50
+• Gazelle Punch: 15 → 10.5
+• Flicker Jab: 12 → 13.2
+• Liver Blow: 12 → 10.2
+• Counter Cut: 16 / 35s → 10.24 / 38s
+• Skill scaling through Strength, Agility, and Attack Speed is substantially higher than before.
+Result: lower raw burst at low stats, but much stronger scaling for developed Boxing builds.
+
+
+MUAY THAI  MIXED / CORE NERF
+Muay Thai gains more reach and three new skills, while several core attacks are weaker.
+• Range Multiplier: 0.97 → 1.03
+• Base Stun: 0.70 → 0.50
+• Knee Strike: 16 / 40s → 12.8 / 52s
+• Spinning Elbow: 15 / 30s → 8.25 / 38s
+• Roundhouse Kick: 12 / 30s → 9.6 / 27s
+• Ma Deed Kalok: 12 / 40s → 7.8 / 32s and faster execution.
+• New skills: Flying Knee, Garuda Fang, Raging Elbow.
+Result: more options and better reach, but noticeably lower core-skill burst.
+
+
+WRESTLING  NERFED
+Wrestling loses Muscle scaling and several high-damage grapples were reduced.
+• Upper / Lower Muscle Scaling: 2.50 / 2.50 → 2.30 / 2.30
+• Choke Slam: 23.68 / 45s → 20.13 / 52s
+• Elbow Drop: 23.5 / 45s → 21.15 / 42s
+• Suplex: 26.85 / 45s → 21.48 / 58s
+• Whirl Slam: 25.5 / 45s → 17.85 / 46s
+Result: lower burst and generally longer commitment between major grapples.
+
+
+KARATE  SIDEGRADE
+Karate's base damage and speed are stable with lower stun.
+• M1 Damage: 13.5 → 13.5
+• M2 Damage: 14 → 14
+• Base Stun: 0.70 → 0.475
+• Right Koken: 15 → 15.3
+• Six Seiken: 15 → 12.86
+• Feinting Elbow and Devil Lance remain unchanged.
+Result: mostly the same style with one small buff, one moderate nerf, and lower universal stun.
+
+
+NIKO  REWORKED
+Niko attacks faster at base, but its skill burst was heavily reduced.
+• M1 Speed: 1.14 → 1.26
+• M2 Speed: 1.07 → 1.18
+• Base Stun: 0.70 → 0.50
+• Iron Breaker: 13 → 7.8
+• Steel Blast: 15 / 30s → 6.75 / 42s
+• Flash Fire: 15 / 30s → 9 / 36s
+• Weeping Willow: 16.25 / 30s → 8.13 / 55s
+Result: a faster neutral game with far less damage available from individual skills.
+
+
+REINHOLD  NERFED
+Reinhold keeps its heavy base attacks but receives lower Muscle scaling and skill damage.
+• Upper / Lower Muscle Scaling: 2.60 / 2.60 → 2.40 / 2.40
+• Rock Punch: 27 / 80s → 22.28 / 75s
+• Brute Throw: 26 / 50s → 15.6 / 58s
+• Bear Hug: 24 → 21.7
+• Hammer Palm: 21 → 17.01
+Result: less explosive damage from the heavy-skill kit.
+
+
+DEMON FIST  SIDEGRADE
+Demon Fist's base combat remains intact while some skill scaling is trimmed.
+• M1 Damage: 16 → 16
+• M2 Damage: 15.5 → 15.5
+• Base Stun: 0.70 → 0.70
+• Predictive Strikes, Ear Clap, and Cranium Break remain unchanged.
+• Earth Shatter: 14 / 40s → 10.5 / 53s
+Result: the style's base identity is preserved, with Earth Shatter taking the major hit.
+
+
+STREET FIGHTER  UNCHANGED
+Street Fighter has no dedicated base-style entry and uses the shared fallback for basic combat, while its known skills are unchanged.
+• Shoryuken: 16 / 35s → 16 / 35s
+• Tatsumaki: 13 / 35s → 13 / 35s
+• Hadouken: 14.5 / 30s → 14.5 / 30s
+• Blazing Dragon: 15 / 35s → 15 / 35s
+• Hyakuretsukyaku: 20.93 / 40s → 20.93 / 40s
+
+
+KJ  UNCHANGED
+KJ uses the shared base-combat fallback.
+• Ravage: 23 / 80s → 23 / 80s
+
+
+ANSATSUKEN
+Ansatsuken does not have its own base-combat entry in the current style table and is expected to use the shared fallback. Its exact live M1/M2 behavior still needs runtime confirmation.
+
+
+SPECS
+Specs does not have its own base-combat entry in the current style table and is expected to use the shared fallback. Its exact live M1/M2 behavior still needs runtime confirmation.
+
+
+STYLE TAKEAWAYS
+• Biggest winner: Sumo, with the Fat conversion and roughly 25–30% skill-power increases.
+• Boxing is less front-loaded and more dependent on developed character stats.
+• Niko has faster base attacks but far weaker skill damage.
+• Wrestling, Kure, Reinhold, Raishin, and The Middle received some of the heaviest overall reductions.
+• Taekwondo and Muay Thai gain substantially larger move pools despite reductions elsewhere.
+• Jujutsu is the only fully new style in the 18 → 19 roster increase.
+
+
+✨ Skill Changes
+🥋 SKILL CHANGES
+← Back to Overview
+
+
+This page lists exact OLD → NEW Power / Cooldown values for the skills that changed during the revamp. Power is the configured base skill damage before build scaling and other combat modifiers.
+
+
+BOXING  REWORKED
+• Gazelle Punch: 15 / 30s → 10.5 / 30s. Lower raw Power, substantially higher stat scaling.
+• Flicker Jab: 12 / 35s → 13.2 / 35s. Power increased and scaling improved.
+• Liver Blow: 12 / 25s → 10.2 / 25s. Lower raw Power; extender identity retained; scaling improved.
+• Counter Cut: 16 / 35s → 10.24 / 38s. Lower Power and slightly longer cooldown; counter + i-frame behavior retained.
+• One-Two: 0 / 8s → 0 / 8s. Combo-set placeholder unchanged.
+
+
+KARATE  MIXED
+• Right Koken: 15 / 35s → 15.3 / 35s.
+• Six Seiken: 15 / 30s → 12.86 / 30s.
+• Feinting Elbow: 15.2 / 30s → 15.2 / 30s. i-frame behavior retained.
+• Devil Lance: 12 / 30s → 12 / 30s. Extender / pure-style behavior retained.
+
+
+THE MIDDLE  NERFED
+• A Just Vengeance: 18 / 40s → 18 / 40s.
+• Kicking: 18.2 / 40s → 18.2 / 40s.
+• Payback: 13.5 / 35s → 10.8 / 35s. Speed increases slightly from 1.15 → 1.20.
+• Promised Suffering: 22 / 50s → 22 / 50s. Grab + i-frame behavior retained.
+• Write 'em All Down: 18 / 45s → 18 / 45s, but Hyper Armour was removed.
+• The style's skill scaling also moved away from Strength-heavy values toward more Muscle emphasis.
+
+
+AIKIDO / HATSUMI  ◆ REWORKED
+• The existing Hardpoint, Star Drop, Nerve Strike, and Binding Hold entries remain available, while the completed rework adds four new moves with dedicated scaling packages.
+• Shockwave Palm — 15 Power / 30s | Strength 2.3 | Agility 1.0 | Attack Speed 1.0 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.
+• Body Sweep — 15 Power / 30s | Strength 1.9 | Agility 1.0 | Attack Speed 0.5 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.
+• Elbow Smash — 15.5 Power / 30s | Strength 2.5 | Agility 1.0 | Attack Speed 1.0 | Upper/Lower Muscle 0 | Fat 0 | Counter Skill | I-Frame | Range 5 | Clash Priority 1.
+• Palm Bomb — 15 Power / 30s | Strength 2.0 | Agility 0.5 | Attack Speed 0.4 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.
+
+
+MUAY THAI  REWORKED
+• Knee Strike: 16 / 40s → 12.8 / 52s. Grab / pure-style behavior retained.
+• Spinning Elbow: 15 / 30s → 8.25 / 38s. Hyper Armour retained.
+• Ma Deed Kalok: 12 / 40s → 7.8 / 32s. Faster execution, lower Power.
+• Roundhouse Kick: 12 / 30s → 9.6 / 27s. Extender remains, shorter cooldown.
+• Flying Knee: old placeholder → 12 / 30s as a real Muay Thai skill.
+• Garuda Fang: NEW — 12 / 30s.
+• Raging Elbow: NEW — 12 / 30s.
+
+
+TAEKWONDO  EXPANDED
+• Triple Kick: 15 / 30s → 15 / 30s.
+• Whirlwind Spin: 15 / 30s → 15 / 30s. Extender / pure behavior retained.
+• Head Slam: 14 / 35s → 17.64 / 35s. Counter + i-frame retained.
+• Question Mark Kick: 12 / 35s → 12 / 35s. Extender retained.
+• Cleaving Fang: 16 / 40s → 14.96 / 54s. Lower Power and much longer cooldown; grab + i-frame retained.
+• Rushing Kick: NEW — 15 / 30s.
+• Flying Side Kick: NEW — 15 / 30s.
+• Rising Heel: NEW — 15 / 30s.
+• Double Kick: NEW — 15 / 30s.
+
+
+SUMO  BUFFED / REWORKED
+• Palm Barrage: 23 / 60s → 29.9 / 60s.
+• Bulldoze: 22 / 60s → 28.6 / 60s.
+• Body Drop: 25 / 60s → 32.5 / 60s. Hyper Armour retained.
+• Crushing Throw: 24 / 60s → 31.2 / 60s. Grab / pure-style behavior retained.
+• Style-wide scaling shifts heavily into Fat, making these increases especially valuable to dedicated Fat builds.
+
+
+WRESTLING  NERFED
+• Choke Slam: 23.68 / 45s → 20.13 / 52s.
+• Elbow Drop: 23.5 / 45s → 21.15 / 42s. Speed 1.50 → 1.24.
+• Suplex: 26.85 / 45s → 21.48 / 58s.
+• Whirl Slam: 25.5 / 45s → 17.85 / 46s.
+• Wrestling's skill scaling was reduced alongside these Power changes.
+
+
+KURE  NERFED
+• Lion's Bite: 13 / 35s → 13 / 35s. Grab / extender retained.
+• Avidya: 13.5 / 35s → 9.45 / 38s.
+• Elbow Cut: 13 / 35s → 8.71 / 33s. Extender retained.
+• Mountain Breaker: 17 / 40s → 8.40 / 40s. New speed value 1.17.
+
+
+DEMON FIST  MOSTLY STABLE
+• Predictive Strikes: 25 / 35s → 25 / 35s. Counter retained.
+• Ear Clap: 13 / 35s → 13 / 35s. Extender retained.
+• Cranium Break: 30 / 50s → 30 / 50s. Grab + i-frame retained.
+• Earth Shatter: 14 / 40s → 10.5 / 53s.
+
+
+RAISHIN  NERFED
+• Lightning Flash: 14 / 35s → 9.87 / 35s. i-frame + extender retained.
+• Cascade: 9.5 / 50s → 6.18 / 50s. Grab + i-frame retained.
+• Dream Walking: 15.75 / 30s → 15.75 / 30s. Counter + i-frame retained.
+• Thunderclap: 17.2 / 40s → 11.18 / 40s.
+
+
+NIKO  ◆ REWORKED
+• The earlier Niko skill reductions remain part of the revamp: Iron Breaker 13 / 35s → 7.8 / 35s; Steel Blast 15 / 30s → 6.75 / 42s; Flash Fire 15 / 30s → 9 / 36s; Weeping Willow 16.25 / 30s → 8.13 / 55s.
+• The completed rework adds a new core move set with shared scaling: Strength 2.5, Agility 0.3, Attack Speed 0.4, Upper Muscle 0, Lower Muscle 0, Fat 0.
+• Death's Maw — 9.5 Power | Entry Cooldown 30s | SkillData Cooldown 45s | Range 8 | Speed 1 | Stamina -1 | Counter Skill | Clash Priority 2.
+• Flashing Steel — 8 Power | Entry Cooldown 30s | SkillData Cooldown 40s | Range 8 | Speed 1 | Stamina -1 | Counter Skill | Clash Priority 2.
+• Jellyfish Hold — 8 Power | Entry Cooldown 30s | SkillData Cooldown 40s | Range 8 | Speed 1 | Stamina -1 | Grab Skill | Clash Priority 2.
+• Niko's base M1/M2 speed and Strength scaling were also increased in the 2026-08-14 balance pass.
+
+
+REINHOLD  NERFED
+• Rock Punch: 27 / 80s → 22.28 / 75s. Pure + Hyper Armour retained.
+• Brute Throw: 26 / 50s → 15.6 / 58s.
+• Bear Hug: 24 / 50s → 21.70 / 50s.
+• Hammer Palm: 21 / 40s → 17.01 / 40s.
+
+
+STREET FIGHTER  UNCHANGED
+• Shoryuken: 16 / 35s → 16 / 35s.
+• Tatsumaki: 13 / 35s → 13 / 35s. Extender retained.
+• Hadouken: 14.5 / 30s → 14.5 / 30s.
+• Blazing Dragon: 15 / 35s → 15 / 35s.
+• Hyakuretsukyaku: 20.93 / 40s → 20.93 / 40s.
+
+
+KICKBOXING  MIXED
+• Rolling: 16 / 40s → 19.2 / 40s.
+• Oblique Kick: 14 / 50s → 14 / 44s.
+• Swift Kick: 16 / 45s → 14.4 / 36s.
+• Spinning Backfist: 18 / 60s → 12.24 / 60s.
+
+
+KJ  UNCHANGED
+• Ravage: 23 / 80s → 23 / 80s. Grab + i-frame retained.
+
+
+JUJUTSU 
+• Sit Through — NEW: 17 Power / 42s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.
+• Russian Tie — NEW: 18 Power / 42s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.
+• Anaconda Choke — NEW: 19 Power / 45s cooldown | Stamina -1 | Range 5 | Speed 1 | Counter Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.
+• Scissor Sweep — NEW: 18 Power / 45s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.
+• Jujutsu now has four live skills; Anaconda Choke and Scissor Sweep are no longer unfinished scaffolding.
+
+
+NEW SKILLS SUMMARY
+Muay Thai:
+• Flying Knee — 12 / 30s.
+• Garuda Fang — 12 / 30s.
+• Raging Elbow — 12 / 30s.
+
+
+Taekwondo:
+• Rushing Kick — 15 / 30s.
+• Flying Side Kick — 15 / 30s.
+• Rising Heel — 15 / 30s.
+• Double Kick — 15 / 30s.
+
+
+Jujutsu:
+• Sit Through — 17 / 42s.
+• Russian Tie — 18 / 42s.
+• Anaconda Choke — 19 / 45s.
+• Scissor Sweep — 18 / 45s.
+
+
+
+
+BALANCE TAKEAWAYS
+• Sumo is the clearest overall winner from the style/skill pass.
+• Wrestling, Kure, Reinhold, Raishin, The Middle, and Niko's skill kit receive some of the strongest reductions.
+• Boxing is intentionally more stat-dependent than before.
+• Taekwondo and Muay Thai trade some old power for much larger move pools.
+• No previously complete skill was fully removed in this pass; Flying Knee moved from an old placeholder into a real Muay Thai skill.
+
+
+📊 Stat Changes
+📊 STAT CHANGES
+← Back to Overview
+
+
+The effective-stat curves have been heavily reworked so early and mid-game stats keep more value while extreme builds still have diminishing returns.
+
+
+STAT SOFTCAP EFFECTIVENESS
+Stat
+	Current effective scaling
+	What it means
+	Strength
+	0–1000 100%; 1000–1500 80%; 1500–2000 65%; 2000–2500 60%; 2500–3500 45%; 3500–4500 30%; 4500–6000 15%; 6000+ 5%
+	Stronger early/mid scaling with smoother falloff.
+	Muscle
+	0–500 100%; 500–1500 65%; 1500–2500 50%; 2500–3500 45%; 3500–4500 30%; 4500–6000 15%; 6000+ 5%
+	Much stronger across normal build ranges.
+	Agility
+	0–1000 100%; 1000–1500 55%; 1500–2000 40%; 2000–2500 25%; 2500–3000 10%; 3000+ 1%
+	Stronger low/mid scaling with a clearer soft cap after 3,000.
+	Attack Speed
+	0–1500 100%; 1500–2000 55%; 2000–2500 20%; 2500–3000 5%; 3000+ 1%
+	Much stronger early progression; most value is concentrated below 3,000 raw.
+	Durability
+	0–2000 100%; 2000–3000 50%; 3000–3500 40%; 3500–4000 35%; 4000–5000 20%; 5000–5500 10%; 5500+ 10%
+	Stronger early scaling and keeps a 10% contribution after 5,500.
+	Stamina
+	0–1500 100%; 1500–2500 70%; 2500–3500 60%; 3500–4500 50%; 4500–5500 40%; 5500–6500 30%; 6500–7500 15%; 7500+ 0%
+	Much stronger through 7,500; additional Effective Stamina stops after 7,500 raw.
+	Fat
+	Same brackets as before.
+	No curve change yet.
+
+
+
+
+	
+
+
+
+BALANCE PASS — 2026-08-14
+This pass uses balance-pass-2026-08-14.json. Test build: 2000 Strength, 2000 Muscle, 300 Fat, 1000 Agility, 1000 Attack Speed, 1000 Durability, 1000 Stamina stat, and 100 Max Stamina.
+• Aikido and Jujutsu used the valid BaseStun field; the supplied BaseSun name was normalized to BaseStun.
+• IMPORTANT: Runtime M2 damage is currently M1 damage × 1.12. BaseDamageM2 changes below are stored in style data but do not currently alter combat damage directly.
+
+
+STYLE VALUE CHANGES
+AIKIDO  ▼ NERFED
+• BaseStun 0.45 → 0.475; BaseDamageM1 15 → 14.5; stored BaseDamageM2 16 → 15.5.
+• M1/M2 Stamina Cost 30/40 → 33.5/42.5. Upper/Lower Muscle Scaling 2.4/2.4 → 2.2/2.2.
+• Test build: M1 236.76 → 218.22; M2 265.18 → 244.40; drain 130/140 → 133.5/142.5.
+
+
+BOXING — LONG GUARD  ▼ NERFED
+• BaseStun 0.5 → 0.425; BaseDamageM1 13.5 → 13.
+• M1/M2 Stamina Cost 30/40 → 32/41.
+• Test build: M1 177.33 → 170.77; M2 198.61 → 191.26; drain 130/140 → 132/141.
+
+
+DEMON FIST  ◆ REBALANCED
+• Strength Scaling 0.58 → 0.6; Upper Muscle 2.9 → 2.6; Lower Muscle 2.8 → 2.35; Fat Scaling 0 → 0.01.
+• M1/M2 Stamina Cost 30/40 → 35/44.
+• Test build: M1 266.81 → 246.91; M2 298.83 → 276.54; drain 130/140 → 135/144.
+
+
+JUJUTSU  ▼ LIGHT NERF
+• Strength Scaling 0.7 → 0.68; BaseStun 0.45 → 0.475; BaseDamageM1 15 → 14.8.
+• M1/M2 Stamina Cost 30/40 → 32/42.
+• Test build: M1 236.76 → 231.78; M2 265.18 → 259.60; drain 130/140 → 132/142.
+
+
+KARATE  ▼ NERFED
+• Strength Scaling 0.815 → 0.8; BaseDamageM1 13.5 → 13.
+• M1/M2 Stamina Cost 30/40 → 33.5/42.5.
+• Test build: M1 212.74 → 203.66; M2 238.27 → 228.10; drain 130/140 → 133.5/142.5.
+
+
+KICKBOXING  ▼ NERFED
+• BaseDamageM1 16.2 → 15.2. M1/M2 Stamina Cost 30/40 → 34/44.
+• Test build: M1 203.08 → 190.55; M2 227.45 → 213.41; drain 130/140 → 134/144.
+
+
+KURE  ▼ NERFED
+• BaseDamageM1 15 → 14.5; Upper Muscle Scaling 2.5 → 2.3.
+• M1/M2 Stamina Cost 30/40 → 34/42.
+• Test build: M1 241.56 → 228.18; M2 270.55 → 255.56; drain 130/140 → 134/142.
+
+
+MUAY THAI  ▼ LIGHT NERF
+• BaseDamageM1 14 → 13.6; stored BaseDamageM2 15 → 14.6; Upper Muscle Scaling 2.4 → 2.35.
+• M1/M2 Stamina Cost 30/40 → 33/42.
+• Test build: M1 235.27 → 227.30; M2 263.50 → 254.58; drain 130/140 → 133/142.
+
+
+NIKO  ▲ BUFFED / HIGHER STAMINA
+• M1 Speed 1.26 → 1.32; M2 Speed 1.18 → 1.30; Strength Scaling 0.75 → 0.78.
+• M1/M2 Stamina Cost 30/40 → 34.5/42.5.
+• Test build: M1 234.99 → 237.72; M2 263.19 → 266.24; drain 130/140 → 134.5/142.5.
+• Measured attack-speed multipliers: M1 1.48 → 1.54; M2 1.41 → 1.52.
+
+
+RAISHIN  ▼ STAMINA NERF
+• Damage is unchanged in this pass. M1/M2 Stamina Cost 30/40 → 35/46.
+• Test build: M1 161.50 → 161.50; M2 180.88 → 180.88; drain 130/140 → 135/146.
+
+
+REINHOLD  ▼ HEAVY NERF
+• BaseDamageM1 23.5 → 18.8; stored BaseDamageM2 24.5 → 19.6; Fat Scaling 0 → 0.01.
+• Test build: M1 297.94 → 238.56; M2 333.69 → 267.19. Stamina drain remains 135/140 on this build.
+• This is roughly a 20% damage reduction on the supplied test build.
+
+
+SUMO  ▲ FAT-SCALING SHIFT
+• Strength Scaling 0.18 → 0.15; Fat Scaling 3.2 → 3.6.
+• Test build at 300 Fat: M1 206.38 → 212.34; M2 231.15 → 237.83; drain remains 135/145.
+• This result is build-dependent; low-Fat and high-Fat builds can shift differently.
+
+
+TAEKWONDO  ▲ BUFFED
+• BaseStun 0.425 → 0.525; BaseDamageM1 12.9 → 13.5.
+• M1/M2 Stamina Cost 30/40 → 34/44.
+• Test build: M1 182.28 → 190.76; M2 204.16 → 213.65; drain 130/140 → 134/144.
+• Damage rises by about 4.7% on this build, alongside the much larger stun increase.
+
+
+THE MIDDLE  ▼ LIGHT NERF / STAMINA INCREASE
+• BaseDamageM1 16 → 15.9; Upper Muscle Scaling 2.49 → 2.45.
+• M1/M2 Stamina Cost 30/40 → 35.5/47.
+• Test build: M1 248.88 → 246.15; M2 278.74 → 275.69; drain 130/140 → 135.5/147.
+
+
+WRESTLING  ▼ HEAVY NERF
+• BaseDamageM1 22.5 → 18.55; stored BaseDamageM2 23.5 → 19.27.
+• M1/M2 Stamina Cost 30/35 → 34/44.
+• Test build: M1 275.23 → 226.91; M2 308.26 → 254.14; drain 130/135 → 134/144.
+• This is roughly a 17.6% damage reduction on the supplied test build.
+
+
+BALANCE WATCHLIST
+• Reinhold and Wrestling receive the largest damage reductions in this test configuration.
+• Niko gains damage and attack speed, but pays more stamina per attack.
+• Sumo shifts further toward Fat scaling and should be judged across multiple Fat values rather than only this 300-Fat test.
+• Taekwondo gains both damage and substantially more stun, so combo-lock pressure should be monitored.
+
+
+SKILL FOLLOW-UP — NEW MOVE DATA
+The following entries are newly added move data for this small update. Values below are taken directly from the supplied skill definitions.
+
+
+AIKIDO / HATSUMI — 4 NEW REWORK MOVES
+• Shockwave Palm — Power 15 | Cooldown 30s | Strength 2.3 | Agility 1 | Attack Speed 1 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1
+• Body Sweep — Power 15 | Cooldown 30s | Strength 1.9 | Agility 1 | Attack Speed 0.5 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1
+• Elbow Smash — Power 15.5 | Cooldown 30s | Strength 2.5 | Agility 1 | Attack Speed 1 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1 | Counter Skill | I-Frame
+• Palm Bomb — Power 15 | Cooldown 30s | Strength 2 | Agility 0.5 | Attack Speed 0.4 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1
+
+
+NIKO — 3 LIVE REWORK MOVES
+All three share Strength 2.5, Agility 0.3, Attack Speed 0.4, Upper Muscle 0, Lower Muscle 0, Fat 0.
+• Death's Maw — Power 9.5 | Entry Cooldown 30s | SkillData Cooldown 45s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Counter Skill
+• Flashing Steel — Power 8 | Entry Cooldown 30s | SkillData Cooldown 40s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Counter Skill
+• Jellyfish Hold — Power 8 | Entry Cooldown 30s | SkillData Cooldown 40s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Grab Skill
+
+
+JUJUTSU — 4 LIVE SKILLS
+• Sit Through — Power 17 | Cooldown 42s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour
+• Russian Tie — Power 18 | Cooldown 42s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour
+• Anaconda Choke — Power 19 | Cooldown 45s | Stamina -1 | Range 5 | Speed 1 | Counter Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour
+• Scissor Sweep — Power 18 | Cooldown 45s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour
+
+
+GUILLOTINE  ✦ IN DEVELOPMENT
+• Guillotine has the same Niko scaling entry (Strength 2.5 / Agility 0.3 / Attack Speed 0.4), but its full skill definition is currently commented out, so it is not counted as a live move in this update.
+
+
+📈 Progression & Builds
+📈 PROGRESSION & BUILDS
+← Back to Overview
+
+
+ACTIVE PROGRESSION  ★ NEW
+• Normal gameplay can now contribute small amounts of progression instead of relying only on passive training.
+• Fighting players or NPCs can provide small stat gains with anti-farm limits.
+• Running can provide small Stamina and Agility gains.
+• Delivery jobs can provide small Stamina and Agility bonuses.
+• Dedicated training is still intended to be the fastest way to grow your stats.
+
+
+SKILL EXP MANUALS  ★ NEW
+• Added Skill EXP Manuals as another way to progress skills.
+• Skill Storage, Skill Loadouts, Stored Skills, and Hotbars return from the previous version.
+• Manuals grant Skill EXP and support the new skill-upgrade progression.
+
+
+TRAINING MINIGAMES  ★ NEW
+• Strength and Attack Speed now have dedicated training minigames.
+• Punching Bag patterns add a more active training option and reward Bag Pattern Points.
+
+
+HEIGHT SYSTEM  ★ NEW
+• Height and Width are now stored character stats with reroll controls.
+• Height currently affects Walk Speed and Jump Power.
+• Character and accessory scaling has been improved for larger Muscle builds.
+
+
+TOTAL POWER  ★ NEW
+• Added Total Power as a combined measurement of your build.
+• Total Power uses Muscle, Agility, Strength, Durability, Attack Speed, Fat, and Stamina.
+• Current formula: (Muscle + Agility + Strength + Durability + Attack Speed + Fat + Stamina) / 32.
+
+
+MUSCLE CALCULATION  CHANGED
+• Combined Muscle now uses the full Upper Muscle + Lower Muscle total.
+
+
+
+
+
+
+
+
+KARMA, BOUNTY & JAIL  ★ NEW
+• Karma now tracks positive and negative alignment ranks.
+• Positive ranks include Civilian, Helper, Enforcer, and Saint.
+• Negative ranks include Thug, Outlaw, Gangster, and Tyrant.
+• Karma feeds into Bounty, Jail Time, and Bail calculations.
+• Added a Bounty leaderboard and support for high-bounty progression.
+
+
+TALENT CARDS  REWORKED
+• Added rarity-based Talent Cards across Money, Grind, Fighting, and General categories.
+• Talents range from Common to Mythical and can change how a build progresses or fights.
+
+
+MECHANICAL IMPLANTS  ★ NEW
+• Mechanical Implants are long-term Infinite Tower build rewards with a confirmed 26-entry drop pool.
+• You can store up to 20 implants; implants attach to specific body parts and can display visible models.
+• Standard upgrades use 100,000 Yen + 1,000 Eevee Coin per level plus crafting materials.
+• Upgrade success examples: Level 1 → 2 = 50%; Level 2 → 3 = 15%.
+• Failed upgrades destroy the implant unless insurance protects it. Insurance chances: Ferro 50%, Argentum 75%, Caligo 90%.
+• Implants can be pushed beyond normal levels through Overclocking, while several upgrade descriptions are still unfinished and remain in development.
+
+
+🎭 Traits & Talents
+🎭 TRAITS & TALENTS
+← Back to Overview
+
+
+TRAITS V2  FULL REWORK
+All previous traits have been replaced with a Zodiac-based roster built around Rhythm, timing, defense, mobility, and progression.
+
+
+Taurus
+• Taking hits steals part of the opponent's Rhythm gain.
+• A Block Counter fully drains their Rhythm and slows them for 2.5s. 30s cooldown.
+
+
+Leo
+• At max Rhythm, Rhythm drain pauses for 4s and you gain 15% Attack Speed. 35s cooldown.
+
+
+Gemini
+• Below 50% Rhythm: slightly slower movement and +10% Stamina regeneration.
+• Above 50% Rhythm: +7% run speed but 10% higher Stamina usage.
+
+
+Aries
+• Attacks grant bonus Rhythm below 40% Rhythm.
+• Rhythm charges slower above 65%.
+
+
+Crabser
+• Below 67% Rhythm: +10% faster Rhythm charge but -5% Durability.
+• Above 67% Rhythm: slower Rhythm charge but +8% Durability.
+• Rhythm remains at 100% for 4s. 35s cooldown.
+
+
+Virgo
+• Precision Matrix grants +7% Critical Chance and +5% Attack Speed.
+• Max-Rhythm damage bonus is reduced from 15% to 12%.
+
+
+Libra
+• Light attacks empower your next heavy attack by 1.5% each, up to 12%.
+• A fully stacked heavy applies a 2.5s slow.
+
+
+Scorpio
+• At max Rhythm, Rhythm drain pauses for 2.5s.
+• The first skill used during this window drains 10% of the opponent's Mode bar. 40s cooldown.
+
+
+Sagittarius
+• Every M1 has a 10% chance to trigger a phantom hit for 50% M1 damage with no hitstun.
+• 15s cooldown after triggering.
+
+
+Capricorn
+• Passive Rhythm drain cannot reduce Rhythm below 50%.
+
+
+Aquarius
+• Skill and Style EXP gain is increased by 25%.
+
+
+Pisces
+• Perfect Block and Counter windows are extended by 0.10s.
+• Missing a Counter increases its cooldown from 10s to 18s.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TALENT CARD SYSTEM  REWORKED
+Talent Cards create build modifiers across Money, Grind, Fighting, and General categories. Rarities range from Common to Mythical.
+
+
+MONEY TALENTS
+• Greedy — Legendary: Gain 25% more Yen from all sources.
+• Fueled By Yen — Epic: Completing a delivery restores all Stamina and grants +20% move speed for 30s.
+• Positive Attitude — Common: Gain 1 extra experience every 2 completed jobs.
+• Materialistic — Common: Lose 20% less Yen when robbed.
+
+
+GRIND TALENTS
+• Fasting — Epic: Hunger drains 40% slower.
+• Absorbent — Rare: Brute Juice and Whey Protein effects last twice as long.
+• Prodigy — Epic: Gain 2% more stats from stat progression.
+
+
+FIGHTING TALENTS
+• Sudden Attack — Legendary: Punishing an enemy immediately after they miss a parry puts their parry on a longer cooldown.
+• Prince Of Black Sparks — Mythical: Knockback skills can trigger Black Flash based on Rhythm, with proc chance and damage scaling with Rhythm.
+• Divine Constraint — Legendary: Lose Mode access but permanently gain +7.5% damage, +10% swing speed, +10% dash distance, and +10% defense.
+• True Focus — Legendary: +50% Rhythm gain. At 100% Rhythm, enter a mini Flow state with +10% swing speed and +10% damage for 10s. 45s cooldown.
+• Knockout — Legendary: Knockback skills Knock opponents below 15% HP.
+• Iron Recovery — Legendary: Gain 25% more HP and Stamina recovery after knocking someone down.
+• Ground & Pound — Epic: Deal 15% more damage to ragdolled or knocked players.
+• Lung-Shot — Epic: Hitting an enemy reduces their Stamina regeneration by 20% for 5s.
+• Punisher — Rare: M1s reset after a successful Guard Break or Perfect Block.
+• Counter State — Rare: Landing F+M2 increases the damage of your next skill by 20%. 30s cooldown.
+• Perfectionist — Rare: Deal 10% more damage above 50% HP, but 10% less below 50% HP.
+• Second Wind — Rare: A successful Perfect Dodge or Parry instantly restores 10% of missing Stamina.
+• Healing Serum — Common: Passive health regeneration while in combat is 15% faster.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GENERAL TALENTS
+• Born From Giants — Mythical: +20% size, +10% damage, +10% defense, and 25% less run-speed penalty from Muscle and Fat.
+• Underdog — Legendary: Deal 10% more damage to players with higher Total Power.
+• Imaginative — Legendary: Gain 1 random Skill EXP every 10 bag hits, 5 NPC hits, or 2 player hits.
+• Pain Tolerance — Legendary: Each attack taken reduces incoming damage by 2%, stacking to 20%. Resets after 6s without taking damage.
+• Faster Fists — Epic: M1s are 10% faster but deal 7.5% less damage.
+• Fat Chud — Epic: +200 maximum Fat capacity and 25% faster Fat gain.
+• Refreshing Embrace — Epic: Grabs reset one random skill currently on cooldown. 30s cooldown.
+• Conditioned Legs — Rare: Dash distance is increased by 20%.
+• Kindness — Common: Deal 25% less damage to gang members.
+• Hyperventilator — Common: Stamina regenerates 15% faster.
+
+
+ADDITIONAL TALENTS
+• Extra Inch — Uncommon.
+• Golden Signature — Mythical.
+
+
+🌆 World & Systems
+🌆 WORLD & SYSTEMS
+← Back to Overview
+KARMA  REWORKED
+Your actions now feed into a larger alignment system with visible rank bands on both sides of Karma.
+Positive Karma:
+• Civilian — 0+
+• Helper — 100+
+• Enforcer — 500+
+• Saint — 1,000+; displayed with a gold rank color.
+Negative Karma:
+• Thug — 0-
+• Outlaw — 100-
+• Gangster — 500-
+• Tyrant — 1,000-; displayed with a purple rank color.
+• Neutral Karma remains white at exactly 0.
+
+
+BOUNTY HUNTING  ★ NEW
+• Bounty is now its own job progression with Level and EXP.
+• A Bounty leaderboard has been added for tracking high-value targets.
+• Bounty value scales from the absolute size of a player's Karma.
+• Bounty Price = |Karma| × 250 Yen.
+• Minimum bounty value: 5,000 Yen.
+• Maximum bounty value: 10,000,000 Yen.
+
+
+POLICE, JAIL & BAIL  ★ NEW
+• Police status is now tracked directly on player data and connects into Bounty and Jail systems.
+• Jail Time scales with the absolute size of a player's Karma.
+• Jail sentences have a minimum of 10 minutes and can scale up to roughly 24 hours.
+• A dedicated Jail timer / Bail interface has been added.
+• Bail scales from remaining Jail Time at 20 Yen per second.
+• Minimum Bail: 5,000 Yen.
+• Maximum Bail: 30,000,000 Yen.
+
+
+LIVELY NPCS  ★ NEW
+The world now supports ambient civilian NPCs designed to feel less static.
+• Civilians can be generated with male, female, or unisex Japanese names.
+• NPCs can have different personalities, outfits, stat sets, fighting styles, and movement behavior.
+• Civilians can wander around the world rather than remaining fixed in one spot.
+• NPCs can chat and use different message pools.
+• NPCs can fight and retaliate when attacked.
+• NPC appearance and combat behavior are separated so the system can support more variety over time.
+
+
+APARTMENTS / HOUSING  ★ NEW
+• Rent an unoccupied apartment room for 10,000 Yen from the room-door prompt.
+• A player can own only one room at a time.
+• The door displays either “Rent for 10,000 Yen” or the current owner's name, and only the owner can open the rented room.
+• Ownership is session-based rather than permanent: your room is released when you leave the server and can then be rented by another player.
+• The confirmed apartment system currently handles rent, ownership, and door access. Additional bed/storage/interior effects are not defined by the rental system itself.
+
+
+DAILY REWARD NEWS STAND  ★ NEW
+• Interact with the News Stand's “Claim Daily Rewards” prompt; the prompt uses roughly a 0.5-second hold.
+• You can claim once per day and build a Daily Login Combo up to day 30.
+• Yen scales from 1,000 on day 1 to 30,000 on day 30.
+• Eevee Coin starts on day 5 at 50 EC and scales up to 250 EC by day 30.
+• Random stat-point rewards scale from 1 point to 3 points. Eligible stats include Strength, Attack Speed, Stamina, Durability, Agility, and Upper/Lower Muscle when those Muscle stats are above 300.
+• Claiming again inside 24 hours is blocked.
+• Missing one day clears the claimed state without immediately wiping the combo; missing two or more days resets the streak combo to 0.
+
+
+GANG BOOSTS  ★ NEW
+• Gang Base machines can be boosted with Yen for 30 minutes at a time.
+• Bench Machine Boost — 500,000 Yen — +5% bench-machine training output — 30 min.
+• Squat Machine Boost — 500,000 Yen — +5% squat-machine training output — 30 min.
+• Pull-Up Bar Boost — 500,000 Yen — +5% pull-up-bar training output — 30 min.
+• Treadmill Boost — 250,000 Yen — +5% treadmill training output — 30 min.
+• Bike Boost — 250,000 Yen — +5% bike training output — 30 min.
+• Bed Boost — 200,000 Yen — +25% bed effectiveness — 30 min.
+• This gives Gang Bases a direct shared progression use instead of being only a social location.
+
+
+FIRST-TIME TUTORIAL  ★ NEW
+The revamp now has a guided first-time progression path instead of dropping new players directly into the full game.
+Tutorial flow:
+• Reserve a Punching Bag.
+• Complete Bag Pattern Points.
+• Use Pull-Ups.
+• Learn how to open the Shop with M.
+• Complete a Job.
+• Finishing the tutorial rewards 5,000 Yen.
+• Tutorial Step and Tutorial Count are saved so the game can track progression through the onboarding flow.
+
+
+
+
+
+
+💰 Economy & Loot
+💰 ECONOMY & LOOT
+← Back to Overview
+LOTTERY / SCRATCHCARDS  REWORKED
+The lottery has been rebuilt around a limited daily purchase loop instead of the old configuration.
+• Ticket Price: 999 Yen.
+• Daily Limit: 5 tickets.
+• Requirement: 200 Total Power.
+• Maximum Prize: 10,000,000 Yen.
+• The 10,000,000 Yen prize uses a 0.2 chance value in the 10M reward tier.
+• Lottery purchase date and tickets bought today are now tracked per player.
+• Winnings are deposited directly into the player's bank account.
+
+
+LOOT BOXES  ★ NEW
+Four loot-box types are currently confirmed. Each box rolls from its own weighted reward pool.
+
+
+CARDBOARD LOOT BOX
+• Source: Hourly Merchant for 5,000 Yen, plus random-drop sources.
+• 1 reward roll per box.
+• 80% Common — 2,500–5,000 Yen AND 10–30 Eevee Coin.
+• 20% Rare — 2–5 Metal Scraps.
+
+
+DAILY GIFT BOX
+• Source: daily-reward logic.
+• 1 reward roll per box.
+• 80% Common — 1,000–3,000 Yen AND 5–25 Eevee Coin.
+• 20% Rare — 3,000–5,000 Yen AND 25–50 Eevee Coin.
+• Epic tier is defined but not currently rolled — 5,000–10,000 Yen AND 25–50 Eevee Coin.
+
+
+RICARDO'S LOOT BOX
+• Source: Ricardo-related boss content.
+• 1 reward roll per box.
+• 95% Common — 10,000–20,000 Yen AND 100–200 Eevee Coin.
+• 5% Legendary — one cosmetic from Ricardo's Coat, Ricardo's Glasses, Chains Of Loyalty, Ricardo's Leggings, or Vengeance tattoo.
+
+
+INFINITE SUPPLY CRATE
+• Secret / high-tier source.
+• 10 reward rolls per crate.
+• 60% Common — 10–50 each of Metal Scraps, Wire Bundle, Biolexin, Glass Shards, Coil.
+• 25% Rare — 10–50 each of Circuit Board, Titanium Alloy, Industrial Machine Scraps.
+• 10% Epic — 10–50 each of Gold Dust, Golden Gear.
+• 4% Legendary — 10–50 each of Empty Core, Uranium.
+• 1% Mythical — 10–50 Fission Core.
+• Loot boxes support opening quantities of 1, 10, or 50 at a time.
+
+
+
+
+PERSONAL STORAGE  ★ NEW
+• Added personal storage for materials and progression items.
+• Stored materials are synchronized to the player's saved Material Inventory.
+• Storage includes search.
+• Storage can sort by rarity.
+• The storage system is designed to hold materials for systems such as Crafting and other progression loops.
+
+
+HOURLY MERCHANT  ★ NEW
+• The Hourly Merchant appears at the Gang Base with 3 stock slots and refreshes every hour on the shared rotation timer.
+• Purchase limits are tracked per player and reset with the next rotation.
+
+
+CURRENT STOCK POOL
+• Clan Reroll Token — Common — 10,000 Yen — amount 1 — limit 3.
+• Trait Reroll Token — Common — 7,500 Yen — amount 1 — limit 3.
+• Cardboard Loot Box — Common — 5,000 Yen — amount 1 — limit 10.
+• Metal Scraps — Uncommon — 1,000 Yen — amount 5 — limit 3.
+• Wire Bundle — Uncommon — 1,000 Yen — amount 5 — limit 3.
+
+
+WHAT THEY DO
+• Clan Reroll Token rerolls your clan.
+• Trait Reroll Token rerolls your trait.
+• Cardboard Loot Box opens the Cardboard reward pool below.
+• Metal Scraps and Wire Bundles are crafting / implant-upgrade materials.
+• This gives players a direct Yen sink for rerolls, loot boxes, and early crafting materials.
+
+
+ROTATION SHOP ◆ REWORKED · VHS STORE ★ NEW
+• ◆ REWORKED: OLD had Accessory + Emote sections; NEW keeps those and adds Fish + VHS.
+• Refresh: every 60 minutes on a fixed server-wide schedule. Every player sees the same stock for that rotation.
+• Total stock: 16 slots — 4 Accessory, 4 Emote, 4 Fish, 4 VHS.
+• Rarity weights per slot: Common 50, Uncommon 30, Rare 15, Epic 5, Legendary 1, Mythic 0.1.
+• 6AM GMT+7 guarantee: slot 1 of every section is forced Legendary, with a 1-in-10 chance to become Mythic instead.
+• Accessories, clothing, and emotes are one-time ownership purchases; owned items cannot be bought again.
+
+
+ACCESSORY STOCK
+• Common — Oni Horn, Black Mask — 10,000 Yen.
+• Uncommon — Snowflake Pendant, Pirate Cape, Red Cape, Cobalt Horn, Grinning Mask, Plated Mask, Trainer Cap, Urahara's Hat, Law's Hat, Conductor Hat — 15,000 Yen.
+• Rare — Red Oni Mask, Silver Oni Mask, Devil's Mask, Hollow Mask, Kurosaki's Cape, Tilted Leaf Village Headband, Zayuke Turban, Zayuke Sword, Zayuke Poncho, Sand Gourd, Shigure Katana, Anbu Mask, Leaf Village Headband, Demonic Horn, Hollowfied Mask, Smiling Mask, Hanafuda Earrings — 20,000 Yen.
+• Epic — Dragon Tail, Angel Halo, Crown Of Thorns, Lion Cape, Verso's Cloak, Renoir's Coat, Hokage Cape — 35,000 Yen.
+• Legendary — Purple Glowing Eye, Red Glowing Eye, Blue Glowing Eye, Igris's Head — 50,000 Yen.
+• Mythic — Primordial Crown, Pantheon's Helmet, Cursed Fist — 4,000 Eevee Coin.
+
+
+CLOTHING STOCK
+• Common — Akira Shirt / Pants — 10,000 Yen each.
+• Rare — Nakuto, Zayuke, Sakaru, Desert Zayuke Shirt / Pants — 35,000 Yen each.
+• Legendary — Igris Shirt / Pants — 50,000 Yen each.
+
+
+EMOTE STOCK
+• Common — Gangnam Style, Clean Groove, Around Town, Low Cortisol, Spin, Kazotsky, Dog Dance, Diana Dance, Car Shearer, Caramelldansen — 300 Eevee Coin.
+• Uncommon — Agamatsu, Scuba, Subject 3, Brain Rot Dance, Lonely Lonely, Metro Swing, Arona Dance, Prince Of Egypt, Shimmy Shimmy, Rat Dance, Moon Walk, Massi, Gentleman Hipsway, Tang Tang Tang — 450 Eevee Coin.
+• Rare — Box — 600 Eevee Coin.
+• Legendary — Peace and Tranquility — 1,000 Eevee Coin.
+
+
+FISH STOCK / FISH MARKET
+• Common — Trout, Yellowfin Tuna, Perch, Cod — 199 Yen.
+• Uncommon — Catfish — 299 Yen.
+• Rare — Rainbow Trout — 599 Yen.
+• Four rotating fish sellers mirror the Fish section each rotation.
+
+
+VHS STORE ★ NEW
+• Four VHS slots use the same hourly timer, rarity system, and 6AM lock.
+• The manual pool now spans multiple styles instead of only The Middle.
+
+
+COMMON — 3,500 EEVEE COIN
+• A Just Vengeance Manual
+• Kicking Manual
+• Promised Suffering Manual
+• Blazing Dragon Manual
+
+
+UNCOMMON — 3,500 EEVEE COIN
+• Payback Manual
+• Ravage Manual
+
+
+RARE — 6,000 EEVEE COIN
+• Tatsumaki Manual
+• Write Em All Down Manual
+• Hyakuretsukyaku Manual
+• Hadouken Manual
+• Shoryuken Manual
+
+
+EPIC
+• No live entries in the supplied pool.
+
+
+LEGENDARY
+• No live entries in the supplied pool.
+
+
+MYTHIC — 15,000 EEVEE COIN
+• The Middle Style Manual
+
+
+
+
+COOKING  ★ NEW
+• Equip a Pan and interact with a Stove to cook.
+• Mix up to 3 distinct ingredients, with up to 5 of each ingredient, and cook up to 5 batches at once.
+• Exact recipe matches create the intended dish; near-misses create Burnt versions; invalid mixes consume the ingredients without a valid dish.
+• First-time recipe discovery is tracked.
+
+
+CONFIRMED RECIPES
+• Sashimi — Yellowfin Tuna x1 + Salt Bottle + Sauce01 → Sashimi / Burnt Sashimi.
+• Grilled Chicken — Egg x2 + Salt Bottle + Sauce02 → Grilled Chicken / Burnt Grilled Chicken.
+• Fried Chicken Tray — Fried Chicken Pack x1 + Egg x1 + Pepper Bottle → Fried Chicken Tray / Burnt Fried Chicken Tray.
+• Stir-Fried Shellfish — Shellfish Pack x1 + Salt Bottle + Pepper Bottle → Stir-Fried Shellfish / Burnt Stir-Fried Shellfish.
+• Delicious Boiled Crab — Crab Pack x1 + Sauce01 + Salt Bottle → Delicious Boiled Crab / Burnt Delicious Boiled Crab.
+• Fried Corn Dog — Corn Dog Pack x1 + Egg x1 + Sugar Bottle → Fried Corn Dog / Burnt Fried Corn Dog.
+• Extra ingredient pool entries currently not used by a confirmed recipe include Sugar Bottle, Cod, and Trout.
+
+
+FISHING  ★ NEW
+• Fishing is played through Phone → Monitor → Fishing.
+• Keep the hook overlapping the moving fish for 3.0 seconds to complete a catch.
+• Progress drains at ×1.2 while the hook is off the fish, and staying off-target for 4.0 seconds loses the catch.
+• Controls: WASD / arrow keys on desktop, touch drag on mobile.
+
+
+CATCHABLE FISH
+• Trout — Common — 199 Yen.
+• Yellowfin Tuna — Common — 199 Yen.
+• Perch — Common — 199 Yen.
+• Cod — Common — 199 Yen.
+• Catfish — Uncommon — 299 Yen.
+• Rainbow Trout — Rare — 599 Yen.
+• Fish are Food-type consumables, can be sold through the Fish Market, and some are used in Cooking.
+• Fisherman Karate remains IN DEVELOPMENT / PLANNED and is not presented as part of live Fishing progression.
+
+
+DAILY & WEEKLY QUESTS  RETURNING
+• Daily and Weekly Quest data already existed before the revamp.
+• Quest, period, progress, maximum progress, and claimed state remain part of player data.
+
+
+CRAFTING
+• Fission Core is currently the only confirmed implemented recipe: 1 Empty Core + 1 Uranium → 1 Fission Core.
+• Discovered Recipes are saved per player, and Crafting Insurance is stored as its own progression value.
+
+
+CRAFTING MATERIAL REGISTRY
+• Common — Metal Scraps, Wire Bundle, Biolexin, Glass Shards, Coil. Stack limit: 200 each.
+• Rare — Circuit Board, Titanium Alloy, Industrial Machine Scraps. Stack limit: 200 each.
+• Epic — Gold Dust, Golden Gear. Stack limit: 200 each.
+• Legendary — Empty Core, Uranium. Stack limit: 200 each.
+• Mythical — Fission Core. Stack limit: 200.
+• Mythical special — Omni-Surf bike skin. Stack limit: 1.
+• Materials feed Crafting, Implant upgrades, and high-tier loot rewards.
+
+
+FOOD, EATING & CONSUMABLES
+This section completes the OLD → NEW food/item audit so Cooking is connected to the actual consumables players use instead of only listing recipe names.
+
+
+STANDARD FOOD VALUES  ⚪ UNCHANGED
+• Common food Hunger values are unchanged OLD → NEW; the revamp did not silently rebalance the existing food roster.
+• Hunger restored is still reduced by Body Fat using a linear multiplier from ×1.00 at 0 Fat to ×0.65 at 1,000 Fat.
+• Eating / drinking animation speed changed from 2 → 1, making consumption slower and more visible.
+
+
+STANDARD FOOD TABLE
+
+
+Food
+	Hunger
+	OLD → NEW
+	Apple
+	30
+	Unchanged
+	Pizza
+	25
+	Unchanged
+	Ramen
+	50
+	Unchanged
+	Cola
+	15
+	Unchanged
+	Burger
+	40
+	Unchanged
+	Hotdog
+	30
+	Unchanged
+	Taco
+	35
+	Unchanged
+	Kebab
+	30
+	Unchanged
+	Fries
+	30
+	Unchanged
+	Onigiri
+	15
+	Unchanged
+	Donut
+	20
+	Unchanged
+	Chocolate Croissant
+	25
+	Unchanged
+	Pork dumplings
+	40
+	Unchanged
+	Chinese Food
+	40
+	Unchanged
+	Caramel Milkshake
+	45
+	Unchanged
+	
+
+COOKED FOOD & BURNT FOOD  ★ NEW
+• All six successful Cooking dishes restore 30 Hunger.
+• Every recipe also has a Burnt version that restores only 5 Hunger and sets Behaviour = Burnt.
+• Behaviour = Burnt is the exact requirement used by Force Feed, so Burnt dishes are the only foods that can be fed to another player through that interaction.
+• Burnt dishes can still be eaten normally for +5 Hunger.
+
+
+COOKED FOOD TABLE
+
+
+Dish
+	Cooked Hunger
+	Burnt Hunger
+	Force Feed?
+	Sashimi
+	30
+	5
+	Burnt only
+	Grilled Chicken
+	30
+	5
+	Burnt only
+	Fried Chicken Tray
+	30
+	5
+	Burnt only
+	Stir-Fried Shellfish
+	30
+	5
+	Burnt only
+	Delicious Boiled Crab
+	30
+	5
+	Burnt only
+	Fried Corn Dog
+	30
+	5
+	Burnt only
+	
+
+FISH AS FOOD  ★ NEW
+• Every catchable fish is also a Food consumable. Perch restores 3 Hunger; Catfish, Cod, Trout, Rainbow Trout, and Yellowfin Tuna restore 10 Hunger each.
+• Fish can be sold at the Fish Market, while selected fish also act as Cooking ingredients.
+
+
+FISH HUNGER TABLE
+
+
+Fish
+	Hunger
+	Sell Price
+	Perch
+	3
+	199 Yen
+	Catfish
+	10
+	299 Yen
+	Cod
+	10
+	199 Yen
+	Trout
+	10
+	199 Yen
+	Rainbow Trout
+	10
+	599 Yen
+	Yellowfin Tuna
+	10
+	199 Yen
+	
+
+PROTEIN & SPECIAL CONSUMABLES  ● RETURNING
+• Whey Protein grants +300 seconds of Protein Boost. The Absorbent effect doubles the duration.
+• Pepsi applies Energized + Empowered rather than a normal Hunger value.
+• Brute Juice grants Brute_Juice_Boost for 120 seconds, doubled by Absorbent.
+• Fat Burner removes 1 Fat.
+• Muscle Burner removes 0.5 Upper Muscle and 0.5 Lower Muscle.
+• These special consumable behaviours are retained from OLD rather than being new revamp effects.
+
+
+NEW CONSUMABLES & INGREDIENTS  ★ NEW
+• Divil Jone Arena Scroll — new dungeon-host consumable alongside the returning Minotaur and Ricardo scrolls.
+• Explosive Barrel — new throwable branch; the explosion deals 25 damage in an 8-stud radius with knockback.
+• Jasmine Iced Tea — 10 Hunger.
+• Banana, Orange, Papaya, Pineapple — 3 Hunger each.
+• Watermelon — 10 Hunger.
+• Egg, Fried Rice, Somtam — 30 Hunger each.
+• New recipe condiments include Salt Bottle, Sauce01, Sauce02, Sugar Bottle, Pepper Bottle, and Ketchup Bottle.
+• Cooking also adds recipe packs/materials such as Fried Chicken Pack, Corn Dog Pack/Tray, Shellfish Pack, and Crab Pack.
+
+
+EXPLOSIVE BARREL OBTAINABILITY  ✦ IN DEVELOPMENT
+• The Barrel mechanic itself is present, but its normal player obtainment source was not confirmed in the audit. Do not treat it as a guaranteed live drop/shop reward yet.
+
+
+👥 Social & QoL
+👥 SOCIAL & QUALITY OF LIFE
+← Back to Overview
+
+
+CUSTOM KEYBINDS  ★ NEW
+• Combat and action keys can now be rebound per player.
+• Your keybinds are saved to your profile and restored when you join again.
+
+
+MACRO / AFK SETTINGS  REWORKED
+• General options include Anti-AFK, Auto Kick, and Rejoin After. Default Rejoin After = 0.5.
+• Food automation includes Auto Eat, Ignore Starving, Eat At, Eat Until, and Auto Protein.
+• Default Eat At = 0.4, Eat Until = 0.5, Auto Protein = Off.
+• Stamina automation includes Rest Below and Resume At thresholds.
+• Default Stamina Rest Below = 0.35; Stamina Resume At = 0.9.
+• These settings are stored with the player's profile rather than being temporary UI-only toggles.
+
+
+REQUEST & CONFIRMATION PROMPTS  ★ NEW
+• Added a unified queued prompt system for trades, duels, confirmations, and other player requests.
+
+
+BIKE SKINS  ★ NEW
+• Bikes return from the previous version; the revamp adds Bike Skins and updated bike-model support.
+
+
+GANG BOOSTS  ★ NEW
+• Gang Base training boosts last 30 minutes and are bought with Yen.
+• Bench / Squat / Pull-Up boosts cost 500,000 Yen each and give +5% output.
+• Treadmill / Bike boosts cost 250,000 Yen each and give +5% output.
+• Bed Boost costs 200,000 Yen and gives +25% bed effectiveness.
+
+
+GANG BASE & SOCIAL FEEDBACK  ADJUSTED
+• Gang Base visuals have been refreshed.
+• Mode notifications can appear as center-screen popups with sound and player count.
+• Global announcements can broadcast important events and game-mode winners.
+
+
+
+
+
+
+🎨 UI & Visuals
+🎨 UI & VISUALS
+← Back to Overview
+NEW PLAYER INTERFACES
+The revamp adds several dedicated screens instead of forcing unrelated systems into older menus.
+* Phone 
+• Fishing — dedicated Fishing minigame interface.
+• Minigame — shared interface used by newer minigame flows.
+• Jail Time — displays jail time and Bail-related information.
+• Damage Number — floating combat damage feedback.
+• New Macro Settings — expanded automation / AFK settings.
+
+
+CUSTOM KEYBINDS  ★ NEW
+• Actions can now be rebound per player.
+• Default action keys include Steal=C, Carry=V, Execute=B, Burst=G, Force Feed=X, Stance=E, Menu=M, Pins=P, and Emote=N.
+• Combat Slots 1–10 are also represented in the saved keybind table.
+• A dedicated Keybind options interface is included.
+
+
+MACRO / AFK SETTINGS  REWORKED
+The older macro options have been expanded into a larger settings screen.
+General:
+• Auto Kick.
+• Anti-AFK.
+• Rejoin After.
+Food:
+• Auto Eat.
+• Ignore Starving.
+• Eat At.
+• Eat Until.
+• Auto Protein.
+Stamina:
+• Rest Below.
+• Resume At.
+Default saved values include:
+• Rejoin After = 0.5.
+• Eat At = 0.4.
+• Eat Until = 0.5.
+• Stamina Rest = 0.35.
+• Stamina Resume = 0.9.
+• Auto Protein = Off.
+
+
+DAMAGE NUMBERS  ★ NEW
+• Floating damage numbers have been added for clearer hit feedback.
+• A Damage Numbers setting already existed, but the dedicated display itself is new in the revamp.
+
+
+TOOLTIPS  ★ NEW
+• Items can now use a shared hover-tooltip interface.
+• This gives inventory and shop content a consistent place to explain item information.
+
+
+REQUEST & CONFIRMATION PROMPTS  ★ NEW
+• Added a queued prompt window with a title, description, and reply buttons.
+• The same interaction pattern can be reused for trades, duels, confirmations, and other player requests.
+
+
+STORAGE / SHOP INTERFACES  ★ NEW
+New dedicated interfaces now exist for:
+• Personal Storage.
+• Gang Boosts.
+• Loot Boxes.
+• Cooking.
+• Height Rerolls.
+• VHS Store.
+• Hourly Merchant.
+• Tutorial steps.
+
+
+IMPLANT VISIBILITY  ★ NEW
+• Implant display state can now be saved per implant slot.
+• Players can have implant visibility synchronized separately from the implant itself.
+
+
+DIRECTIONAL DASH PRESENTATION  REWORKED
+• The Dash rework includes directional animations.
+• Dashes now have dedicated directional behavior rather than only the old dodge presentation.
+• A dedicated dash sound is included in the new implementation.
+
+
+IN DEVELOPMENT
+• The Phone interface is present, but its full app-by-app behavior is still being verified.
+• Body Mod / appearance customization has a new interface, but the complete live flow is still being finalized.
+• Implant upgrading has a new interface, but the final player-facing progression loop is still being finalized.
+
+
+🧍 Character & Customization
+🧍 CHARACTER & CUSTOMIZATION
+← Back to Overview
+
+
+FACE SYSTEM  ◆ REWORKED
+The face system has been reorganized around separate Male and Female component sets instead of keeping the previous active roster unchanged.
+• Male active Eyes / Nose / Mouth components: 43 / 43 / 43 → 37 / 37 / 37.
+• Female active Eyes / Nose / Mouth components: 36 / 36 / 35 → 12 / 12 / 12.
+• Active component IDs were renumbered into zero-padded IDs such as 01–37 and 01–12.
+• Male eyes now use a second pupils decal layer on top of the base eye decal.
+• Legacy “old” face sets remain stored alongside the new sets for compatibility / migration support.
+
+
+FACE COMPONENT COUNTS
+
+
+Category
+	OLD Male
+	NEW Male
+	OLD Female
+	NEW Female
+	Eyes
+	43
+	37 (01–37)
+	36
+	12 (01–12)
+	Nose
+	43
+	37 (01–37)
+	36
+	12 (01–12)
+	Mouth
+	43
+	37 (01–37)
+	35
+	12 (01–12)
+	
+
+BARBER & HAIR  ● RETURNING / VERIFIED LIVE
+• The Barber is pre-existing and remains fully functional in NEW.
+• Open it from the Hair Stylist world pin.
+• Rather than selecting from a fixed roster, enter up to four Roblox hair Asset IDs (AssetTypeId 41).
+• Each ID is previewed before confirmation.
+• Price: 1,000 Yen per confirmed hair change.
+• Cooldown: 3 seconds between changes.
+• The server validates positive numeric IDs, saves them to HairIds, and reapplies the player's hair.
+
+
+ACCESSORIES  ▲ EXPANDED
+• The saved Accessory registry grows from 66 entries in OLD to 69 entries in NEW.
+• NEW also contains a larger set of cape, coat, tail, and special-attachment definitions with custom mount handling.
+• Notable entries include Dragon Tail, Spectral Arm, Red Cape, Pirate Cape, Lion Cape, Kurosaki's Cape, Ricardo's Coat, Renoir's Coat, Verso's Cloak, Thragg's Cape, Omni Man's Cape, Zayuke Poncho, and Hokage Cape.
+• Rotation Shop pricing and rarity for currently sold accessories are listed in Economy & Loot.
+
+
+TATTOOS  ⚪ UNCHANGED
+• The tattoo roster is identical OLD → NEW: Sakura, Tiger, Dragon's Quill, Vengeance, Worm, Devoid, Batsu, Los Pollos, and Jin.
+• These entries are cosmetic; no gameplay effects were found in the audited registry.
+
+
+CLOTHING / OUTFITS  ⚪ UNCHANGED
+• The outfit registry is identical OLD → NEW.
+• Confirmed returning outfits include SchoolGirl, Akira, Jester, Ricardo's Leggings, Armor King, Steve Fox, Hood Armor King, Iroha, Kaguya, Invincible, Conquest, Thragg, Omni Man, Leaf Shinobi, Nakuto, Sakaru, Zayuke, Desert Zayuke, Igris, and Qin Shi Huang.
+• These should not be advertised as brand-new revamp content.
+
+
+BODY SCALING & HEIGHT REROLL  ◆ LIVE
+• Body scaling is fully implemented rather than only planned UI.
+• Height is calculated from the saved Height stat and scales torso / limb height while repositioning joints so proportions remain aligned.
+• Muscle controls Width: Muscle 0–5,000 maps body width from 0.8× to 1.33×. Limbs scale using Width, Height, Width.
+• AccessoryScaler reapplies accessory sizing whenever body scale changes so accessories continue fitting taller and larger builds.
+• Height can be rerolled for 500 EeveeCoin from the Height Reroll interface / Store page.
+• Height roll tiers: up to 0.1% rolls 1.80–1.92; the next rare tier can roll 1.72–1.77 or 1.50; the common 99% tier rolls 1.52–1.70.
+• Shop Confirmation settings are respected before the reroll currency is spent.
+BODY MOD UI
+• BodyModUi is a separate implant / body-modification visual editor with Head, Arm1/2, Chest, Leg1/2 and visibility slots. It should not be confused with the verified live Height / Width scaling system.
+
+
+
+
+
+
+📱 Phone & Apps
+📱 PHONE & APPS
+← Back to Overview
+
+
+PHONE SYSTEM  ★ NEW
+• OLD Hyaku had no Phone system. The revamp adds a full phone with five confirmed live apps: Bank, Food Delivery, Fishing, Snake, and Minesweeper.
+• The Phone is a player-facing hub rather than only a cosmetic interface; its apps connect to banking, ordering, and playable mini-games.
+
+
+PHONE APPS
+App
+	Purpose
+	OLD
+	NEW
+	Status
+	Bank
+	Balance, Deposit, Withdraw, Transfer
+	No
+	Yes
+	★ LIVE
+	Food Delivery
+	Order food to your inventory
+	No
+	Yes
+	★ LIVE
+	Fishing
+	Hook-tracking mini-game
+	No
+	Yes
+	★ LIVE
+	Snake
+	Playable phone mini-game
+	No
+	Yes
+	★ LIVE
+	Minesweeper
+	Playable phone mini-game
+	No
+	Yes
+	★ LIVE
+	FlowFree
+	Puzzle app module
+	No
+	Module only
+	✦ IN DEVELOPMENT
+	BANK APP  ★ NEW
+• The Bank app is the digital counterpart to the physical Bank ATM.
+• Check YenInBank, deposit Yen, withdraw Yen, and send bank-to-bank transfers to another player.
+• Transfers are fee-free.
+• The receiver gets an Accept / Decline request that expires after 10 seconds if ignored.
+• Both players must be out of combat for a transfer to go through.
+• Transfer activity is recorded in the phone's transaction/history flow.
+
+
+FOOD DELIVERY  ★ NEW
+• Orders are paid from cash Yen, not your bank balance.
+• Accepted orders are delivered to your inventory after a random 10–20 second delay.
+• If you do not have enough cash, the order is rejected.
+
+
+PHONE FOOD DELIVERY
+Item
+	Type
+	Price
+	Cola
+	Drink
+	62 Yen
+	Caramel Milkshake
+	Dessert
+	100 Yen
+	Onigiri
+	Japanese
+	125 Yen
+	Fries
+	Fast Food
+	125 Yen
+	Chinese Food
+	Fast Food
+	250 Yen
+	Kebab
+	Fast Food
+	250 Yen
+	Chocolate Croissant
+	Dessert
+	250 Yen
+	Hotdog
+	Fast Food
+	250 Yen
+	Burger
+	Fast Food
+	250 Yen
+	Taco
+	Fast Food
+	250 Yen
+	Pork dumplings
+	Asian
+	250 Yen
+	Pizza
+	Fast Food
+	250 Yen
+	Ramen
+	Japanese
+	312 Yen
+	Donut
+	Dessert
+	500 Yen
+	PHONE MINI-GAMES  ★ NEW
+• Fishing — keep the hook on the moving target to build catch progress. The Phone version currently tracks catches as a mini-game and does not itself award the six fish inventory items documented in Economy & Loot.
+• Snake — fully playable on the Phone.
+• Minesweeper — fully playable on the Phone.
+• FlowFree exists as a module but is not wired into the live Phone UI yet.
+
+
+FLOWFREE  ✦ IN DEVELOPMENT
+• A FlowFree puzzle module exists, but it is not currently connected as a playable Phone app. Keep this out of the live app count until it is wired in.
+
+
+💼 Jobs & World
+💼 JOBS & WORLD
+← Back to Overview
+
+
+JOBS  ★ NEW
+• The live job system supports Job Level and Job EXP. Every completed job gives +1 JobExp.
+• Base pay is multiplied by the player's Employee Level using × lerp(1, 2, level / 10), then multiplied by YenBoost.
+• Jobs are started from world pins / the job board and are dropped if the player dies or disconnects.
+
+
+JOB ROSTER
+Job
+	How it works
+	Base Pay
+	Status
+	Food Delivery
+	Carry a bag to 3 random marked drop-offs
+	7,500 × level × boost
+	★ LIVE
+	Garbage Collection
+	Collect 5 garbage piles; 2.5s hold each
+	1,500 × level × boost
+	★ LIVE
+	Cashier
+	Stand at a cashier position for 60s
+	up to 200 × level × boost
+	★ LIVE
+	Bounty Hunt
+	Police arrest a specific wanted player
+	CalcBountyPrice(Karma) → Bank
+	★ LIVE
+	ThugBeatUp
+	Kill 5 thug NPCs
+	2,500 × boost
+	✦ SERVER-DISABLED
+	FOOD DELIVERY JOB
+• Three random delivery points are marked with NavigationBeam guidance.
+• Each drop-off must be reached within roughly 20 studs.
+• The server includes aggressive anti-cheat around impossible delivery times and unnaturally constant completion timing.
+
+
+GARBAGE COLLECTION JOB
+• Collect five randomly spawned garbage piles.
+• Each pile uses a 2.5-second prompt hold within 9 studs, with a collect animation and temporary action lock.
+• Server raycast validation is used to reject invalid collections.
+
+
+CASHIER JOB
+• Stand in the assigned cashier area for 60 seconds.
+• Repeating the job within 600 seconds reduces the 200 base toward 175 before level / boost scaling.
+• The next cashier run can be reassigned automatically.
+
+
+BOUNTY HUNT JOB
+• Police are assigned a wanted player as the target.
+• Completing the arrest pays the bounty directly into YenInBank using CalcBountyPrice(target.Karma).
+• The target tracker follows their Karma live and clears if the target leaves.
+
+
+TRAINING & AUTO-MACRO  ◆ EXPANDED
+• TrainingHandler can automatically repeat tool-based training when the player owns the Macro virtual gamepass.
+• Starting macro training sets TrainingWithTool, records the selected tool, and repeatedly activates the matching training action while macro conditions remain valid.
+• Without Macro access, the tools are unequipped and the player is told they cannot use macro.
+• TrainingMiniGame / TrainingUi remotes and the Training GUI support the machine minigame flow.
+• SitUp and PushUp themselves remain unchanged OLD → NEW: 4s cooldown, -10 Stamina, +0.05 BodyFatigue and +0.03 Durability / Strength per rep while BodyFatigue is below 100.
+
+
+BEDS & RECOVERY  ◆ LIVE
+• Bed and HospitalBed interactions set the character to Sleeping.
+• Sleeping pauses Hunger / Exhaustion drains.
+• Gang Base beds can receive the BedBoost effect.
+• Recovery Health uses the green recovery bar; getting back up from downed sets recovery health from HealthOnGetUp × 100.
+• BodyFatigue caps at 100 and blocks additional training gains until it falls again.
+
+
+WORLD INTERACTABLES  ◆ EXPANDED
+• The NEW map contains a broad live interaction layer rather than only static scenery.
+
+
+TRAINING MACHINES
+• Bike
+• Treadmill
+• Pull-Up
+• Squat
+• Bench
+• Sandbag / Punching Bag
+
+
+UTILITY & PROGRESSION STATIONS
+• Bed / HospitalBed
+• Stove
+• Crafting Station
+• Bank ATM
+• Lottery
+• Quest Board
+• Infinite Tower
+• Barber
+• Rideable Bike
+• Minotaur Scroll interaction
+
+
+STYLE TRAINERS — 14 LIVE
+• Aikido
+• Demon Fist
+• Kure
+• Karate
+• Will
+• Niko
+• Boxing
+• Taekwondo
+• Sumo
+• Muay Thai
+• Wrestling
+• Kickboxing
+• Reinhold
+• Raishin
+
+
+WORLD NPC INTERACTIONS
+• HourlyMerchant, Popo, ToTokita, BikeDealer, Lena, Doctor, ImCheeser, William, ssonnmlg, BundleNpc, TheCrimsonIronLotus, Static, Laila, John Hyaku, plus the retained older NPC cast.
+
+
+MAP PINS — 22 DISTRICTS / DESTINATIONS
+• Jobs / progression: Delivery Job, Daily Rewards, Garbage Job, Infinite Tower, Contracts.
+• Travel / social: Subway Entrance, Apartment, Back Alley, Karaoke.
+• Gyms: Taekwondo Place, Wrestling Gym, Kamogawa Gym, Kawahara Gym, Power Train Gym.
+• Services / shopping: Supermarket, Police Station, Clinic, VHS Store, Bank, Clothes Store, Hair Stylist, Gang Base.
+WORLD NOTES
+• The interactive map scan found 340 raw prompt instances, grouped into the systems above.
+• Major shops and economy stations are detailed separately in Economy & Loot.
+
+
+⚙️ Technical & Performance
+⚙️ TECHNICAL & PERFORMANCE
+← Back to Overview
+This tab covers the large behind-the-scenes rebuild that supports the player-facing revamp. These changes matter because they affect combat consistency, replication, cleanup, debugging, and how quickly new systems can be added.
+
+
+REPLICATION FRAMEWORK  REWORKED
+• A new publish / subscribe event layer now handles several replicated systems instead of relying on one-off remote patterns for every feature.
+• Keybinds, Storage, Implants, and Implant Visibility are among the systems using the newer replication flow.
+Player impact:
+• Cleaner synchronization between server and client.
+• Fewer separate one-purpose remote patterns.
+• Easier expansion of systems that need to replicate saved data.
+
+
+PLAYER EVENT FRAMEWORK  ★ NEW
+• A dedicated server-side player-event framework has been added.
+• Player-specific game events can now be routed through a shared layer instead of every system building its own event structure.
+
+
+STATUS & I-FRAME PIPELINE  REWORKED
+• Status effects now use a dedicated status pipeline.
+• Dash i-frames are applied through this status system.
+• Standard Dash uses a 0.15-second i-frame status.
+• Lightning Dash uses a 0.075-second base i-frame status.
+Player impact:
+• More consistent temporary states.
+• Cleaner handling of short invulnerability windows.
+• Easier interaction between combat statuses
+
+
+DAMAGE-TYPE PIPELINE  ★ NEW
+• Damage types now have a dedicated definition layer feeding into combat / status handling.
+Player impact:
+• Damage behavior can be separated more cleanly by attack type.
+• Future skills can share consistent rules instead of duplicating damage logic.
+
+
+HITBOX SYSTEM  REWORKED
+• A newer hitbox implementation has been added while the legacy hitbox remains available for compatibility.
+• A Hitbox Visualizer has been added for debugging.
+• Stunlock Levels have their own supporting system.
+Player impact:
+• Easier testing of combat reach and collision.
+• Safer migration away from legacy combat behavior.
+• Better tooling for diagnosing bad hitboxes.
+
+
+OBJECT POOLING & CLEANUP  ★ NEW
+The revamp adds several shared performance / cleanup utilities.
+• Object Pooling reduces repeated cloning and destruction for reusable objects.
+• Buffer encoding supports more compact data work.
+• Shared cleanup utilities handle connections and temporary objects.
+• Bag Humanoid optimization reduces overhead around Punching Bag characters.
+• Effect / UI helpers support cheaper repeated tween and button behavior.
+Player impact:
+• Lower allocation pressure during repeated effects.
+• Cleaner cleanup after temporary combat objects.
+• Better foundation for busy fights and repeated training interactions.
+
+
+CHARACTER SYSTEM EXPANSION  REWORKED
+• The character-handler set grew from roughly 9 handlers in the old game to roughly 23 in the revamp.
+• Character responsibilities are being split into smaller specialized handlers instead of concentrating everything in a few large scripts.
+Player impact:
+• Cleaner respawn and character-state handling.
+• Easier isolation of combat, training, accessories, status, input, and other character behavior.
+• Lower risk that one character system breaks unrelated features.
+
+
+SAVED DATA EXPANSION
+The revamp adds a large amount of persistent data for new systems.
+
+
+New progression / character values:
+• Rested.
+• Injury.
+• Height.
+• Bike Skin.
+• Discovered Recipes.
+• Implant Visibility.
+• Tower Current Stage.
+• Crafting Insurance.
+
+
+New world / progression tracking:
+• Bounty job Level + EXP.
+• DivilJone Arena contract timestamp.
+• Daily Login Combo.
+• Daily Login Claimed.
+• Daily Login Claimed When.
+• Last Lottery Bought Date.
+• Lottery Bought.
+• Police status.
+• Jail Time.
+• Tutorial Step.
+• Tutorial Count.
+
+
+New saved settings:
+• Macro Anti-AFK.
+• Macro Rejoin After.
+• Macro Eat At.
+• Macro Eat Until.
+• Macro Auto Protein.
+• Macro Stamina Rest.
+• Macro Stamina Resume.
+• Full per-player Keybind table.
+
+
+WHY THIS REBUILD MATTERS
+• Fewer desync-prone one-off replication paths.
+• Smoother combat-state handling.
+• Better object cleanup and lower repeated allocation pressure.
+• Easier hitbox debugging.
+• Cleaner character respawn / state management.
+• A data model that can support the new world, economy, customization, and progression systems without treating them as temporary add-ons.
+
+
+🚧 Coming Soon
+🚧 COMING SOON / IN DEVELOPMENT
+← Back to Overview
+
+
+The features below are still being finished, balanced, or connected to their final obtainment paths. They are separated from the live update notes so unfinished content is not presented as completed.
+
+
+WORLD BOSSES & AKUMA
+• Automatic World Boss spawns are planned around a 30–60 minute cadence.
+• Bosses are planned to reward Skill EXP Manuals, scrolls, accessories, tattoos, rerolls, rare materials, and small permanent progression rewards.
+• Ricardo's final boss encounter and exclusive progression rewards are still being completed.
+
+
+CONTRACTS & TRAINERS
+• More contract types, longer objectives, and expanded reward pools are planned.
+• Contract rewards are planned to include Clan Reroll Tokens, rerolls, Skill EXP Manuals, Yen, materials, cosmetics, and progression items.
+• Fightable Trainers with multiple difficulty levels are planned for Skill EXP, stats, and progression materials.
+
+
+RAIDS
+• A Sestuna Raid is planned as an obtainment path for Koei and related skills.
+• Raid Cards are planned as a requirement before attacking Gang Bases.
+• Gang Base raids are planned around group play and capturing multiple areas before taking control of a base.
+
+
+NEW FIGHTING STYLES
+• Kung Fu — in progress. Core style/combat data exists, but the style is not fully available yet.
+• Judo — in progress. Assets exist, but the style is not fully available yet.
+• Ssireum — planned.
+• Gaoh Style — planned with a trainer, quest, or raid-based obtainment path.
+
+
+
+
+STYLE & MODE REWORKS
+
+
+• Full Tokita rework with Mode and True Niko Style progression.
+• Demon Back progression rework with a Demon Fist Style passive.
+• Kure Style removal with a new passive direction.
+• Muscle Control progression rework and possible visual remodel.
+• Lightning God progression improvements.
+• Peak Flow as an upgraded version of base Flow.
+• Modes are planned to move toward progression-based obtainment through raids and fightable Trainers.
+
+
+COMBAT REWORKS
+• Hybrid Dash and Hybrid running-speed adjustments.
+• Muscle-build extender cleanup and improved running support for Muscle builds.
+• Attack Speed scaling for M1 damage.
+• Slower dash turning to make backstabbing during a dash harder.
+• Counter damage is planned to be standardized so extension counters give up some direct damage for their extra combo value.
+• Ultra Instinct is planned for an automatic-dodge rework with limits and cooldowns.
+• Skill Variant Trees are being expanded so skills can branch into damage, combo, or utility roles.
+
+
+TRAINING & BODY PROGRESSION
+• Muscle Memory for faster retraining of previously reached Muscle levels.
+• Further hunger and Muscle-drainer tuning.
+• A dedicated way to intentionally remove Muscle with a long cooldown.
+• Two-player Durability training and Boulder Walk training for Durability + Stamina.
+• Height surgery with repeat costs, risk, and failure mechanics.
+
+
+CUSTOMIZATION
+• A replacement Accessories interface.
+• Cleaner Custom Clothing controls and optional Mode Outfits.
+• Player-facing Tattoo obtainment from bosses, raids, contracts, trainers, factions, and achievements.
+• Implant upgrading is still being finalized for the player-facing progression loop.
+• Body Mod / appearance customization is still being finalized.
+
+
+WORLD & FACTION TUNING
+• Injury chance, severity, hospital treatment, and visual injury feedback still need final tuning.
+• Police progression, police contracts, Karma/Bounty rewards, and Jail/Bail values will continue to be expanded.
+• Rare Fishing rewards and Fisherman Karate obtainment are planned.
+
+
+ARCHAEOLOGY RUNTIME CHECKS  ✦ IN DEVELOPMENT
+• Force Feed's main mechanic is implemented, but exact cancel-timing edge cases and the live interaction of Dizzy after feeding still need runtime confirmation.
+• The Police arrest branch is implemented, but the complete arrest → Jail Time → jail-release flow should still be tested live before documenting every runtime detail as final.
+• The new face sets are verified, but OLD-save migration—especially how removed Female face components map into the new 12-component set—still needs runtime verification.
+• The Explosive Barrel mechanic is present, but its normal player obtainment source remains unconfirmed.
+• The Body Mod / appearance interface still needs a final live-vs-unfinished UI verification pass.

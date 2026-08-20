@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI &amp; Visuals — Hyaku Asura</title>
+<meta name="description" content="UI &amp; Visuals — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="UI &amp; Visuals — Hyaku Asura">
+<meta property="og:description" content="UI &amp; Visuals — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem on" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">🎨 Revamp</p><h1 class="ph">UI &amp; Visuals</h1><h3 id="new-player-interfaces">NEW PLAYER INTERFACES</h3>
+<p>The revamp adds several dedicated screens instead of forcing unrelated systems into older menus.</p>
+<p>* Phone</p>
+<ul><li>Fishing — dedicated Fishing minigame interface.</li><li>Minigame — shared interface used by newer minigame flows.</li><li>Jail Time — displays jail time and Bail-related information.</li><li>Damage Number — floating combat damage feedback.</li><li>New Macro Settings — expanded automation / AFK settings.</li></ul>
+<h3 id="custom-keybinds">CUSTOM KEYBINDS<span class="badge new">★ NEW</span></h3>
+<ul><li>Actions can now be rebound per player.</li><li>Default action keys include Steal=C, Carry=V, Execute=B, Burst=G, Force Feed=X, Stance=E, Menu=M, Pins=P, and Emote=N.</li><li>Combat Slots 1–10 are also represented in the saved keybind table.</li><li>A dedicated Keybind options interface is included.</li></ul>
+<h3 id="macro-afk-settings">MACRO / AFK SETTINGS<span class="badge rework">REWORKED</span></h3>
+<p>The older macro options have been expanded into a larger settings screen.</p>
+<p>General:</p>
+<p>Food:</p>
+<p>Stamina:</p>
+<p>Default saved values include:</p>
+<ul><li>Auto Kick.</li><li>Anti-AFK.</li><li>Rejoin After.</li><li>Auto Eat.</li><li>Ignore Starving.</li><li>Eat At.</li><li>Eat Until.</li><li>Auto Protein.</li><li>Rest Below.</li><li>Resume At.</li><li>Rejoin After = 0.5.</li><li>Eat At = 0.4.</li><li>Eat Until = 0.5.</li><li>Stamina Rest = 0.35.</li><li>Stamina Resume = 0.9.</li><li>Auto Protein = Off.</li></ul>
+<h3 id="damage-numbers">DAMAGE NUMBERS<span class="badge new">★ NEW</span></h3>
+<ul><li>Floating damage numbers have been added for clearer hit feedback.</li><li>A Damage Numbers setting already existed, but the dedicated display itself is new in the revamp.</li></ul>
+<h3 id="tooltips">TOOLTIPS<span class="badge new">★ NEW</span></h3>
+<ul><li>Items can now use a shared hover-tooltip interface.</li><li>This gives inventory and shop content a consistent place to explain item information.</li></ul>
+<h3 id="request-confirmation-prompts">REQUEST &amp; CONFIRMATION PROMPTS<span class="badge new">★ NEW</span></h3>
+<ul><li>Added a queued prompt window with a title, description, and reply buttons.</li><li>The same interaction pattern can be reused for trades, duels, confirmations, and other player requests.</li></ul>
+<h3 id="storage-shop-interfaces">STORAGE / SHOP INTERFACES<span class="badge new">★ NEW</span></h3>
+<p>New dedicated interfaces now exist for:</p>
+<ul><li>Personal Storage.</li><li>Gang Boosts.</li><li>Loot Boxes.</li><li>Cooking.</li><li>Height Rerolls.</li><li>VHS Store.</li><li>Hourly Merchant.</li><li>Tutorial steps.</li></ul>
+<h3 id="implant-visibility">IMPLANT VISIBILITY<span class="badge new">★ NEW</span></h3>
+<ul><li>Implant display state can now be saved per implant slot.</li><li>Players can have implant visibility synchronized separately from the implant itself.</li></ul>
+<h3 id="directional-dash-presentation">DIRECTIONAL DASH PRESENTATION<span class="badge rework">REWORKED</span></h3>
+<ul><li>The Dash rework includes directional animations.</li><li>Dashes now have dedicated directional behavior rather than only the old dodge presentation.</li><li>A dedicated dash sound is included in the new implementation.</li></ul>
+<h3 id="in-development">IN DEVELOPMENT</h3>
+<ul><li>The Phone interface is present, but its full app-by-app behavior is still being verified.</li><li>Body Mod / appearance customization has a new interface, but the complete live flow is still being finalized.</li><li>Implant upgrading has a new interface, but the final player-facing progression loop is still being finalized.</li></ul><div class="pager"><a href="social-qol.html">← Social &amp; QoL</a><a class="nx" href="character-customization.html">Character &amp; Customization →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

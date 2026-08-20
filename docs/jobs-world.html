@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs &amp; World — Hyaku Asura</title>
+<meta name="description" content="Jobs &amp; World — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Jobs &amp; World — Hyaku Asura">
+<meta property="og:description" content="Jobs &amp; World — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem on" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">💼 Revamp</p><h1 class="ph">Jobs &amp; World</h1><h3 id="jobs">JOBS<span class="badge new">★ NEW</span></h3>
+<ul><li>The live job system supports Job Level and Job EXP. Every completed job gives +1 JobExp.</li><li>Base pay is multiplied by the player's Employee Level using × lerp(1, 2, level / 10), then multiplied by YenBoost.</li><li>Jobs are started from world pins / the job board and are dropped if the player dies or disconnects.</li></ul>
+<h3 id="job-roster">JOB ROSTER</h3>
+<p>Job</p>
+<p>How it works</p>
+<p>Base Pay</p>
+<p>Status</p>
+<p>Food Delivery</p>
+<p>Carry a bag to 3 random marked drop-offs</p>
+<p>7,500 × level × boost</p>
+<p>Garbage Collection</p>
+<p>Collect 5 garbage piles; 2.5s hold each</p>
+<p>1,500 × level × boost</p>
+<p>Cashier</p>
+<p>Stand at a cashier position for 60s</p>
+<p>up to 200 × level × boost</p>
+<p>Bounty Hunt</p>
+<p>Police arrest a specific wanted player</p>
+<p>CalcBountyPrice(Karma) → Bank</p>
+<p>ThugBeatUp</p>
+<p>Kill 5 thug NPCs</p>
+<p>2,500 × boost</p>
+<h3 id="food-de">FOOD DE<span class="badge ret">LIVERY JOB</span></h3>
+<ul><li>Three random delivery points are marked with NavigationBeam guidance.</li><li>Each drop-off must be reached within roughly 20 studs.</li><li>The server includes aggressive anti-cheat around impossible delivery times and unnaturally constant completion timing.</li></ul>
+<h3 id="garbage-collection-job">GARBAGE COLLECTION JOB</h3>
+<ul><li>Collect five randomly spawned garbage piles.</li><li>Each pile uses a 2.5-second prompt hold within 9 studs, with a collect animation and temporary action lock.</li><li>Server raycast validation is used to reject invalid collections.</li></ul>
+<h3 id="cashier-job">CASHIER JOB</h3>
+<ul><li>Stand in the assigned cashier area for 60 seconds.</li><li>Repeating the job within 600 seconds reduces the 200 base toward 175 before level / boost scaling.</li><li>The next cashier run can be reassigned automatically.</li></ul>
+<h3 id="bounty-hunt-job">BOUNTY HUNT JOB</h3>
+<ul><li>Police are assigned a wanted player as the target.</li><li>Completing the arrest pays the bounty directly into YenInBank using CalcBountyPrice(target.Karma).</li><li>The target tracker follows their Karma live and clears if the target leaves.</li></ul>
+<h3 id="training-auto-macro">TRAINING &amp; AUTO-MACRO  ◆<span class="badge buff">EXPANDED</span></h3>
+<ul><li>TrainingHandler can automatically repeat tool-based training when the player owns the Macro virtual gamepass.</li><li>Starting macro training sets TrainingWithTool, records the selected tool, and repeatedly activates the matching training action while macro conditions remain valid.</li><li>Without Macro access, the tools are unequipped and the player is told they cannot use macro.</li><li>TrainingMiniGame / TrainingUi remotes and the Training GUI support the machine minigame flow.</li><li>SitUp and PushUp themselves remain unchanged OLD → NEW: 4s cooldown, -10 Stamina, +0.05 BodyFatigue and +0.03 Durability / Strength per rep while BodyFatigue is below 100.</li></ul>
+<h3 id="beds-recovery">BEDS &amp; RECOVERY  ◆<span class="badge new">LIVE</span></h3>
+<ul><li>Bed and HospitalBed interactions set the character to Sleeping.</li><li>Sleeping pauses Hunger / Exhaustion drains.</li><li>Gang Base beds can receive the BedBoost effect.</li><li>Recovery Health uses the green recovery bar; getting back up from downed sets recovery health from HealthOnGetUp × 100.</li><li>BodyFatigue caps at 100 and blocks additional training gains until it falls again.</li></ul>
+<h3 id="world-interactables">WORLD INTERACTABLES  ◆<span class="badge buff">EXPANDED</span></h3>
+<ul><li>The NEW map contains a broad live interaction layer rather than only static scenery.</li></ul>
+<h3 id="training-machines">TRAINING MACHINES</h3>
+<ul><li>Bike</li><li>Treadmill</li><li>Pull-Up</li><li>Squat</li><li>Bench</li><li>Sandbag / Punching Bag</li></ul>
+<h3 id="utility-progression-stations">UTILITY &amp; PROGRESSION STATIONS</h3>
+<ul><li>Bed / HospitalBed</li><li>Stove</li><li>Crafting Station</li><li>Bank ATM</li><li>Lottery</li><li>Quest Board</li><li>Infinite Tower</li><li>Barber</li><li>Rideable Bike</li><li>Minotaur Scroll interaction</li></ul>
+<h3 id="style-trainers-14">STYLE TRAINERS — 14<span class="badge new">LIVE</span></h3>
+<ul><li>Aikido</li><li>Demon Fist</li><li>Kure</li><li>Karate</li><li>Will</li><li>Niko</li><li>Boxing</li><li>Taekwondo</li><li>Sumo</li><li>Muay Thai</li><li>Wrestling</li><li>Kickboxing</li><li>Reinhold</li><li>Raishin</li></ul>
+<h3 id="world-npc-interactions">WORLD NPC INTERACTIONS</h3>
+<ul><li>HourlyMerchant, Popo, ToTokita, BikeDealer, Lena, Doctor, ImCheeser, William, ssonnmlg, BundleNpc, TheCrimsonIronLotus, Static, Laila, John Hyaku, plus the retained older NPC cast.</li></ul>
+<h3 id="map-pins-22-districts-destinations">MAP PINS — 22 DISTRICTS / DESTINATIONS</h3>
+<ul><li>Jobs / progression: Delivery Job, Daily Rewards, Garbage Job, Infinite Tower, Contracts.</li><li>Travel / social: Subway Entrance, Apartment, Back Alley, Karaoke.</li><li>Gyms: Taekwondo Place, Wrestling Gym, Kamogawa Gym, Kawahara Gym, Power Train Gym.</li><li>Services / shopping: Supermarket, Police Station, Clinic, VHS Store, Bank, Clothes Store, Hair Stylist, Gang Base.</li></ul>
+<h3 id="world-notes">WORLD NOTES</h3>
+<ul><li>The interactive map scan found 340 raw prompt instances, grouped into the systems above.</li><li>Major shops and economy stations are detailed separately in Economy &amp; Loot.</li></ul><div class="pager"><a href="phone-apps.html">← Phone &amp; Apps</a><a class="nx" href="technical-performance.html">Technical &amp; Performance →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

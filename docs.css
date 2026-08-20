@@ -1,0 +1,109 @@
+/* Hyaku Asura docs
+   Palette is the game's own grade ladder from StatGradeCalc, so the site is coloured
+   by the system it documents. B #34C2FF · A #1AFF00 · S #4800FF · SS #FFEE00 · SSS #FF8800 */
+:root{
+  --ink:#0B0C10; --ink2:#12141B; --ink3:#171A22; --ink4:#1D212A;
+  --rule:#242833; --rule2:#2E3341;
+  --bone:#E9E7E2; --text:#B9BCC4; --dim:#818794; --dimmer:#5A606C;
+  --gB:#34C2FF; --gA:#1AFF00; --gS:#4800FF; --gSS:#FFEE00; --gSSS:#FF8800; --gNull:#fe0000;
+  --accent:var(--gSSS);
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --disp:"Big Shoulders Display","Arial Narrow",sans-serif;
+  --body:"Chivo",system-ui,-apple-system,sans-serif;
+  --side:288px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ink);color:var(--text);
+  font-family:var(--body);font-weight:300;font-size:16px;line-height:1.62;
+  background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.011) 3px 4px)}
+
+/* ---------------- sidebar ---------------- */
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);overflow-y:auto;z-index:20;
+  background:var(--ink2);border-right:1px solid var(--rule);padding:22px 0 40px;
+  scrollbar-width:thin;scrollbar-color:var(--rule2) transparent}
+.brand{display:block;padding:0 20px 20px;margin-bottom:8px;border-bottom:1px solid var(--rule)}
+.brand img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 20px rgba(255,72,0,.2))}
+.navitem{display:flex;align-items:center;gap:10px;padding:9px 20px;
+  color:var(--dim);text-decoration:none;font-size:14.5px;line-height:1.35;
+  border-left:2px solid transparent}
+.navitem:hover{color:var(--bone);background:rgba(255,255,255,.028)}
+.navitem.on{color:var(--bone);border-left-color:var(--accent);background:rgba(255,136,0,.07)}
+.navitem .ni{flex:0 0 20px;font-size:15px;filter:grayscale(.25)}
+.navitem.sm{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--dimmer)}
+.navgap{height:1px;background:var(--rule);margin:16px 20px}
+.burger{display:none}
+
+/* ---------------- page ---------------- */
+.doc{margin-left:var(--side);padding:64px 44px 90px;max-width:calc(var(--side) + 900px)}
+.kick{font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--dim);margin:0 0 14px}
+h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;
+  font-size:clamp(42px,7vw,96px);line-height:.84;margin:0;color:var(--bone)}
+h1 span{display:block;font-weight:400;color:var(--dim)}
+h1.ph{font-size:clamp(34px,5.6vw,64px)}
+.lede{max-width:62ch;font-size:18px;color:#C7C9CF;margin:26px 0 0}
+.keyart{display:block;width:100%;max-width:720px;height:auto;margin:0 0 30px;
+  border:1px solid var(--rule);border-radius:2px}
+
+h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.01em;
+  font-size:clamp(20px,2.6vw,27px);line-height:1.1;color:var(--bone);
+  margin:46px 0 0;padding-top:20px;border-top:1px solid var(--rule);
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;scroll-margin-top:20px}
+p{margin:12px 0 0;max-width:78ch}
+p.sub{color:var(--dim);font-size:14.5px}
+ul{margin:14px 0 0;padding:0;list-style:none;max-width:82ch}
+li{position:relative;padding:5px 0 5px 20px;color:var(--text)}
+li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:1px;background:var(--dimmer)}
+li+li{border-top:1px solid rgba(36,40,51,.55)}
+
+/* status badges — the doc's own legend */
+.badge{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;padding:4px 9px;border:1px solid currentColor;
+  white-space:nowrap;line-height:1;border-radius:1px}
+.badge.new{color:var(--gSS)} .badge.rework{color:var(--gB)} .badge.buff{color:var(--gA)}
+.badge.nerf{color:var(--gNull)} .badge.ret{color:var(--dim)} .badge.dev{color:var(--gSSS)}
+
+.legend{margin:38px 0 0;padding:16px 18px;border:1px solid var(--rule);background:var(--ink2);
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.legend b{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--dimmer);font-weight:400;margin-right:6px}
+
+/* section cards on the overview */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px;margin:34px 0 8px}
+.card{display:block;padding:18px 16px 15px;border:1px solid var(--rule);background:var(--ink2);
+  text-decoration:none;transition:border-color .18s,background .18s,transform .18s}
+.card:hover{border-color:var(--rule2);background:var(--ink3);transform:translateY(-2px)}
+.card .ci{display:block;font-size:20px;margin-bottom:9px;filter:grayscale(.2)}
+.card b{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;
+  font-size:19px;line-height:1.05;color:var(--bone)}
+.card i{display:block;font-family:var(--mono);font-style:normal;font-size:10.5px;
+  letter-spacing:.1em;color:var(--dimmer);margin-top:7px}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+.pager{display:flex;justify-content:space-between;gap:16px;margin:64px 0 0;padding-top:24px;
+  border-top:1px solid var(--rule);font-family:var(--mono);font-size:12.5px}
+.pager a{color:var(--dim);text-decoration:none;max-width:46%}
+.pager a:hover{color:var(--accent)}
+.pager .nx{text-align:right;margin-left:auto}
+
+.fend{margin-left:var(--side);border-top:1px solid var(--rule);background:var(--ink2)}
+.fend .inner{padding:26px 44px;font-family:var(--mono);font-size:11px;color:var(--dimmer);letter-spacing:.05em}
+.fend a{color:var(--dim)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------------- mobile ---------------- */
+@media(max-width:900px){
+  .burger{display:flex;position:fixed;top:14px;left:14px;z-index:40;
+    width:42px;height:42px;flex-direction:column;justify-content:center;gap:5px;
+    padding:0 10px;background:var(--ink2);border:1px solid var(--rule);cursor:pointer}
+  .burger span{display:block;height:2px;background:var(--bone)}
+  .side{transform:translateX(-100%);transition:transform .22s ease;width:min(300px,86vw);
+    padding-top:70px;box-shadow:0 0 60px rgba(0,0,0,.6)}
+  #navtoggle:checked ~ .side{transform:none}
+  .doc,.fend{margin-left:0}
+  .doc{padding:78px 20px 70px}
+  .fend .inner{padding:22px 20px}
+}
+@media(prefers-reduced-motion:reduce){.side{transition:none}}

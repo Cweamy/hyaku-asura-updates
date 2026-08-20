@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combat &amp; Balance — Hyaku Asura</title>
+<meta name="description" content="Combat &amp; Balance — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Combat &amp; Balance — Hyaku Asura">
+<meta property="og:description" content="Combat &amp; Balance — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem on" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">🥋 Revamp</p><h1 class="ph">Combat &amp; Balance</h1><h3 id="dash">DASH<span class="badge rework">REWORKED</span></h3>
+<ul><li>Dashes are now directional and consume Stamina.</li><li>Standard dashes grant 0.15 seconds of i-frames.</li><li>Lightning Dash is a faster variant with 0.075 seconds of base i-frames.</li></ul>
+<h3 id="combo-damage-decay">COMBO DAMAGE DECAY<span class="badge rework">ADJUSTED</span></h3>
+<ul><li>Combo decay now starts after 14 hits instead of 9.</li><li>Damage reduction per decay tier was lowered from 8% to 5%.</li><li>The minimum combo damage multiplier was raised from 0.50 to 0.65.</li><li>Longer combos are punished later and less aggressively than before.</li></ul>
+<h3 id="attack-stamina">ATTACK STAMINA<span class="badge rework">REWORKED</span></h3>
+<ul><li>M1 and M2 stamina costs now use a unified calculation instead of the old percentage-based drain system.</li><li>Style stamina costs now scale with Effective Muscle, Strength, Fat, and Attack Speed.</li><li>Strength contribution to attack stamina is capped at 60 by default unless a style overrides it.</li></ul>
+<h3 id="block-stamina">BLOCK STAMINA<span class="badge rework">ADJUSTED</span></h3>
+<ul><li>Muscle now matters more when attacking or defending a block.</li><li>Attacker Muscle above 240 against Defender Muscle at or below 240 increases block drain by 10%.</li><li>Defender Muscle above 240 against an attacker at or below 240 reduces block drain to 85%.</li></ul>
+<h3 id="attack-speed-lean-builds">ATTACK SPEED &amp; LEAN BUILDS<span class="badge rework">ADJUSTED</span></h3>
+<ul><li>Attack Speed keeps its square-root progression against the 6,500 raw stat cap.</li><li>Lean builds with Muscle + Fat at or below 500 use a 0.80 Lean Speed multiplier.</li></ul>
+<h3 id="punching-bag-minigame">PUNCHING BAG MINIGAME<span class="badge new">★ NEW</span></h3>
+<ul><li>Punching Bags now use pattern-based inputs instead of only passive hitting.</li><li>Following the pattern rewards Bag Pattern Points and is used during the new-player tutorial.</li></ul>
+<h3 id="damage-feedback">DAMAGE FEEDBACK<span class="badge new">★ NEW</span></h3>
+<ul><li>Added damage-number feedback to make hits easier to read during combat.</li></ul>
+<h3 id="foretell">FORETELL<span class="badge nerf">REMOVED</span></h3>
+<ul><li>Foretell has been removed as part of the Traits V2 replacement.</li></ul>
+<h3 id="injury-system">INJURY SYSTEM<span class="badge new">★ NEW</span></h3>
+<ul><li>Injury is now a real character stat that can reduce combat effectiveness.</li><li>At maximum Injury, effective stats can be reduced by up to 90%.</li><li>At maximum Injury, defense can be reduced by up to 30%.</li><li>Injury scales continuously from 0 to 100 instead of only acting as an on/off debuff.</li></ul>
+<h3 id="rested-fatigue">RESTED / FATIGUE<span class="badge rework">REWORKED</span></h3>
+<ul><li>Rested is now stored as its own character stat.</li><li>Rested can provide up to a 12.5% boost at maximum value.</li><li>The new Rested value works alongside the older Body Fatigue system rather than replacing it completely.</li></ul>
+<h3 id="player-interactions">PLAYER INTERACTIONS</h3>
+<p>These actions all interact with Hyaku's downed-player state. The archaeology pass compared the actual OLD and NEW implementations so returning actions are separated from real revamp changes.</p>
+<p>Action</p>
+<h3 id="old">OLD</h3>
+<h3 id="new">NEW</h3>
+<p>Key</p>
+<p>Main change</p>
+<p>Force Feed</p>
+<p>No</p>
+<p>Yes</p>
+<h3 id="x">X</h3>
+<p>New; Burnt food → downed target, +5 Hunger, Dizzy 4s</p>
+<p>Steal / Mug</p>
+<p>Yes</p>
+<p>Yes</p>
+<h3 id="c">C</h3>
+<p>20–60% → 20–25%; anti-grab check</p>
+<p>Execute / Grip</p>
+<p>Yes</p>
+<p>Yes</p>
+<h3 id="b">B</h3>
+<p>Police arrest + Karma execution rules</p>
+<p>Burst</p>
+<p>Yes</p>
+<p>Yes</p>
+<h3 id="g">G</h3>
+<p>Unchanged</p>
+<p>Carry</p>
+<p>Yes</p>
+<p>Yes</p>
+<h3 id="v">V</h3>
+<p>Unchanged</p>
+<p>Stance</p>
+<p>Yes</p>
+<p>Yes</p>
+<h3 id="e">E</h3>
+<p>Technical priority change only</p>
+<h3 id="force-feed">FORCE FEED<span class="badge new">★ NEW</span></h3>
+<ul><li>Default key: X.</li><li>Force Feed did not exist in OLD Hyaku.</li><li>It only targets downed players. A target already being gripped is excluded, and the attacker must not be PvP-excluded.</li><li>The target scan uses a 5 × 8 × 5 server-validated area around the feeder.</li><li>Only food with Behaviour = Burnt can be used. Normal cooked food, raw fish, protein, drinks, and standard food do not satisfy the requirement.</li><li>The feed takes 2 seconds. Pressing Force Feed again can cancel it early.</li><li>On a completed feed, one Burnt food is consumed, the victim gains 5 Hunger, and the victim receives Dizzy for 4 seconds.</li><li>Force Feed has a 2-second skill cooldown and no Stamina cost.</li><li>Burnt food is therefore not only a failed Cooking result—it now has a direct PvP/downstate use.</li></ul>
+<h3 id="steal-mug">STEAL / MUG<span class="badge rework">◆ REWORKED · ▼ NERFED</span></h3>
+<ul><li>Default key: C.</li><li>Steal still requires a downed victim and uses a 3-second grip interaction.</li><li>The same victim can only be mugged once every 600 seconds.</li><li>Mugging still costs the thief 10 Karma.</li><li>OLD: the victim could lose 20–60% of their Yen.</li><li>NEW: the loss range is reduced to 20–25%.</li><li>NEW also blocks stealing a target who is already being DeRagdoll-grabbed / dragged by another interaction.</li></ul>
+<h3 id="execute-grip">EXECUTE / GRIP<span class="badge rework">◆ REWORKED</span></h3>
+<ul><li>Default key: B. The key maps to Hyaku's existing Grip action.</li><li>Non-arrest executions still use a 3-second grip on a downed target before the down-finisher.</li><li>NEW adds a Police arrest branch: if the attacker is Police and the victim has Karma ≤ 0, Grip becomes an arrest instead of a normal execution.</li><li>Arrest sets Jail Time from the victim's Karma, reloads the victim's character into the jail flow, and returns abs(Karma × 0.75) Karma to both the officer and the arrested player.</li><li>Normal executions now interact with alignment too: executing a positive-Karma player costs the attacker Karma, while executing a negative-Karma player grants Karma.</li><li>Positive victim formula: attacker Karma change = clamp(-|victim Karma| × 0.15, -1000, -25).</li><li>Negative/zero victim formula: attacker gains |victim Karma| × 0.15.</li></ul>
+<h3 id="returning-action-reference">RETURNING ACTION REFERENCE</h3>
+<h3 id="burst">BURST<span class="badge ret">⚪ UNCHANGED</span></h3>
+<ul><li>Default key: G. Burst is byte-for-byte unchanged OLD → NEW and should not be advertised as a new mechanic.</li><li>Requires full Adrenaline (100+), consumes all Adrenaline, and mutes Adrenaline gain for 5 seconds.</li><li>Grants 1.7 seconds of i-frames, cleanses a large set of crowd-control/status effects, and creates a 35-stud knockback burst.</li><li>Nearby targets take 1.25 seconds of Stun plus heavy knockback; the burst ignores normal block/parry/i-frame protection.</li><li>Carry (V) remains a returning 20-second downed-player carry with no Stamina cost and a 1-second cooldown.</li></ul><div class="pager"><a href="new-content.html">← New Content</a><a class="nx" href="style-balance.html">Style Balance →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

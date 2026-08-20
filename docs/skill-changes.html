@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Changes — Hyaku Asura</title>
+<meta name="description" content="Skill Changes — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Skill Changes — Hyaku Asura">
+<meta property="og:description" content="Skill Changes — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem on" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">✨ Revamp</p><h1 class="ph">Skill Changes</h1><p>This page lists exact OLD → NEW Power / Cooldown values for the skills that changed during the revamp. Power is the configured base skill damage before build scaling and other combat modifiers.</p>
+<h3 id="boxing">BOXING<span class="badge rework">REWORKED</span></h3>
+<ul><li>Gazelle Punch: 15 / 30s → 10.5 / 30s. Lower raw Power, substantially higher stat scaling.</li><li>Flicker Jab: 12 / 35s → 13.2 / 35s. Power increased and scaling improved.</li><li>Liver Blow: 12 / 25s → 10.2 / 25s. Lower raw Power; extender identity retained; scaling improved.</li><li>Counter Cut: 16 / 35s → 10.24 / 38s. Lower Power and slightly longer cooldown; counter + i-frame behavior retained.</li><li>One-Two: 0 / 8s → 0 / 8s. Combo-set placeholder unchanged.</li></ul>
+<h3 id="karate">KARATE<span class="badge ret">MIXED</span></h3>
+<ul><li>Right Koken: 15 / 35s → 15.3 / 35s.</li><li>Six Seiken: 15 / 30s → 12.86 / 30s.</li><li>Feinting Elbow: 15.2 / 30s → 15.2 / 30s. i-frame behavior retained.</li><li>Devil Lance: 12 / 30s → 12 / 30s. Extender / pure-style behavior retained.</li></ul>
+<h3 id="the-middle">THE MIDDLE<span class="badge nerf">NERFED</span></h3>
+<ul><li>A Just Vengeance: 18 / 40s → 18 / 40s.</li><li>Kicking: 18.2 / 40s → 18.2 / 40s.</li><li>Payback: 13.5 / 35s → 10.8 / 35s. Speed increases slightly from 1.15 → 1.20.</li><li>Promised Suffering: 22 / 50s → 22 / 50s. Grab + i-frame behavior retained.</li><li>Write 'em All Down: 18 / 45s → 18 / 45s, but Hyper Armour was removed.</li><li>The style's skill scaling also moved away from Strength-heavy values toward more Muscle emphasis.</li></ul>
+<h3 id="aikido-hatsumi">AIKIDO / HATSUMI<span class="badge rework">◆ REWORKED</span></h3>
+<ul><li>The existing Hardpoint, Star Drop, Nerve Strike, and Binding Hold entries remain available, while the completed rework adds four new moves with dedicated scaling packages.</li><li>Shockwave Palm — 15 Power / 30s | Strength 2.3 | Agility 1.0 | Attack Speed 1.0 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.</li><li>Body Sweep — 15 Power / 30s | Strength 1.9 | Agility 1.0 | Attack Speed 0.5 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.</li><li>Elbow Smash — 15.5 Power / 30s | Strength 2.5 | Agility 1.0 | Attack Speed 1.0 | Upper/Lower Muscle 0 | Fat 0 | Counter Skill | I-Frame | Range 5 | Clash Priority 1.</li><li>Palm Bomb — 15 Power / 30s | Strength 2.0 | Agility 0.5 | Attack Speed 0.4 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1.</li></ul>
+<h3 id="muay-thai">MUAY THAI<span class="badge rework">REWORKED</span></h3>
+<ul><li>Knee Strike: 16 / 40s → 12.8 / 52s. Grab / pure-style behavior retained.</li><li>Spinning Elbow: 15 / 30s → 8.25 / 38s. Hyper Armour retained.</li><li>Ma Deed Kalok: 12 / 40s → 7.8 / 32s. Faster execution, lower Power.</li><li>Roundhouse Kick: 12 / 30s → 9.6 / 27s. Extender remains, shorter cooldown.</li><li>Flying Knee: old placeholder → 12 / 30s as a real Muay Thai skill.</li><li>Garuda Fang: NEW — 12 / 30s.</li><li>Raging Elbow: NEW — 12 / 30s.</li></ul>
+<h3 id="taekwondo">TAEKWONDO<span class="badge buff">EXPANDED</span></h3>
+<ul><li>Triple Kick: 15 / 30s → 15 / 30s.</li><li>Whirlwind Spin: 15 / 30s → 15 / 30s. Extender / pure behavior retained.</li><li>Head Slam: 14 / 35s → 17.64 / 35s. Counter + i-frame retained.</li><li>Question Mark Kick: 12 / 35s → 12 / 35s. Extender retained.</li><li>Cleaving Fang: 16 / 40s → 14.96 / 54s. Lower Power and much longer cooldown; grab + i-frame retained.</li><li>Rushing Kick: NEW — 15 / 30s.</li><li>Flying Side Kick: NEW — 15 / 30s.</li><li>Rising Heel: NEW — 15 / 30s.</li><li>Double Kick: NEW — 15 / 30s.</li></ul>
+<h3 id="sumo-buffed">SUMO  BUFFED /<span class="badge rework">REWORKED</span></h3>
+<ul><li>Palm Barrage: 23 / 60s → 29.9 / 60s.</li><li>Bulldoze: 22 / 60s → 28.6 / 60s.</li><li>Body Drop: 25 / 60s → 32.5 / 60s. Hyper Armour retained.</li><li>Crushing Throw: 24 / 60s → 31.2 / 60s. Grab / pure-style behavior retained.</li><li>Style-wide scaling shifts heavily into Fat, making these increases especially valuable to dedicated Fat builds.</li></ul>
+<h3 id="wrestling">WRESTLING<span class="badge nerf">NERFED</span></h3>
+<ul><li>Choke Slam: 23.68 / 45s → 20.13 / 52s.</li><li>Elbow Drop: 23.5 / 45s → 21.15 / 42s. Speed 1.50 → 1.24.</li><li>Suplex: 26.85 / 45s → 21.48 / 58s.</li><li>Whirl Slam: 25.5 / 45s → 17.85 / 46s.</li><li>Wrestling's skill scaling was reduced alongside these Power changes.</li></ul>
+<h3 id="kure">KURE<span class="badge nerf">NERFED</span></h3>
+<ul><li>Lion's Bite: 13 / 35s → 13 / 35s. Grab / extender retained.</li><li>Avidya: 13.5 / 35s → 9.45 / 38s.</li><li>Elbow Cut: 13 / 35s → 8.71 / 33s. Extender retained.</li><li>Mountain Breaker: 17 / 40s → 8.40 / 40s. New speed value 1.17.</li></ul>
+<h3 id="demon-fist-mostly-stable">DEMON FIST  MOSTLY STABLE</h3>
+<ul><li>Predictive Strikes: 25 / 35s → 25 / 35s. Counter retained.</li><li>Ear Clap: 13 / 35s → 13 / 35s. Extender retained.</li><li>Cranium Break: 30 / 50s → 30 / 50s. Grab + i-frame retained.</li><li>Earth Shatter: 14 / 40s → 10.5 / 53s.</li></ul>
+<h3 id="raishin">RAISHIN<span class="badge nerf">NERFED</span></h3>
+<ul><li>Lightning Flash: 14 / 35s → 9.87 / 35s. i-frame + extender retained.</li><li>Cascade: 9.5 / 50s → 6.18 / 50s. Grab + i-frame retained.</li><li>Dream Walking: 15.75 / 30s → 15.75 / 30s. Counter + i-frame retained.</li><li>Thunderclap: 17.2 / 40s → 11.18 / 40s.</li></ul>
+<h3 id="niko">NIKO<span class="badge rework">◆ REWORKED</span></h3>
+<ul><li>The earlier Niko skill reductions remain part of the revamp: Iron Breaker 13 / 35s → 7.8 / 35s; Steel Blast 15 / 30s → 6.75 / 42s; Flash Fire 15 / 30s → 9 / 36s; Weeping Willow 16.25 / 30s → 8.13 / 55s.</li><li>The completed rework adds a new core move set with shared scaling: Strength 2.5, Agility 0.3, Attack Speed 0.4, Upper Muscle 0, Lower Muscle 0, Fat 0.</li><li>Death's Maw — 9.5 Power | Entry Cooldown 30s | SkillData Cooldown 45s | Range 8 | Speed 1 | Stamina -1 | Counter Skill | Clash Priority 2.</li><li>Flashing Steel — 8 Power | Entry Cooldown 30s | SkillData Cooldown 40s | Range 8 | Speed 1 | Stamina -1 | Counter Skill | Clash Priority 2.</li><li>Jellyfish Hold — 8 Power | Entry Cooldown 30s | SkillData Cooldown 40s | Range 8 | Speed 1 | Stamina -1 | Grab Skill | Clash Priority 2.</li><li>Niko's base M1/M2 speed and Strength scaling were also increased in the 2026-08-14 balance pass.</li></ul>
+<h3 id="reinhold">REINHOLD<span class="badge nerf">NERFED</span></h3>
+<ul><li>Rock Punch: 27 / 80s → 22.28 / 75s. Pure + Hyper Armour retained.</li><li>Brute Throw: 26 / 50s → 15.6 / 58s.</li><li>Bear Hug: 24 / 50s → 21.70 / 50s.</li><li>Hammer Palm: 21 / 40s → 17.01 / 40s.</li></ul>
+<h3 id="street-fighter">STREET FIGHTER<span class="badge ret">UNCHANGED</span></h3>
+<ul><li>Shoryuken: 16 / 35s → 16 / 35s.</li><li>Tatsumaki: 13 / 35s → 13 / 35s. Extender retained.</li><li>Hadouken: 14.5 / 30s → 14.5 / 30s.</li><li>Blazing Dragon: 15 / 35s → 15 / 35s.</li><li>Hyakuretsukyaku: 20.93 / 40s → 20.93 / 40s.</li></ul>
+<h3 id="kickboxing">KICKBOXING<span class="badge ret">MIXED</span></h3>
+<ul><li>Rolling: 16 / 40s → 19.2 / 40s.</li><li>Oblique Kick: 14 / 50s → 14 / 44s.</li><li>Swift Kick: 16 / 45s → 14.4 / 36s.</li><li>Spinning Backfist: 18 / 60s → 12.24 / 60s.</li></ul>
+<h3 id="kj">KJ<span class="badge ret">UNCHANGED</span></h3>
+<ul><li>Ravage: 23 / 80s → 23 / 80s. Grab + i-frame retained.</li></ul>
+<h3 id="jujutsu">JUJUTSU</h3>
+<ul><li>Sit Through — NEW: 17 Power / 42s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.</li><li>Russian Tie — NEW: 18 Power / 42s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.</li><li>Anaconda Choke — NEW: 19 Power / 45s cooldown | Stamina -1 | Range 5 | Speed 1 | Counter Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.</li><li>Scissor Sweep — NEW: 18 Power / 45s cooldown | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour.</li><li>Jujutsu now has four live skills; Anaconda Choke and Scissor Sweep are no longer unfinished scaffolding.</li></ul>
+<h3 id="new-skills-summary">NEW SKILLS SUMMARY</h3>
+<p>Muay Thai:</p>
+<p>Taekwondo:</p>
+<p>Jujutsu:</p>
+<ul><li>Flying Knee — 12 / 30s.</li><li>Garuda Fang — 12 / 30s.</li><li>Raging Elbow — 12 / 30s.</li><li>Rushing Kick — 15 / 30s.</li><li>Flying Side Kick — 15 / 30s.</li><li>Rising Heel — 15 / 30s.</li><li>Double Kick — 15 / 30s.</li><li>Sit Through — 17 / 42s.</li><li>Russian Tie — 18 / 42s.</li><li>Anaconda Choke — 19 / 45s.</li><li>Scissor Sweep — 18 / 45s.</li></ul>
+<h3 id="balance-takeaways">BALANCE TAKEAWAYS</h3>
+<ul><li>Sumo is the clearest overall winner from the style/skill pass.</li><li>Wrestling, Kure, Reinhold, Raishin, The Middle, and Niko's skill kit receive some of the strongest reductions.</li><li>Boxing is intentionally more stat-dependent than before.</li><li>Taekwondo and Muay Thai trade some old power for much larger move pools.</li><li>No previously complete skill was fully removed in this pass; Flying Knee moved from an old placeholder into a real Muay Thai skill.</li></ul><div class="pager"><a href="style-balance.html">← Style Balance</a><a class="nx" href="stat-changes.html">Stat Changes →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

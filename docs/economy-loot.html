@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy &amp; Loot — Hyaku Asura</title>
+<meta name="description" content="Economy &amp; Loot — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Economy &amp; Loot — Hyaku Asura">
+<meta property="og:description" content="Economy &amp; Loot — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem on" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">💰 Revamp</p><h1 class="ph">Economy &amp; Loot</h1><h3 id="lottery-scratchcards">LOTTERY / SCRATCHCARDS<span class="badge rework">REWORKED</span></h3>
+<p>The lottery has been rebuilt around a limited daily purchase loop instead of the old configuration.</p>
+<ul><li>Ticket Price: 999 Yen.</li><li>Daily Limit: 5 tickets.</li><li>Requirement: 200 Total Power.</li><li>Maximum Prize: 10,000,000 Yen.</li><li>The 10,000,000 Yen prize uses a 0.2 chance value in the 10M reward tier.</li><li>Lottery purchase date and tickets bought today are now tracked per player.</li><li>Winnings are deposited directly into the player's bank account.</li></ul>
+<h3 id="loot-boxes">LOOT BOXES<span class="badge new">★ NEW</span></h3>
+<p>Four loot-box types are currently confirmed. Each box rolls from its own weighted reward pool.</p>
+<h3 id="cardboard-loot-box">CARDBOARD LOOT BOX</h3>
+<ul><li>Source: Hourly Merchant for 5,000 Yen, plus random-drop sources.</li><li>1 reward roll per box.</li><li>80% Common — 2,500–5,000 Yen AND 10–30 Eevee Coin.</li><li>20% Rare — 2–5 Metal Scraps.</li></ul>
+<h3 id="daily-gift-box">DAILY GIFT BOX</h3>
+<ul><li>Source: daily-reward logic.</li><li>1 reward roll per box.</li><li>80% Common — 1,000–3,000 Yen AND 5–25 Eevee Coin.</li><li>20% Rare — 3,000–5,000 Yen AND 25–50 Eevee Coin.</li><li>Epic tier is defined but not currently rolled — 5,000–10,000 Yen AND 25–50 Eevee Coin.</li></ul>
+<h3 id="ricardo-s-loot-box">RICARDO'S LOOT BOX</h3>
+<ul><li>Source: Ricardo-related boss content.</li><li>1 reward roll per box.</li><li>95% Common — 10,000–20,000 Yen AND 100–200 Eevee Coin.</li><li>5% Legendary — one cosmetic from Ricardo's Coat, Ricardo's Glasses, Chains Of Loyalty, Ricardo's Leggings, or Vengeance tattoo.</li></ul>
+<h3 id="infinite-supply-crate">INFINITE SUPPLY CRATE</h3>
+<ul><li>Secret / high-tier source.</li><li>10 reward rolls per crate.</li><li>60% Common — 10–50 each of Metal Scraps, Wire Bundle, Biolexin, Glass Shards, Coil.</li><li>25% Rare — 10–50 each of Circuit Board, Titanium Alloy, Industrial Machine Scraps.</li><li>10% Epic — 10–50 each of Gold Dust, Golden Gear.</li><li>4% Legendary — 10–50 each of Empty Core, Uranium.</li><li>1% Mythical — 10–50 Fission Core.</li><li>Loot boxes support opening quantities of 1, 10, or 50 at a time.</li></ul>
+<h3 id="personal-storage">PERSONAL STORAGE<span class="badge new">★ NEW</span></h3>
+<ul><li>Added personal storage for materials and progression items.</li><li>Stored materials are synchronized to the player's saved Material Inventory.</li><li>Storage includes search.</li><li>Storage can sort by rarity.</li><li>The storage system is designed to hold materials for systems such as Crafting and other progression loops.</li></ul>
+<h3 id="hourly-merchant">HOURLY MERCHANT<span class="badge new">★ NEW</span></h3>
+<ul><li>The Hourly Merchant appears at the Gang Base with 3 stock slots and refreshes every hour on the shared rotation timer.</li><li>Purchase limits are tracked per player and reset with the next rotation.</li></ul>
+<h3 id="current-stock-pool">CURRENT STOCK POOL</h3>
+<ul><li>Clan Reroll Token — Common — 10,000 Yen — amount 1 — limit 3.</li><li>Trait Reroll Token — Common — 7,500 Yen — amount 1 — limit 3.</li><li>Cardboard Loot Box — Common — 5,000 Yen — amount 1 — limit 10.</li><li>Metal Scraps — Uncommon — 1,000 Yen — amount 5 — limit 3.</li><li>Wire Bundle — Uncommon — 1,000 Yen — amount 5 — limit 3.</li></ul>
+<h3 id="what-they-do">WHAT THEY DO</h3>
+<ul><li>Clan Reroll Token rerolls your clan.</li><li>Trait Reroll Token rerolls your trait.</li><li>Cardboard Loot Box opens the Cardboard reward pool below.</li><li>Metal Scraps and Wire Bundles are crafting / implant-upgrade materials.</li><li>This gives players a direct Yen sink for rerolls, loot boxes, and early crafting materials.</li></ul>
+<h3 id="rotation-shop-reworked-vhs-store">ROTATION SHOP ◆ REWORKED · VHS STORE<span class="badge new">★ NEW</span></h3>
+<ul><li>◆ REWORKED: OLD had Accessory + Emote sections; NEW keeps those and adds Fish + VHS.</li><li>Refresh: every 60 minutes on a fixed server-wide schedule. Every player sees the same stock for that rotation.</li><li>Total stock: 16 slots — 4 Accessory, 4 Emote, 4 Fish, 4 VHS.</li><li>Rarity weights per slot: Common 50, Uncommon 30, Rare 15, Epic 5, Legendary 1, Mythic 0.1.</li><li>6AM GMT+7 guarantee: slot 1 of every section is forced Legendary, with a 1-in-10 chance to become Mythic instead.</li><li>Accessories, clothing, and emotes are one-time ownership purchases; owned items cannot be bought again.</li></ul>
+<h3 id="accessory-stock">ACCESSORY STOCK</h3>
+<ul><li>Common — Oni Horn, Black Mask — 10,000 Yen.</li><li>Uncommon — Snowflake Pendant, Pirate Cape, Red Cape, Cobalt Horn, Grinning Mask, Plated Mask, Trainer Cap, Urahara's Hat, Law's Hat, Conductor Hat — 15,000 Yen.</li><li>Rare — Red Oni Mask, Silver Oni Mask, Devil's Mask, Hollow Mask, Kurosaki's Cape, Tilted Leaf Village Headband, Zayuke Turban, Zayuke Sword, Zayuke Poncho, Sand Gourd, Shigure Katana, Anbu Mask, Leaf Village Headband, Demonic Horn, Hollowfied Mask, Smiling Mask, Hanafuda Earrings — 20,000 Yen.</li><li>Epic — Dragon Tail, Angel Halo, Crown Of Thorns, Lion Cape, Verso's Cloak, Renoir's Coat, Hokage Cape — 35,000 Yen.</li><li>Legendary — Purple Glowing Eye, Red Glowing Eye, Blue Glowing Eye, Igris's Head — 50,000 Yen.</li><li>Mythic — Primordial Crown, Pantheon's Helmet, Cursed Fist — 4,000 Eevee Coin.</li></ul>
+<h3 id="clothing-stock">CLOTHING STOCK</h3>
+<ul><li>Common — Akira Shirt / Pants — 10,000 Yen each.</li><li>Rare — Nakuto, Zayuke, Sakaru, Desert Zayuke Shirt / Pants — 35,000 Yen each.</li><li>Legendary — Igris Shirt / Pants — 50,000 Yen each.</li></ul>
+<h3 id="emote-stock">EMOTE STOCK</h3>
+<ul><li>Common — Gangnam Style, Clean Groove, Around Town, Low Cortisol, Spin, Kazotsky, Dog Dance, Diana Dance, Car Shearer, Caramelldansen — 300 Eevee Coin.</li><li>Uncommon — Agamatsu, Scuba, Subject 3, Brain Rot Dance, Lonely Lonely, Metro Swing, Arona Dance, Prince Of Egypt, Shimmy Shimmy, Rat Dance, Moon Walk, Massi, Gentleman Hipsway, Tang Tang Tang — 450 Eevee Coin.</li><li>Rare — Box — 600 Eevee Coin.</li><li>Legendary — Peace and Tranquility — 1,000 Eevee Coin.</li></ul>
+<h3 id="fish-stock-fish-market">FISH STOCK / FISH MARKET</h3>
+<ul><li>Common — Trout, Yellowfin Tuna, Perch, Cod — 199 Yen.</li><li>Uncommon — Catfish — 299 Yen.</li><li>Rare — Rainbow Trout — 599 Yen.</li><li>Four rotating fish sellers mirror the Fish section each rotation.</li></ul>
+<h3 id="vhs-store">VHS STORE<span class="badge new">★ NEW</span></h3>
+<ul><li>Four VHS slots use the same hourly timer, rarity system, and 6AM lock.</li><li>The manual pool now spans multiple styles instead of only The Middle.</li></ul>
+<h3 id="common-3-500-eevee-coin">COMMON — 3,500 EEVEE COIN</h3>
+<ul><li>A Just Vengeance Manual</li><li>Kicking Manual</li><li>Promised Suffering Manual</li><li>Blazing Dragon Manual</li></ul>
+<h3 id="uncommon-3-500-eevee-coin">UNCOMMON — 3,500 EEVEE COIN</h3>
+<ul><li>Payback Manual</li><li>Ravage Manual</li></ul>
+<h3 id="rare-6-000-eevee-coin">RARE — 6,000 EEVEE COIN</h3>
+<ul><li>Tatsumaki Manual</li><li>Write Em All Down Manual</li><li>Hyakuretsukyaku Manual</li><li>Hadouken Manual</li><li>Shoryuken Manual</li></ul>
+<h3 id="epic">EPIC</h3>
+<ul><li>No live entries in the supplied pool.</li></ul>
+<h3 id="legendary">LEGENDARY</h3>
+<ul><li>No live entries in the supplied pool.</li></ul>
+<h3 id="mythic-15-000-eevee-coin">MYTHIC — 15,000 EEVEE COIN</h3>
+<ul><li>The Middle Style Manual</li></ul>
+<h3 id="cooking">COOKING<span class="badge new">★ NEW</span></h3>
+<ul><li>Equip a Pan and interact with a Stove to cook.</li><li>Mix up to 3 distinct ingredients, with up to 5 of each ingredient, and cook up to 5 batches at once.</li><li>Exact recipe matches create the intended dish; near-misses create Burnt versions; invalid mixes consume the ingredients without a valid dish.</li><li>First-time recipe discovery is tracked.</li></ul>
+<h3 id="confirmed-recipes">CONFIRMED RECIPES</h3>
+<ul><li>Sashimi — Yellowfin Tuna x1 + Salt Bottle + Sauce01 → Sashimi / Burnt Sashimi.</li><li>Grilled Chicken — Egg x2 + Salt Bottle + Sauce02 → Grilled Chicken / Burnt Grilled Chicken.</li><li>Fried Chicken Tray — Fried Chicken Pack x1 + Egg x1 + Pepper Bottle → Fried Chicken Tray / Burnt Fried Chicken Tray.</li><li>Stir-Fried Shellfish — Shellfish Pack x1 + Salt Bottle + Pepper Bottle → Stir-Fried Shellfish / Burnt Stir-Fried Shellfish.</li><li>Delicious Boiled Crab — Crab Pack x1 + Sauce01 + Salt Bottle → Delicious Boiled Crab / Burnt Delicious Boiled Crab.</li><li>Fried Corn Dog — Corn Dog Pack x1 + Egg x1 + Sugar Bottle → Fried Corn Dog / Burnt Fried Corn Dog.</li><li>Extra ingredient pool entries currently not used by a confirmed recipe include Sugar Bottle, Cod, and Trout.</li></ul>
+<h3 id="fishing">FISHING<span class="badge new">★ NEW</span></h3>
+<ul><li>Fishing is played through Phone → Monitor → Fishing.</li><li>Keep the hook overlapping the moving fish for 3.0 seconds to complete a catch.</li><li>Progress drains at ×1.2 while the hook is off the fish, and staying off-target for 4.0 seconds loses the catch.</li><li>Controls: WASD / arrow keys on desktop, touch drag on mobile.</li></ul>
+<h3 id="catchable-fish">CATCHABLE FISH</h3>
+<ul><li>Trout — Common — 199 Yen.</li><li>Yellowfin Tuna — Common — 199 Yen.</li><li>Perch — Common — 199 Yen.</li><li>Cod — Common — 199 Yen.</li><li>Catfish — Uncommon — 299 Yen.</li><li>Rainbow Trout — Rare — 599 Yen.</li><li>Fish are Food-type consumables, can be sold through the Fish Market, and some are used in Cooking.</li><li>Fisherman Karate remains IN DEVELOPMENT / PLANNED and is not presented as part of live Fishing progression.</li></ul>
+<h3 id="daily-weekly-quests">DAILY &amp; WEEKLY QUESTS<span class="badge ret">RETURNING</span></h3>
+<ul><li>Daily and Weekly Quest data already existed before the revamp.</li><li>Quest, period, progress, maximum progress, and claimed state remain part of player data.</li></ul>
+<h3 id="crafting">CRAFTING</h3>
+<ul><li>Fission Core is currently the only confirmed implemented recipe: 1 Empty Core + 1 Uranium → 1 Fission Core.</li><li>Discovered Recipes are saved per player, and Crafting Insurance is stored as its own progression value.</li></ul>
+<h3 id="crafting-material-registry">CRAFTING MATERIAL REGISTRY</h3>
+<ul><li>Common — Metal Scraps, Wire Bundle, Biolexin, Glass Shards, Coil. Stack limit: 200 each.</li><li>Rare — Circuit Board, Titanium Alloy, Industrial Machine Scraps. Stack limit: 200 each.</li><li>Epic — Gold Dust, Golden Gear. Stack limit: 200 each.</li><li>Legendary — Empty Core, Uranium. Stack limit: 200 each.</li><li>Mythical — Fission Core. Stack limit: 200.</li><li>Mythical special — Omni-Surf bike skin. Stack limit: 1.</li><li>Materials feed Crafting, Implant upgrades, and high-tier loot rewards.</li></ul>
+<h3 id="food-eating-consumables">FOOD, EATING &amp; CONSUMABLES</h3>
+<p>This section completes the OLD → NEW food/item audit so Cooking is connected to the actual consumables players use instead of only listing recipe names.</p>
+<h3 id="standard-food-values">STANDARD FOOD VALUES<span class="badge ret">⚪ UNCHANGED</span></h3>
+<ul><li>Common food Hunger values are unchanged OLD → NEW; the revamp did not silently rebalance the existing food roster.</li><li>Hunger restored is still reduced by Body Fat using a linear multiplier from ×1.00 at 0 Fat to ×0.65 at 1,000 Fat.</li><li>Eating / drinking animation speed changed from 2 → 1, making consumption slower and more visible.</li></ul>
+<h3 id="standard-food-table">STANDARD FOOD TABLE</h3>
+<p>Food</p>
+<p>Hunger</p>
+<h3 id="old">OLD →<span class="badge new">NEW</span></h3>
+<p>Apple</p>
+<p>30</p>
+<p>Unchanged</p>
+<p>Pizza</p>
+<p>25</p>
+<p>Unchanged</p>
+<p>Ramen</p>
+<p>50</p>
+<p>Unchanged</p>
+<p>Cola</p>
+<p>15</p>
+<p>Unchanged</p>
+<p>Burger</p>
+<p>40</p>
+<p>Unchanged</p>
+<p>Hotdog</p>
+<p>30</p>
+<p>Unchanged</p>
+<p>Taco</p>
+<p>35</p>
+<p>Unchanged</p>
+<p>Kebab</p>
+<p>30</p>
+<p>Unchanged</p>
+<p>Fries</p>
+<p>30</p>
+<p>Unchanged</p>
+<p>Onigiri</p>
+<p>15</p>
+<p>Unchanged</p>
+<p>Donut</p>
+<p>20</p>
+<p>Unchanged</p>
+<p>Chocolate Croissant</p>
+<p>25</p>
+<p>Unchanged</p>
+<p>Pork dumplings</p>
+<p>40</p>
+<p>Unchanged</p>
+<p>Chinese Food</p>
+<p>40</p>
+<p>Unchanged</p>
+<p>Caramel Milkshake</p>
+<p>45</p>
+<p>Unchanged</p>
+<h3 id="cooked-food-burnt-food">COOKED FOOD &amp; BURNT FOOD<span class="badge new">★ NEW</span></h3>
+<ul><li>All six successful Cooking dishes restore 30 Hunger.</li><li>Every recipe also has a Burnt version that restores only 5 Hunger and sets Behaviour = Burnt.</li><li>Behaviour = Burnt is the exact requirement used by Force Feed, so Burnt dishes are the only foods that can be fed to another player through that interaction.</li><li>Burnt dishes can still be eaten normally for +5 Hunger.</li></ul>
+<h3 id="cooked-food-table">COOKED FOOD TABLE</h3>
+<p>Dish</p>
+<p>Cooked Hunger</p>
+<p>Burnt Hunger</p>
+<p>Force Feed?</p>
+<p>Sashimi</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<p>Grilled Chicken</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<p>Fried Chicken Tray</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<p>Stir-Fried Shellfish</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<p>Delicious Boiled Crab</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<p>Fried Corn Dog</p>
+<p>30</p>
+<p>5</p>
+<p>Burnt only</p>
+<h3 id="fish-as-food">FISH AS FOOD<span class="badge new">★ NEW</span></h3>
+<ul><li>Every catchable fish is also a Food consumable. Perch restores 3 Hunger; Catfish, Cod, Trout, Rainbow Trout, and Yellowfin Tuna restore 10 Hunger each.</li><li>Fish can be sold at the Fish Market, while selected fish also act as Cooking ingredients.</li></ul>
+<h3 id="fish-hunger-table">FISH HUNGER TABLE</h3>
+<p>Fish</p>
+<p>Hunger</p>
+<p>Sell Price</p>
+<p>Perch</p>
+<p>3</p>
+<p>199 Yen</p>
+<p>Catfish</p>
+<p>10</p>
+<p>299 Yen</p>
+<p>Cod</p>
+<p>10</p>
+<p>199 Yen</p>
+<p>Trout</p>
+<p>10</p>
+<p>199 Yen</p>
+<p>Rainbow Trout</p>
+<p>10</p>
+<p>599 Yen</p>
+<p>Yellowfin Tuna</p>
+<p>10</p>
+<p>199 Yen</p>
+<h3 id="protein-special-consumables">PROTEIN &amp; SPECIAL CONSUMABLES<span class="badge ret">● RETURNING</span></h3>
+<ul><li>Whey Protein grants +300 seconds of Protein Boost. The Absorbent effect doubles the duration.</li><li>Pepsi applies Energized + Empowered rather than a normal Hunger value.</li><li>Brute Juice grants Brute_Juice_Boost for 120 seconds, doubled by Absorbent.</li><li>Fat Burner removes 1 Fat.</li><li>Muscle Burner removes 0.5 Upper Muscle and 0.5 Lower Muscle.</li><li>These special consumable behaviours are retained from OLD rather than being new revamp effects.</li></ul>
+<h3 id="new-consumables-ingredients">NEW CONSUMABLES &amp; INGREDIENTS<span class="badge new">★ NEW</span></h3>
+<ul><li>Divil Jone Arena Scroll — new dungeon-host consumable alongside the returning Minotaur and Ricardo scrolls.</li><li>Explosive Barrel — new throwable branch; the explosion deals 25 damage in an 8-stud radius with knockback.</li><li>Jasmine Iced Tea — 10 Hunger.</li><li>Banana, Orange, Papaya, Pineapple — 3 Hunger each.</li><li>Watermelon — 10 Hunger.</li><li>Egg, Fried Rice, Somtam — 30 Hunger each.</li><li>New recipe condiments include Salt Bottle, Sauce01, Sauce02, Sugar Bottle, Pepper Bottle, and Ketchup Bottle.</li><li>Cooking also adds recipe packs/materials such as Fried Chicken Pack, Corn Dog Pack/Tray, Shellfish Pack, and Crab Pack.</li></ul>
+<h3 id="explosive-barrel-obtainability">EXPLOSIVE BARREL OBTAINABILITY<span class="badge dev">✦ IN DEVELOPMENT</span></h3>
+<ul><li>The Barrel mechanic itself is present, but its normal player obtainment source was not confirmed in the audit. Do not treat it as a guaranteed live drop/shop reward yet.</li></ul><div class="pager"><a href="world-systems.html">← World &amp; Systems</a><a class="nx" href="social-qol.html">Social &amp; QoL →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>

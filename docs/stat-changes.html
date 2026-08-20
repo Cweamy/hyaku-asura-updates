@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stat Changes — Hyaku Asura</title>
+<meta name="description" content="Stat Changes — Hyaku Asura revamp specification.">
+<link rel="icon" href="../icon.png"><meta name="theme-color" content="#0B0C10">
+<meta property="og:site_name" content="Hyaku Asura"><meta property="og:type" content="article">
+<meta property="og:title" content="Stat Changes — Hyaku Asura">
+<meta property="og:description" content="Stat Changes — Hyaku Asura revamp specification.">
+<meta property="og:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cweamy.github.io/hyaku-asura-updates/embed.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;800;900&family=Chivo:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../docs.css">
+</head><body>
+<input type="checkbox" id="navtoggle" hidden>
+<label for="navtoggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+<nav class="side"><a class="brand" href="../index.html"><img src="../logo.webp" alt="Hyaku Asura" width="1100" height="588"></a>
+<a class="navitem" href="../index.html">Overview</a>
+<a class="navitem" href="../docs/new-content.html"><span class="ni">🆕</span>New Content</a>
+<a class="navitem" href="../docs/combat-balance.html"><span class="ni">🥋</span>Combat &amp; Balance</a>
+<a class="navitem" href="../docs/style-balance.html"><span class="ni">🥊</span>Style Balance</a>
+<a class="navitem" href="../docs/skill-changes.html"><span class="ni">✨</span>Skill Changes</a>
+<a class="navitem on" href="../docs/stat-changes.html"><span class="ni">📊</span>Stat Changes</a>
+<a class="navitem" href="../docs/progression-builds.html"><span class="ni">📈</span>Progression &amp; Builds</a>
+<a class="navitem" href="../docs/traits-talents.html"><span class="ni">🎭</span>Traits &amp; Talents</a>
+<a class="navitem" href="../docs/world-systems.html"><span class="ni">🌆</span>World &amp; Systems</a>
+<a class="navitem" href="../docs/economy-loot.html"><span class="ni">💰</span>Economy &amp; Loot</a>
+<a class="navitem" href="../docs/social-qol.html"><span class="ni">👥</span>Social &amp; QoL</a>
+<a class="navitem" href="../docs/ui-visuals.html"><span class="ni">🎨</span>UI &amp; Visuals</a>
+<a class="navitem" href="../docs/character-customization.html"><span class="ni">🧍</span>Character &amp; Customization</a>
+<a class="navitem" href="../docs/phone-apps.html"><span class="ni">📱</span>Phone &amp; Apps</a>
+<a class="navitem" href="../docs/jobs-world.html"><span class="ni">💼</span>Jobs &amp; World</a>
+<a class="navitem" href="../docs/technical-performance.html"><span class="ni">⚙️</span>Technical &amp; Performance</a>
+<a class="navitem" href="../docs/coming-soon.html"><span class="ni">🚧</span>Coming Soon</a>
+<div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
+<main class="doc"><p class="kick">📊 Revamp</p><h1 class="ph">Stat Changes</h1><p>The effective-stat curves have been heavily reworked so early and mid-game stats keep more value while extreme builds still have diminishing returns.</p>
+<h3 id="stat-softcap-effectiveness">STAT SOFTCAP EFFECTIVENESS</h3>
+<p>Stat</p>
+<p>Current effective scaling</p>
+<p>What it means</p>
+<p>Strength</p>
+<p>0–1000 100%; 1000–1500 80%; 1500–2000 65%; 2000–2500 60%; 2500–3500 45%; 3500–4500 30%; 4500–6000 15%; 6000+ 5%</p>
+<p>Stronger early/mid scaling with smoother falloff.</p>
+<p>Muscle</p>
+<p>0–500 100%; 500–1500 65%; 1500–2500 50%; 2500–3500 45%; 3500–4500 30%; 4500–6000 15%; 6000+ 5%</p>
+<p>Much stronger across normal build ranges.</p>
+<p>Agility</p>
+<p>0–1000 100%; 1000–1500 55%; 1500–2000 40%; 2000–2500 25%; 2500–3000 10%; 3000+ 1%</p>
+<p>Stronger low/mid scaling with a clearer soft cap after 3,000.</p>
+<p>Attack Speed</p>
+<p>0–1500 100%; 1500–2000 55%; 2000–2500 20%; 2500–3000 5%; 3000+ 1%</p>
+<p>Much stronger early progression; most value is concentrated below 3,000 raw.</p>
+<p>Durability</p>
+<p>0–2000 100%; 2000–3000 50%; 3000–3500 40%; 3500–4000 35%; 4000–5000 20%; 5000–5500 10%; 5500+ 10%</p>
+<p>Stronger early scaling and keeps a 10% contribution after 5,500.</p>
+<p>Stamina</p>
+<p>0–1500 100%; 1500–2500 70%; 2500–3500 60%; 3500–4500 50%; 4500–5500 40%; 5500–6500 30%; 6500–7500 15%; 7500+ 0%</p>
+<p>Much stronger through 7,500; additional Effective Stamina stops after 7,500 raw.</p>
+<p>Fat</p>
+<p>Same brackets as before.</p>
+<p>No curve change yet.</p>
+<h3 id="balance-pass-2026-08-14">BALANCE PASS — 2026-08-14</h3>
+<p>This pass uses balance-pass-2026-08-14.json. Test build: 2000 Strength, 2000 Muscle, 300 Fat, 1000 Agility, 1000 Attack Speed, 1000 Durability, 1000 Stamina stat, and 100 Max Stamina.</p>
+<ul><li>Aikido and Jujutsu used the valid BaseStun field; the supplied BaseSun name was normalized to BaseStun.</li><li>IMPORTANT: Runtime M2 damage is currently M1 damage × 1.12. BaseDamageM2 changes below are stored in style data but do not currently alter combat damage directly.</li></ul>
+<h3 id="style-value-changes">STYLE VALUE CHANGES</h3>
+<h3 id="aikido">AIKIDO<span class="badge nerf">▼ NERFED</span></h3>
+<ul><li>BaseStun 0.45 → 0.475; BaseDamageM1 15 → 14.5; stored BaseDamageM2 16 → 15.5.</li><li>M1/M2 Stamina Cost 30/40 → 33.5/42.5. Upper/Lower Muscle Scaling 2.4/2.4 → 2.2/2.2.</li><li>Test build: M1 236.76 → 218.22; M2 265.18 → 244.40; drain 130/140 → 133.5/142.5.</li></ul>
+<h3 id="boxing-long-guard">BOXING — LONG GUARD<span class="badge nerf">▼ NERFED</span></h3>
+<ul><li>BaseStun 0.5 → 0.425; BaseDamageM1 13.5 → 13.</li><li>M1/M2 Stamina Cost 30/40 → 32/41.</li><li>Test build: M1 177.33 → 170.77; M2 198.61 → 191.26; drain 130/140 → 132/141.</li></ul>
+<h3 id="demon-fist-rebalanced">DEMON FIST  ◆ REBALANCED</h3>
+<ul><li>Strength Scaling 0.58 → 0.6; Upper Muscle 2.9 → 2.6; Lower Muscle 2.8 → 2.35; Fat Scaling 0 → 0.01.</li><li>M1/M2 Stamina Cost 30/40 → 35/44.</li><li>Test build: M1 266.81 → 246.91; M2 298.83 → 276.54; drain 130/140 → 135/144.</li></ul>
+<h3 id="jujutsu-light-nerf">JUJUTSU  ▼ LIGHT NERF</h3>
+<ul><li>Strength Scaling 0.7 → 0.68; BaseStun 0.45 → 0.475; BaseDamageM1 15 → 14.8.</li><li>M1/M2 Stamina Cost 30/40 → 32/42.</li><li>Test build: M1 236.76 → 231.78; M2 265.18 → 259.60; drain 130/140 → 132/142.</li></ul>
+<h3 id="karate">KARATE<span class="badge nerf">▼ NERFED</span></h3>
+<ul><li>Strength Scaling 0.815 → 0.8; BaseDamageM1 13.5 → 13.</li><li>M1/M2 Stamina Cost 30/40 → 33.5/42.5.</li><li>Test build: M1 212.74 → 203.66; M2 238.27 → 228.10; drain 130/140 → 133.5/142.5.</li></ul>
+<h3 id="kickboxing">KICKBOXING<span class="badge nerf">▼ NERFED</span></h3>
+<ul><li>BaseDamageM1 16.2 → 15.2. M1/M2 Stamina Cost 30/40 → 34/44.</li><li>Test build: M1 203.08 → 190.55; M2 227.45 → 213.41; drain 130/140 → 134/144.</li></ul>
+<h3 id="kure">KURE<span class="badge nerf">▼ NERFED</span></h3>
+<ul><li>BaseDamageM1 15 → 14.5; Upper Muscle Scaling 2.5 → 2.3.</li><li>M1/M2 Stamina Cost 30/40 → 34/42.</li><li>Test build: M1 241.56 → 228.18; M2 270.55 → 255.56; drain 130/140 → 134/142.</li></ul>
+<h3 id="muay-thai-light-nerf">MUAY THAI  ▼ LIGHT NERF</h3>
+<ul><li>BaseDamageM1 14 → 13.6; stored BaseDamageM2 15 → 14.6; Upper Muscle Scaling 2.4 → 2.35.</li><li>M1/M2 Stamina Cost 30/40 → 33/42.</li><li>Test build: M1 235.27 → 227.30; M2 263.50 → 254.58; drain 130/140 → 133/142.</li></ul>
+<h3 id="niko">NIKO<span class="badge ret">▲ BUFFED / HIGHER STAMINA</span></h3>
+<ul><li>M1 Speed 1.26 → 1.32; M2 Speed 1.18 → 1.30; Strength Scaling 0.75 → 0.78.</li><li>M1/M2 Stamina Cost 30/40 → 34.5/42.5.</li><li>Test build: M1 234.99 → 237.72; M2 263.19 → 266.24; drain 130/140 → 134.5/142.5.</li><li>Measured attack-speed multipliers: M1 1.48 → 1.54; M2 1.41 → 1.52.</li></ul>
+<h3 id="raishin-stamina-nerf">RAISHIN  ▼ STAMINA NERF</h3>
+<ul><li>Damage is unchanged in this pass. M1/M2 Stamina Cost 30/40 → 35/46.</li><li>Test build: M1 161.50 → 161.50; M2 180.88 → 180.88; drain 130/140 → 135/146.</li></ul>
+<h3 id="reinhold-heavy-nerf">REINHOLD  ▼ HEAVY NERF</h3>
+<ul><li>BaseDamageM1 23.5 → 18.8; stored BaseDamageM2 24.5 → 19.6; Fat Scaling 0 → 0.01.</li><li>Test build: M1 297.94 → 238.56; M2 333.69 → 267.19. Stamina drain remains 135/140 on this build.</li><li>This is roughly a 20% damage reduction on the supplied test build.</li></ul>
+<h3 id="sumo-fat-scaling-shift">SUMO  ▲ FAT-SCALING SHIFT</h3>
+<ul><li>Strength Scaling 0.18 → 0.15; Fat Scaling 3.2 → 3.6.</li><li>Test build at 300 Fat: M1 206.38 → 212.34; M2 231.15 → 237.83; drain remains 135/145.</li><li>This result is build-dependent; low-Fat and high-Fat builds can shift differently.</li></ul>
+<h3 id="taekwondo">TAEKWONDO<span class="badge buff">▲ BUFFED</span></h3>
+<ul><li>BaseStun 0.425 → 0.525; BaseDamageM1 12.9 → 13.5.</li><li>M1/M2 Stamina Cost 30/40 → 34/44.</li><li>Test build: M1 182.28 → 190.76; M2 204.16 → 213.65; drain 130/140 → 134/144.</li><li>Damage rises by about 4.7% on this build, alongside the much larger stun increase.</li></ul>
+<h3 id="the-middle-light-nerf-stamina-increase">THE MIDDLE  ▼ LIGHT NERF / STAMINA INCREASE</h3>
+<ul><li>BaseDamageM1 16 → 15.9; Upper Muscle Scaling 2.49 → 2.45.</li><li>M1/M2 Stamina Cost 30/40 → 35.5/47.</li><li>Test build: M1 248.88 → 246.15; M2 278.74 → 275.69; drain 130/140 → 135.5/147.</li></ul>
+<h3 id="wrestling-heavy-nerf">WRESTLING  ▼ HEAVY NERF</h3>
+<ul><li>BaseDamageM1 22.5 → 18.55; stored BaseDamageM2 23.5 → 19.27.</li><li>M1/M2 Stamina Cost 30/35 → 34/44.</li><li>Test build: M1 275.23 → 226.91; M2 308.26 → 254.14; drain 130/135 → 134/144.</li><li>This is roughly a 17.6% damage reduction on the supplied test build.</li></ul>
+<h3 id="balance-watchlist">BALANCE WATCHLIST</h3>
+<ul><li>Reinhold and Wrestling receive the largest damage reductions in this test configuration.</li><li>Niko gains damage and attack speed, but pays more stamina per attack.</li><li>Sumo shifts further toward Fat scaling and should be judged across multiple Fat values rather than only this 300-Fat test.</li><li>Taekwondo gains both damage and substantially more stun, so combo-lock pressure should be monitored.</li></ul>
+<h3 id="skill-follow-up">SKILL FOLLOW-UP<span class="badge ret">NEW MOVE DATA</span></h3>
+<p>The following entries are newly added move data for this small update. Values below are taken directly from the supplied skill definitions.</p>
+<h3 id="aikido-hatsumi-4">AIKIDO / HATSUMI — 4<span class="badge ret">NEW REWORK MOVES</span></h3>
+<ul><li>Shockwave Palm — Power 15 | Cooldown 30s | Strength 2.3 | Agility 1 | Attack Speed 1 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1</li><li>Body Sweep — Power 15 | Cooldown 30s | Strength 1.9 | Agility 1 | Attack Speed 0.5 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1</li><li>Elbow Smash — Power 15.5 | Cooldown 30s | Strength 2.5 | Agility 1 | Attack Speed 1 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1 | Counter Skill | I-Frame</li><li>Palm Bomb — Power 15 | Cooldown 30s | Strength 2 | Agility 0.5 | Attack Speed 0.4 | Upper/Lower Muscle 0 | Fat 0 | Range 5 | Clash Priority 1</li></ul>
+<h3 id="niko-3">NIKO — 3<span class="badge ret">LIVE REWORK MOVES</span></h3>
+<p>All three share Strength 2.5, Agility 0.3, Attack Speed 0.4, Upper Muscle 0, Lower Muscle 0, Fat 0.</p>
+<ul><li>Death's Maw — Power 9.5 | Entry Cooldown 30s | SkillData Cooldown 45s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Counter Skill</li><li>Flashing Steel — Power 8 | Entry Cooldown 30s | SkillData Cooldown 40s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Counter Skill</li><li>Jellyfish Hold — Power 8 | Entry Cooldown 30s | SkillData Cooldown 40s | Stamina -1 | Range 8 | Speed 1 | Clash Priority 2 | Grab Skill</li></ul>
+<h3 id="jujutsu-4">JUJUTSU — 4<span class="badge ret">LIVE SKILLS</span></h3>
+<ul><li>Sit Through — Power 17 | Cooldown 42s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour</li><li>Russian Tie — Power 18 | Cooldown 42s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour</li><li>Anaconda Choke — Power 19 | Cooldown 45s | Stamina -1 | Range 5 | Speed 1 | Counter Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour</li><li>Scissor Sweep — Power 18 | Cooldown 45s | Stamina -1 | Range 5 | Speed 1 | Grab Skill | I-Frame | Clash Priority 1 | Not Pure | No Hyper Armour</li></ul>
+<h3 id="guillotine">GUILLOTINE<span class="badge dev">✦ IN DEVELOPMENT</span></h3>
+<ul><li>Guillotine has the same Niko scaling entry (Strength 2.5 / Agility 0.3 / Attack Speed 0.4), but its full skill definition is currently commented out, so it is not counted as a live move in this update.</li></ul><div class="pager"><a href="skill-changes.html">← Skill Changes</a><a class="nx" href="progression-builds.html">Progression &amp; Builds →</a></div></main>
+<footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>
+</body></html>
