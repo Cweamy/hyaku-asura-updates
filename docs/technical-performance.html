@@ -40,32 +40,40 @@
 <div class="navgap"></div><a class="navitem sm" href="../patch-001.html">Patch 001 — earlier fixes</a></nav>
 <main class="doc"><p class="kick">⚙️ Revamp</p><h1 class="ph">Technical &amp; Performance</h1><p>This tab covers the large behind-the-scenes rebuild that supports the player-facing revamp. These changes matter because they affect combat consistency, replication, cleanup, debugging, and how quickly new systems can be added.</p>
 <h3 id="replication-framework">REPLICATION FRAMEWORK<span class="badge rework">REWORKED</span></h3>
+<ul><li>A new publish / subscribe event layer now handles several replicated systems instead of relying on one-off remote patterns for every feature.</li><li>Keybinds, Storage, Implants, and Implant Visibility are among the systems using the newer replication flow.</li></ul>
 <p>Player impact:</p>
-<ul><li>A new publish / subscribe event layer now handles several replicated systems instead of relying on one-off remote patterns for every feature.</li><li>Keybinds, Storage, Implants, and Implant Visibility are among the systems using the newer replication flow.</li><li>Cleaner synchronization between server and client.</li><li>Fewer separate one-purpose remote patterns.</li><li>Easier expansion of systems that need to replicate saved data.</li></ul>
+<ul><li>Cleaner synchronization between server and client.</li><li>Fewer separate one-purpose remote patterns.</li><li>Easier expansion of systems that need to replicate saved data.</li></ul>
 <h3 id="player-event-framework">PLAYER EVENT FRAMEWORK<span class="badge new">★ NEW</span></h3>
 <ul><li>A dedicated server-side player-event framework has been added.</li><li>Player-specific game events can now be routed through a shared layer instead of every system building its own event structure.</li></ul>
 <h3 id="status-i-frame-pipeline">STATUS &amp; I-FRAME PIPELINE<span class="badge rework">REWORKED</span></h3>
+<ul><li>Status effects now use a dedicated status pipeline.</li><li>Dash i-frames are applied through this status system.</li><li>Standard Dash uses a 0.15-second i-frame status.</li><li>Lightning Dash uses a 0.075-second base i-frame status.</li></ul>
 <p>Player impact:</p>
-<ul><li>Status effects now use a dedicated status pipeline.</li><li>Dash i-frames are applied through this status system.</li><li>Standard Dash uses a 0.15-second i-frame status.</li><li>Lightning Dash uses a 0.075-second base i-frame status.</li><li>More consistent temporary states.</li><li>Cleaner handling of short invulnerability windows.</li><li>Easier interaction between combat statuses</li></ul>
+<ul><li>More consistent temporary states.</li><li>Cleaner handling of short invulnerability windows.</li><li>Easier interaction between combat statuses</li></ul>
 <h3 id="damage-type-pipeline">DAMAGE-TYPE PIPELINE<span class="badge new">★ NEW</span></h3>
+<ul><li>Damage types now have a dedicated definition layer feeding into combat / status handling.</li></ul>
 <p>Player impact:</p>
-<ul><li>Damage types now have a dedicated definition layer feeding into combat / status handling.</li><li>Damage behavior can be separated more cleanly by attack type.</li><li>Future skills can share consistent rules instead of duplicating damage logic.</li></ul>
+<ul><li>Damage behavior can be separated more cleanly by attack type.</li><li>Future skills can share consistent rules instead of duplicating damage logic.</li></ul>
 <h3 id="hitbox-system">HITBOX SYSTEM<span class="badge rework">REWORKED</span></h3>
+<ul><li>A newer hitbox implementation has been added while the legacy hitbox remains available for compatibility.</li><li>A Hitbox Visualizer has been added for debugging.</li><li>Stunlock Levels have their own supporting system.</li></ul>
 <p>Player impact:</p>
-<ul><li>A newer hitbox implementation has been added while the legacy hitbox remains available for compatibility.</li><li>A Hitbox Visualizer has been added for debugging.</li><li>Stunlock Levels have their own supporting system.</li><li>Easier testing of combat reach and collision.</li><li>Safer migration away from legacy combat behavior.</li><li>Better tooling for diagnosing bad hitboxes.</li></ul>
+<ul><li>Easier testing of combat reach and collision.</li><li>Safer migration away from legacy combat behavior.</li><li>Better tooling for diagnosing bad hitboxes.</li></ul>
 <h3 id="object-pooling-cleanup">OBJECT POOLING &amp; CLEANUP<span class="badge new">★ NEW</span></h3>
 <p>The revamp adds several shared performance / cleanup utilities.</p>
+<ul><li>Object Pooling reduces repeated cloning and destruction for reusable objects.</li><li>Buffer encoding supports more compact data work.</li><li>Shared cleanup utilities handle connections and temporary objects.</li><li>Bag Humanoid optimization reduces overhead around Punching Bag characters.</li><li>Effect / UI helpers support cheaper repeated tween and button behavior.</li></ul>
 <p>Player impact:</p>
-<ul><li>Object Pooling reduces repeated cloning and destruction for reusable objects.</li><li>Buffer encoding supports more compact data work.</li><li>Shared cleanup utilities handle connections and temporary objects.</li><li>Bag Humanoid optimization reduces overhead around Punching Bag characters.</li><li>Effect / UI helpers support cheaper repeated tween and button behavior.</li><li>Lower allocation pressure during repeated effects.</li><li>Cleaner cleanup after temporary combat objects.</li><li>Better foundation for busy fights and repeated training interactions.</li></ul>
+<ul><li>Lower allocation pressure during repeated effects.</li><li>Cleaner cleanup after temporary combat objects.</li><li>Better foundation for busy fights and repeated training interactions.</li></ul>
 <h3 id="character-system-expansion">CHARACTER SYSTEM EXPANSION<span class="badge rework">REWORKED</span></h3>
+<ul><li>The character-handler set grew from roughly 9 handlers in the old game to roughly 23 in the revamp.</li><li>Character responsibilities are being split into smaller specialized handlers instead of concentrating everything in a few large scripts.</li></ul>
 <p>Player impact:</p>
-<ul><li>The character-handler set grew from roughly 9 handlers in the old game to roughly 23 in the revamp.</li><li>Character responsibilities are being split into smaller specialized handlers instead of concentrating everything in a few large scripts.</li><li>Cleaner respawn and character-state handling.</li><li>Easier isolation of combat, training, accessories, status, input, and other character behavior.</li><li>Lower risk that one character system breaks unrelated features.</li></ul>
+<ul><li>Cleaner respawn and character-state handling.</li><li>Easier isolation of combat, training, accessories, status, input, and other character behavior.</li><li>Lower risk that one character system breaks unrelated features.</li></ul>
 <h3 id="saved-data-expansion">SAVED DATA EXPANSION</h3>
 <p>The revamp adds a large amount of persistent data for new systems.</p>
 <p>New progression / character values:</p>
+<ul><li>Rested.</li><li>Injury.</li><li>Height.</li><li>Bike Skin.</li><li>Discovered Recipes.</li><li>Implant Visibility.</li><li>Tower Current Stage.</li><li>Crafting Insurance.</li></ul>
 <p>New world / progression tracking:</p>
+<ul><li>Bounty job Level + EXP.</li><li>DivilJone Arena contract timestamp.</li><li>Daily Login Combo.</li><li>Daily Login Claimed.</li><li>Daily Login Claimed When.</li><li>Last Lottery Bought Date.</li><li>Lottery Bought.</li><li>Police status.</li><li>Jail Time.</li><li>Tutorial Step.</li><li>Tutorial Count.</li></ul>
 <p>New saved settings:</p>
-<ul><li>Rested.</li><li>Injury.</li><li>Height.</li><li>Bike Skin.</li><li>Discovered Recipes.</li><li>Implant Visibility.</li><li>Tower Current Stage.</li><li>Crafting Insurance.</li><li>Bounty job Level + EXP.</li><li>DivilJone Arena contract timestamp.</li><li>Daily Login Combo.</li><li>Daily Login Claimed.</li><li>Daily Login Claimed When.</li><li>Last Lottery Bought Date.</li><li>Lottery Bought.</li><li>Police status.</li><li>Jail Time.</li><li>Tutorial Step.</li><li>Tutorial Count.</li><li>Macro Anti-AFK.</li><li>Macro Rejoin After.</li><li>Macro Eat At.</li><li>Macro Eat Until.</li><li>Macro Auto Protein.</li><li>Macro Stamina Rest.</li><li>Macro Stamina Resume.</li><li>Full per-player Keybind table.</li></ul>
+<ul><li>Macro Anti-AFK.</li><li>Macro Rejoin After.</li><li>Macro Eat At.</li><li>Macro Eat Until.</li><li>Macro Auto Protein.</li><li>Macro Stamina Rest.</li><li>Macro Stamina Resume.</li><li>Full per-player Keybind table.</li></ul>
 <h3 id="why-this-rebuild-matters">WHY THIS REBUILD MATTERS</h3>
 <ul><li>Fewer desync-prone one-off replication paths.</li><li>Smoother combat-state handling.</li><li>Better object cleanup and lower repeated allocation pressure.</li><li>Easier hitbox debugging.</li><li>Cleaner character respawn / state management.</li><li>A data model that can support the new world, economy, customization, and progression systems without treating them as temporary add-ons.</li></ul><div class="pager"><a href="jobs-world.html">← Jobs &amp; World</a><a class="nx" href="coming-soon.html">Coming Soon →</a></div></main>
 <footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>

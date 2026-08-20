@@ -159,14 +159,35 @@ def render_blocks(blocks):
             if b["status"]:
                 badge = f'<span class="badge {b["kind"] or "ret"}">{e(b["status"])}</span>'
             out.append(f'<h3 id="{slug(b["name"])}">{e(b["name"])}{badge}</h3>')
-        lis = [x for x in b["items"] if x[0] == "li"]
-        for kind, txt in b["items"]:
-            if kind == "p":
-                out.append(f"<p>{e(txt)}</p>")
-            elif kind == "sub":
+        # Emit in DOCUMENT ORDER, grouping consecutive bullets into one list. The previous
+        # version wrote every paragraph first and then appended a single <ul> of every
+        # bullet in the block, which destroyed the interleaving: a "Name / its bullets /
+        # next Name / its bullets" run (Traits V2, the whole zodiac list) rendered as all
+        # twelve names stacked together followed by every bullet under the last one, so
+        # Pisces looked like it owned all the other traits' effects.
+        items = b["items"]
+        i = 0
+        while i < len(items):
+            kind, txt = items[i]
+            if kind == "li":
+                j = i
+                while j < len(items) and items[j][0] == "li":
+                    j += 1
+                out.append("<ul>" + "".join(f"<li>{e(t)}</li>" for _, t in items[i:j]) + "</ul>")
+                i = j
+                continue
+            if kind == "sub":
                 out.append(f'<p class="sub">↳ {e(txt)}</p>')
-        if lis:
-            out.append("<ul>" + "".join(f"<li>{e(t)}</li>" for _, t in lis) + "</ul>")
+            else:
+                # A short, unpunctuated line immediately followed by bullets is a label for
+                # them (the trait names), not prose -- give it a heading so the grouping is
+                # visible rather than implied by position alone.
+                nxt = items[i + 1][0] if i + 1 < len(items) else None
+                if nxt == "li" and len(txt) < 42 and not txt.endswith((".", ":", "!", "?")):
+                    out.append(f'<h4 id="{slug(txt)}">{e(txt)}</h4>')
+                else:
+                    out.append(f"<p>{e(txt)}</p>")
+            i += 1
     return "\n".join(out)
 
 def main():

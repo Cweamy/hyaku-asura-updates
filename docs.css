@@ -107,3 +107,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   .fend .inner{padding:22px 20px}
 }
 @media(prefers-reduced-motion:reduce){.side{transition:none}}
+
+/* label for a bullet group (trait names, style names) — a heading, not prose */
+h4{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.02em;
+  font-size:17px;line-height:1.2;color:var(--gB);margin:26px 0 0}
+h4+ul{margin-top:8px}
