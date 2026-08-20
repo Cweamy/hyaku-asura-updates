@@ -66,14 +66,6 @@
 <ul><li>The character-handler set grew from roughly 9 handlers in the old game to roughly 23 in the revamp.</li><li>Character responsibilities are being split into smaller specialized handlers instead of concentrating everything in a few large scripts.</li></ul>
 <p>Player impact:</p>
 <ul><li>Cleaner respawn and character-state handling.</li><li>Easier isolation of combat, training, accessories, status, input, and other character behavior.</li><li>Lower risk that one character system breaks unrelated features.</li></ul>
-<h3 id="saved-data-expansion">SAVED DATA EXPANSION</h3>
-<p>The revamp adds a large amount of persistent data for new systems.</p>
-<p>New progression / character values:</p>
-<ul><li>Rested.</li><li>Injury.</li><li>Height.</li><li>Bike Skin.</li><li>Discovered Recipes.</li><li>Implant Visibility.</li><li>Tower Current Stage.</li><li>Crafting Insurance.</li></ul>
-<p>New world / progression tracking:</p>
-<ul><li>Bounty job Level + EXP.</li><li>DivilJone Arena contract timestamp.</li><li>Daily Login Combo.</li><li>Daily Login Claimed.</li><li>Daily Login Claimed When.</li><li>Last Lottery Bought Date.</li><li>Lottery Bought.</li><li>Police status.</li><li>Jail Time.</li><li>Tutorial Step.</li><li>Tutorial Count.</li></ul>
-<p>New saved settings:</p>
-<ul><li>Macro Anti-AFK.</li><li>Macro Rejoin After.</li><li>Macro Eat At.</li><li>Macro Eat Until.</li><li>Macro Auto Protein.</li><li>Macro Stamina Rest.</li><li>Macro Stamina Resume.</li><li>Full per-player Keybind table.</li></ul>
 <h3 id="why-this-rebuild-matters">WHY THIS REBUILD MATTERS</h3>
 <ul><li>Fewer desync-prone one-off replication paths.</li><li>Smoother combat-state handling.</li><li>Better object cleanup and lower repeated allocation pressure.</li><li>Easier hitbox debugging.</li><li>Cleaner character respawn / state management.</li><li>A data model that can support the new world, economy, customization, and progression systems without treating them as temporary add-ons.</li></ul><div class="pager"><a href="jobs-world.html">← Jobs &amp; World</a><a class="nx" href="coming-soon.html">Coming Soon →</a></div></main>
 <footer class="fend"><div class="inner">Hyaku Asura Revamp · generated from the design doc · <a href="https://github.com/Cweamy/hyaku-asura-updates">source</a></div></footer>

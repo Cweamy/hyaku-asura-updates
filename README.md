@@ -24,3 +24,9 @@ Edit the doc, run `build.py`, commit, push. GitHub Pages redeploys automatically
 ## Design
 
 The palette is the game's own grade ladder from `StatGradeCalc` (B `#34C2FF`, A `#1AFF00`, S `#4800FF`, SS `#FFEE00`, SSS `#FF8800`), so the site is coloured by the system it documents. Status badges use the doc's own legend.
+
+## Corrections
+
+The doc is the source of truth, but a few entries are wrong or internal. Corrections live in the `OVERRIDES` tables at the top of `build.py` (`DROP_ENTRIES`, `MOVE_ENTRIES`, `EDIT_BULLETS`) so re-scraping never silently reverts them.
+
+Each build prints exactly what it changed. Fix a line in the doc, and the matching override can be deleted.

@@ -103,6 +103,82 @@ def parse(text):
         sub["items"].append(item)
     return [s for s in sections if s["blocks"]]
 
+# ------------------------------------------------------------- overrides ----
+# The doc is the source of truth for the bulk of the site, but a few entries are wrong or
+# are internal notes that shouldn't be public. Corrections live here rather than in the
+# generated HTML so re-scraping the doc never silently reverts them. Fix the doc and the
+# matching line here can go.
+
+# Entries removed entirely: (section slug, entry name).
+DROP_ENTRIES = {
+    # Internal QA/verification notes, not player-facing information.
+    ("ui-visuals", "IN DEVELOPMENT"),
+    ("coming-soon", "ARCHAEOLOGY RUNTIME CHECKS"),
+    ("economy-loot", "EXPLOSIVE BARREL OBTAINABILITY"),
+    # Internal data-model detail -- lists every private save key. Not for a public page.
+    ("technical-performance", "SAVED DATA EXPANSION"),
+    # Already shipped, so it does not belong under Coming Soon.
+    ("coming-soon", "COMBAT REWORKS"),
+}
+
+# Entries relocated to the section they actually belong to: (slug, name) -> target slug.
+MOVE_ENTRIES = {
+    # Fishing is a phone app: ReplicatedStorage.Modules.PhoneUi.Phone.Frame.Apps.Monitor
+    # .Fishing, handler at PhoneUi.Games.FishingHandler. It was filed under Economy & Loot.
+    ("economy-loot", "FISHING"): "phone-apps",
+    # The catch list belongs with the app. FISH AS FOOD / FISH HUNGER TABLE and the
+    # FISH STOCK / FISH MARKET shop stay in Economy -- those are food and shop data.
+    ("economy-loot", "CATCHABLE FISH"): "phone-apps",
+}
+
+# Individual bullets rewritten or removed: (slug, name) -> [(match, replacement or None)].
+EDIT_BULLETS = {
+    ("social-qol", "BIKE SKINS"): [
+        ("Bikes return from the previous version",
+         "Bikes are new in the revamp, with Bike Skins and full bike-model support."),
+    ],
+    ("coming-soon", "NEW FIGHTING STYLES"): [
+        # Judo is not an upcoming style. CombatCalcsData.Styles has no "Judo" entry -- it
+        # was renamed to Jujutsu, which is live. (Kung_Fu, by contrast, really is present
+        # but incomplete, so that line stays.)
+        ("Judo", None),
+    ],
+    ("coming-soon", "CUSTOMIZATION"): [
+        # Duplicates of the removed "still being finalized" filler above.
+        ("Implant upgrading is still being finalized", None),
+        ("Body Mod / appearance customization is still being finalized", None),
+    ],
+}
+
+def apply_overrides(sections):
+    by_slug = {s["slug"]: s for s in sections}
+    moved, dropped, edited = [], [], []
+    for s in sections:
+        keep = []
+        for b in s["blocks"]:
+            key = (s["slug"], (b["name"] or "").strip())
+            if key in DROP_ENTRIES:
+                dropped.append(f"{s['slug']}/{b['name']}")
+                continue
+            for match, repl in EDIT_BULLETS.get(key, []):
+                items = []
+                for kind, txt in b["items"]:
+                    if kind == "li" and match in txt:
+                        edited.append(f"{s['slug']}/{b['name']}: {'edit' if repl else 'drop'} “{txt[:44]}…”")
+                        if repl:
+                            items.append((kind, repl))
+                        continue
+                    items.append((kind, txt))
+                b["items"] = items
+            target = MOVE_ENTRIES.get(key)
+            if target and target in by_slug:
+                by_slug[target]["blocks"].append(b)
+                moved.append(f"{s['slug']}/{b['name']} -> {target}")
+                continue
+            keep.append(b)
+        s["blocks"] = keep
+    return dropped, moved, edited
+
 # ------------------------------------------------------------------ emit ----
 def e(s):
     return html.escape(s, quote=False)
@@ -197,6 +273,12 @@ def main():
         text = fetch()
         io.open(CACHE, "w", encoding="utf-8").write(text)
     sections = parse(text)
+    dropped, moved, edited = apply_overrides(sections)
+    print(f"overrides: {len(dropped)} dropped, {len(moved)} moved, {len(edited)} bullets edited")
+    for x in dropped: print("  drop  " + x)
+    for x in moved:   print("  move  " + x)
+    for x in edited:  print("  edit  " + x)
+    print()
     os.makedirs(OUT, exist_ok=True)
     for f in os.listdir(OUT):            # stale pages from a previous parse must not survive
         if f.endswith(".html"): os.remove(os.path.join(OUT, f))
